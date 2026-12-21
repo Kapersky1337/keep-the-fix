@@ -1,0 +1,112 @@
+{
+  "scope": {
+    "earlier_rows": 476014,
+    "earlier_singletons": 80443,
+    "earlier_multitag": 128137,
+    "later_rows": 503713,
+    "still_present": 127723,
+    "same_tag_text": 89355,
+    "changed_tag_text": 38368,
+    "earlier_multitag_absent_later": 414
+  },
+  "Wikidata": {
+    "equal_lengths_both_dates": 89355,
+    "same_sequence": 88913,
+    "different_contents": 0,
+    "reordered": 442,
+    "reordered_by_tag_count": {
+      "4": 303,
+      "5": 95,
+      "6": 32,
+      "7": 7,
+      "8": 4,
+      "9": 1
+    },
+    "reordered_unresolved": {
+      "unavailable_or_conflicting": 163,
+      "blank_reference": 2
+    },
+    "reordered_assessable": 277,
+    "distinct_assessable_triples": 267,
+    "agreement_among_reorders": {
+      "toward": 277,
+      "away": 0,
+      "neither": 0
+    },
+    "assessable_at_minimum_support": {
+      "1": 277,
+      "2": 228,
+      "5": 154,
+      "10": 115,
+      "25": 75,
+      "50": 37,
+      "100": 15
+    },
+    "comparison_outside_reorders": {
+      "other_anchored_rows": 72774,
+      "other_agree_earlier": 72774,
+      "other_agree_later": 72774
+    },
+    "shortest_assessable_reorder": {
+      "object_id": 5814,
+      "tags": [
+        "Animals",
+        "Boars",
+        "Deer",
+        "Dogs"
+      ],
+      "earlier": [
+        "https://www.wikidata.org/wiki/Q729",
+        "https://www.wikidata.org/wiki/Q58697",
+        "https://www.wikidata.org/wiki/Q144",
+        "https://www.wikidata.org/wiki/Q685795"
+      ],
+      "later": [
+        "https://www.wikidata.org/wiki/Q729",
+        "https://www.wikidata.org/wiki/Q58697",
+        "https://www.wikidata.org/wiki/Q685795",
+        "https://www.wikidata.org/wiki/Q144"
+      ],
+      "single_tag_prediction": [
+        "https://www.wikidata.org/wiki/Q729",
+        "https://www.wikidata.org/wiki/Q58697",
+        "https://www.wikidata.org/wiki/Q685795",
+        "https://www.wikidata.org/wiki/Q144"
+      ],
+      "example_object_ids": [
+        2375,
+        26144,
+        3100,
+        632
+      ],
+      "single_tag_support": [
+        1655,
+        50,
+        245,
+        404
+      ]
+    }
+  },
+  "AAT": {
+    "equal_lengths_both_dates": 89355,
+    "same_sequence": 89354,
+    "different_contents": 1,
+    "reordered": 0,
+    "reordered_by_tag_count": {},
+    "reordered_unresolved": {},
+    "reordered_assessable": 0,
+    "distinct_assessable_triples": 0,
+    "agreement_among_reorders": {
+      "toward": 0,
+      "away": 0,
+      "neither": 0
+    },
+    "assessable_at_minimum_support": {},
+    "comparison_outside_reorders": {
+      "other_anchored_rows": 71581,
+      "other_agree_earlier": 71581,
+      "other_agree_later": 71580
+    },
+    "shortest_assessable_reorder": null
+  }
+}

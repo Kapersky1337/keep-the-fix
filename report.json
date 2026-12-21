@@ -1,0 +1,140 @@
+{
+  "rows": 476014,
+  "columns": 54,
+  "changes": {
+    "Constituent ID": 273831,
+    "Artist Suffix": 269471,
+    "Artist Prefix": 225432,
+    "Artist Nationality": 109416,
+    "Artist Display Bio": 63927,
+    "Artist End Date": 63815,
+    "Artist Begin Date": 63116,
+    "Tags AAT URL": 3375,
+    "Tags Wikidata URL": 1167,
+    "Artist Alpha Sort": 99
+  },
+  "examples": 32,
+  "distinct_inputs": 63823,
+  "distinct_test_inputs": 63791,
+  "distinct_outputs": 45514,
+  "outputs_with_multiple_inputs": 6059,
+  "counts": {
+    "empty_source": 202183,
+    "test_rows": 272665,
+    "changed_test_rows": 272665
+  },
+  "programs": [
+    {
+      "rule": [
+        "keep-digits",
+        "drop-right-1"
+      ],
+      "test_errors": 0,
+      "first_failing_row": null
+    },
+    {
+      "rule": [
+        "drop-right-1",
+        "keep-digits"
+      ],
+      "test_errors": 0,
+      "first_failing_row": null
+    },
+    {
+      "rule": [
+        "drop-right-1",
+        "delete-'|'"
+      ],
+      "test_errors": 0,
+      "first_failing_row": null
+    },
+    {
+      "rule": [
+        "delete-'|'",
+        "drop-right-1"
+      ],
+      "test_errors": 0,
+      "first_failing_row": null
+    }
+  ],
+  "discriminating_probe": {
+    "input": "A3|",
+    "results": {
+      "": [
+        [
+          "keep-digits",
+          "drop-right-1"
+        ]
+      ],
+      "3": [
+        [
+          "drop-right-1",
+          "keep-digits"
+        ]
+      ],
+      "A3": [
+        [
+          "drop-right-1",
+          "delete-'|'"
+        ]
+      ],
+      "A": [
+        [
+          "delete-'|'",
+          "drop-right-1"
+        ]
+      ]
+    }
+  },
+  "column_groups": {
+    "Tags AAT URL": {
+      "compared": 208580,
+      "before_mismatch": 2912,
+      "new_arity_aligned": 2912,
+      "aligned_nonblank_sequence_unchanged": 2912
+    },
+    "Tags Wikidata URL": {
+      "compared": 208580,
+      "before_mismatch": 666,
+      "new_arity_aligned": 666,
+      "aligned_nonblank_sequence_unchanged": 666
+    },
+    "Constituent ID": {
+      "compared": 273831,
+      "after_mismatch": 93449
+    },
+    "Artist Nationality": {
+      "compared": 273831,
+      "before_mismatch": 42888,
+      "new_arity_aligned": 42888,
+      "aligned_nonblank_sequence_unchanged": 42888
+    },
+    "Artist Begin Date": {
+      "compared": 273831,
+      "before_mismatch": 31732,
+      "new_arity_aligned": 31732,
+      "aligned_nonblank_sequence_unchanged": 31732
+    },
+    "Artist End Date": {
+      "compared": 273831,
+      "before_mismatch": 32411,
+      "new_arity_aligned": 32411,
+      "aligned_nonblank_sequence_unchanged": 32411
+    },
+    "Artist Display Bio": {
+      "compared": 273831,
+      "before_mismatch": 29968,
+      "new_arity_aligned": 29968,
+      "aligned_nonblank_sequence_unchanged": 29968
+    },
+    "Artist Role": {
+      "compared": 273831
+    },
+    "Artist ULAN URL": {
+      "compared": 273831
+    },
+    "Artist Wikidata URL": {
+      "compared": 273831
+    }
+  }
+}

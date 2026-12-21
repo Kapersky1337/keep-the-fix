@@ -1,0 +1,99 @@
+{
+  "scope": {
+    "earlier_rows": 5,
+    "earlier_singletons": 4,
+    "earlier_multitag": 1,
+    "later_rows": 5,
+    "still_present": 1,
+    "same_tag_text": 1,
+    "earlier_multitag_absent_later": 0
+  },
+  "Wikidata": {
+    "equal_lengths_both_dates": 1,
+    "same_sequence": 0,
+    "different_contents": 0,
+    "reordered": 1,
+    "reordered_by_tag_count": {
+      "4": 1
+    },
+    "reordered_unresolved": {},
+    "reordered_assessable": 1,
+    "distinct_assessable_triples": 1,
+    "agreement_among_reorders": {
+      "toward": 1,
+      "away": 0,
+      "neither": 0
+    },
+    "assessable_at_minimum_support": {
+      "1": 1,
+      "2": 0,
+      "5": 0,
+      "10": 0,
+      "25": 0,
+      "50": 0,
+      "100": 0
+    },
+    "comparison_outside_reorders": {},
+    "shortest_assessable_reorder": {
+      "object_id": 5814,
+      "tags": [
+        "Animals",
+        "Boars",
+        "Deer",
+        "Dogs"
+      ],
+      "earlier": [
+        "https://www.wikidata.org/wiki/Q729",
+        "https://www.wikidata.org/wiki/Q58697",
+        "https://www.wikidata.org/wiki/Q144",
+        "https://www.wikidata.org/wiki/Q685795"
+      ],
+      "later": [
+        "https://www.wikidata.org/wiki/Q729",
+        "https://www.wikidata.org/wiki/Q58697",
+        "https://www.wikidata.org/wiki/Q685795",
+        "https://www.wikidata.org/wiki/Q144"
+      ],
+      "single_tag_prediction": [
+        "https://www.wikidata.org/wiki/Q729",
+        "https://www.wikidata.org/wiki/Q58697",
+        "https://www.wikidata.org/wiki/Q685795",
+        "https://www.wikidata.org/wiki/Q144"
+      ],
+      "example_object_ids": [
+        2375,
+        26144,
+        3100,
+        632
+      ],
+      "single_tag_support": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "AAT": {
+    "equal_lengths_both_dates": 1,
+    "same_sequence": 1,
+    "different_contents": 0,
+    "reordered": 0,
+    "reordered_by_tag_count": {},
+    "reordered_unresolved": {},
+    "reordered_assessable": 0,
+    "distinct_assessable_triples": 0,
+    "agreement_among_reorders": {
+      "toward": 0,
+      "away": 0,
+      "neither": 0
+    },
+    "assessable_at_minimum_support": {},
+    "comparison_outside_reorders": {
+      "other_anchored_rows": 1,
+      "other_agree_earlier": 1,
+      "other_agree_later": 1
+    },
+    "shortest_assessable_reorder": null
+  }
+}

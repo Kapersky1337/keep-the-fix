@@ -1,0 +1,124 @@
+{
+  "ordinary": "candidate for review",
+  "with_groups": {
+    "counts": {
+      "a": {
+        "rows": 20000,
+        "keys": 20000,
+        "repeated_keys": 0,
+        "blank_keys": 0,
+        "unmatched_unique": 0
+      },
+      "b": {
+        "rows": 20000,
+        "keys": 20000,
+        "repeated_keys": 0,
+        "blank_keys": 0,
+        "unmatched_unique": 0
+      },
+      "joined": 20000,
+      "empty_source": 0,
+      "sources": 20000,
+      "source_conflicts": 0,
+      "outputs_with_multiple_inputs": 0,
+      "training_sources": 128,
+      "training_errors": 6,
+      "training_rows": 128,
+      "disputed": 0,
+      "agrees": 18878,
+      "exception": 994,
+      "tested_rows": 19872
+    },
+    "status": "unresolved",
+    "rules": [
+      [
+        "keep-digits",
+        "drop-right-1"
+      ],
+      [
+        "drop-right-1",
+        "keep-digits"
+      ],
+      [
+        "drop-right-1",
+        "delete-'|'"
+      ],
+      [
+        "delete-'|'",
+        "drop-right-1"
+      ]
+    ],
+    "probe": {
+      "input": "A3|",
+      "results": {
+        "": [
+          [
+            "keep-digits",
+            "drop-right-1"
+          ]
+        ],
+        "3": [
+          [
+            "drop-right-1",
+            "keep-digits"
+          ]
+        ],
+        "A3": [
+          [
+            "drop-right-1",
+            "delete-'|'"
+          ]
+        ],
+        "A": [
+          [
+            "delete-'|'",
+            "drop-right-1"
+          ]
+        ]
+      }
+    },
+    "review_examples": [
+      [
+        "0",
+        "exception"
+      ],
+      [
+        "100",
+        "exception"
+      ],
+      [
+        "1000",
+        "exception"
+      ],
+      [
+        "10000",
+        "exception"
+      ],
+      [
+        "10020",
+        "exception"
+      ],
+      [
+        "10040",
+        "exception"
+      ],
+      [
+        "10060",
+        "exception"
+      ],
+      [
+        "10080",
+        "exception"
+      ]
+    ],
+    "groups": {
+      "branch": {
+        "exception": 994
+      },
+      "main": {
+        "agrees": 18878
+      }
+    },
+    "reason": "a review group lacks support"
+  }
+}

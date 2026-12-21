@@ -1,0 +1,79 @@
+{
+  "counts": {
+    "a": {
+      "rows": 476014,
+      "keys": 476014,
+      "repeated_keys": 0,
+      "blank_keys": 0,
+      "unmatched_unique": 0
+    },
+    "b": {
+      "rows": 476014,
+      "keys": 476014,
+      "repeated_keys": 0,
+      "blank_keys": 0,
+      "unmatched_unique": 0
+    },
+    "joined": 476014,
+    "empty_source": 202183,
+    "sources": 63823,
+    "source_conflicts": 0,
+    "outputs_with_multiple_inputs": 6059,
+    "training_sources": 128,
+    "training_errors": 0,
+    "training_rows": 279,
+    "disputed": 0,
+    "agrees": 273552,
+    "exception": 0,
+    "tested_rows": 273552
+  },
+  "status": "candidate for review",
+  "rules": [
+    [
+      "keep-digits",
+      "drop-right-1"
+    ],
+    [
+      "drop-right-1",
+      "keep-digits"
+    ],
+    [
+      "drop-right-1",
+      "delete-'|'"
+    ],
+    [
+      "delete-'|'",
+      "drop-right-1"
+    ]
+  ],
+  "probe": {
+    "input": "A3|",
+    "results": {
+      "": [
+        [
+          "keep-digits",
+          "drop-right-1"
+        ]
+      ],
+      "3": [
+        [
+          "drop-right-1",
+          "keep-digits"
+        ]
+      ],
+      "A3": [
+        [
+          "drop-right-1",
+          "delete-'|'"
+        ]
+      ],
+      "A": [
+        [
+          "delete-'|'",
+          "drop-right-1"
+        ]
+      ]
+    }
+  },
+  "review_examples": []
+}

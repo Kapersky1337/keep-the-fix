@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Keep the Fix · Zeel Patel</title>
+<style>
+:root{--cream:#f8f6ef;--ink:#182920;--soft:#536257;--red:#a52f15;--green:#126c4e;--line:#cad0c7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{width:min(936px,90vw);margin:auto}
+header,footer,.buttons{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header,footer{padding:24px 0;border-bottom:1px solid var(--line)}
+footer{margin-top:56px;border-block:1px solid var(--line);font-size:14px}
+small,header{font-size:13px;font-weight:650;letter-spacing:.07em;text-transform:uppercase}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(48px,8vw,88px);max-width:840px;margin:56px 0 24px}
+h2{font-size:clamp(36px,5vw,52px);margin:8px 0 16px}
+a{color:var(--green);text-underline-offset:.18em}
+p{max-width:720px;margin:8px 0 20px}
+.lede{font-size:clamp(19px,2.2vw,23px);max-width:800px}
+.table{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px 0;margin:36px 0 24px;padding:20px 0;border-block:2px solid var(--ink)}
+.table>*{padding:4px 0;align-self:center}
+.table>code{font-size:clamp(12px,2vw,22px);white-space:pre;letter-spacing:-.03em}
+code,output,input{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.good{color:var(--green)}.bad{color:var(--red)}
+mark{background:#bce6d2;color:inherit}
+section{padding:40px 0 24px}
+.card{background:#e9eee7;border-radius:12px;padding:clamp(16px,4vw,40px);margin-top:24px}
+input{padding:12px 16px;background:#fff;color:var(--ink);font-size:21px;border:1px solid var(--line);border-radius:4px;width:100%}
+button,summary{cursor:pointer}
+button{padding:10px 16px;border:1px solid var(--ink);font:inherit;font-size:14px;color:inherit;background:transparent;border-radius:4px}
+button[aria-pressed=true]{background:var(--ink);color:white}
+.buttons{justify-content:start;gap:8px;margin:12px 0 24px}
+.rule{display:grid;grid-template-columns:1fr minmax(32px,auto);gap:12px;align-items:center;border-top:1px solid #b6c8ba;padding:12px 0;font-size:15px}
+output{text-align:right;overflow-wrap:anywhere;font-size:18px;color:var(--green)}
+#status{margin:16px 0 0;font-weight:650}
+details{padding:16px 0;border-bottom:1px solid var(--line);margin-bottom:16px}
+table{width:100%;table-layout:fixed;overflow-wrap:anywhere;border-collapse:collapse;font-size:14px;margin:12px 0}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:4px;font-variant-numeric:tabular-nums}
+.muted{font-size:15px;color:var(--soft)}
+@media(max-width:670px){
+.table{grid-template-columns:1fr 1fr}
+.table b{grid-column:span 2}
+.table .title{display:none}
+.table>code{font-size:clamp(12px,3.5vw,20px)}
+.rule{grid-template-columns:1fr;gap:2px}
+output{text-align:left}.buttons button{flex:auto}
+}
+</style>
+<main>
+<header><span>Keep the Fix</span><span>Zeel Patel</span></header>
+<h1>A blank space worth keeping.</h1>
+<p class="lede">The Met credits <a href="https://www.metmuseum.org/art/collection/search/462">a 1916 bench</a> to Tiffany Studios and Louis Comfort Tiffany. One export left a blank for the studio so “American” lined up with the designer. The same export joined their two IDs and lost a digit.</p>
+<div class="table" role="group" aria-label="Object 462 in both releases on June 14, 2021">
+<small class="title">Object 462</small><small>12:05 UTC</small><small>22:20 UTC</small>
+<b>Nationality</b><code>American</code><code class="good"><mark> |</mark>American</code>
+<b>Constituent ID</b><code>162541|162542</code><code class="bad">16254116254</code>
+</div>
+<p>On 14 June 2021, <b class="good">42,888</b> nationality lists gained the right number of slots. At the same time, <b class="bad">93,449</b> lists of artist IDs lost it. A full rollback would undo both changes.</p>
+<section>
+<small>01 / Try the investigator</small>
+<h2>Which edit explains the loss?</h2>
+<p>A small symbolic AI takes the first 32 distinct populated ID strings, searches 1,561 possible programs of up to two edits and keeps every shortest match. Four survive. Test them below.</p>
+<div class="card">
+<label for="probe"><small>Input to the four programs</small></label>
+<input id="probe" value="162541|162542" maxlength="32" spellcheck="false" autocomplete="off">
+<div class="buttons">
+<button id="bench" type="button" aria-pressed="true">Tiffany bench</button>
+<button id="synthetic" type="button" aria-pressed="false">Try a counterexample</button>
+</div>
+<div id="rules"></div>
+<p id="status" aria-live="polite"></p>
+<p class="muted">The counterexample is deliberately outside the format used by the museum. It shows why matching every observed row cannot identify the original software.</p>
+</div>
+<details><summary>Inspect the 32 examples that teach the programs</summary>
+<table><thead><tr><th>Object</th><th>Earlier</th><th>Later</th></tr></thead><tbody id="samples"></tbody></table>
+</details>
+</section>
+<section id="order">
+<small>02 / Counting links misses the swap</small>
+<h2>When a deer points to a dog.</h2>
+<p>In both exports, <a href="https://www.metmuseum.org/art/collection/search/5814">object 5814</a> has the same four labels in the same order. The same four Wikidata links appear in both. Only their positions change. Switch between the exports and compare each link with another object carrying just that label.</p>
+<div class="card">
+<div class="buttons"><button type="button" id="older" aria-pressed="true">June 2021</button><button type="button" id="later" aria-pressed="false">December 2026</button></div>
+<table>
+<thead><tr><th scope="col">Label</th><th scope="col">Link at this position</th><th scope="col">Single-tag reference</th></tr></thead>
+<tbody><tr><th scope="row">Animals</th><td>Q729</td><td><a href="https://www.metmuseum.org/art/collection/search/2375">Q729</a></td></tr>
+<tr><th scope="row">Boars</th><td>Q58697</td><td><a href="https://www.metmuseum.org/art/collection/search/26144">Q58697</a></td></tr>
+<tr><th scope="row">Deer</th><td><strong id="deer"></strong></td><td><a href="https://www.metmuseum.org/art/collection/search/3100">Q685795</a></td></tr>
+<tr><th scope="row">Dogs</th><td><strong id="dog"></strong></td><td><a href="https://www.metmuseum.org/art/collection/search/632">Q144</a></td></tr></tbody>
+</table>
+<p id="diff" aria-live="polite"></p>
+<p class="muted">Reference links open the museum objects. To see exactly what the earlier export said, <a href="order/example-2021.csv" download>download the five original rows</a> and <a href="order/example-2026.csv" download>their later versions</a>. The extracts retain the key and three relevant fields.</p>
+</div>
+<p>Among 89,355 matching objects with unchanged multi-tag strings, 442 Wikidata lists changed only in order, counting blank positions. In 433, the populated values themselves changed order. Single-tag records gave an unambiguous comparison for 277. In every one the later order agreed and the earlier one did not. We left 165 unresolved. In the parallel Getty AAT lists there were no order-only changes.</p>
+<p class="muted">This exploratory comparison uses June 2021 and December 2026 exports. Agreement with a reference sequence cannot establish the intended pairing or explain why the order changed. <a href="https://github.com/Kapersky1337/keep-the-fix/tree/main/order">Reproduce the comparison</a>.</p>
+</section>
+<section id="stress">
+<small>03 / A test with a known answer</small>
+<h2>95% agreement. One branch missed entirely.</h2>
+<p>Imagine two departments. Most records lose a separator and a digit. A smaller department deliberately keeps both IDs intact. What happens if you learn one rule across the museum?</p>
+<div class="card">
+<div class="buttons"><button id="pooled" type="button" aria-pressed="true">Whole collection</button><button id="split" type="button" aria-pressed="false">By department</button></div>
+<div id="groups" aria-live="polite"></div>
+<p class="muted">Synthetic records · 20,000 rows · 128 training examples. An observed review group needs at least 16 held-out rows and 80% agreement. A suggestion never changes the file.</p>
+</div>
+<p>In a separate simulation of two reordered exports with 1,001,001 rows each, 988,000 keys could be compared safely. Seven planted exceptions were in training. The checker found all 49,993 others in the test. A local run took 14.56 seconds with 56 MiB of peak resident memory plus temporary disk space.</p>
+<p class="muted">These trials deliberately include a rule the tool can express. Real files may contain other transformations and unmarked subgroups. <a href="https://github.com/Kapersky1337/keep-the-fix/tree/main/scale">Inspect the generator, assumptions and measurements</a>.</p>
+</section>
+<small>Before publication</small>
+<h2>Ask the person who owns the data.</h2>
+<p>Each program reproduced the later value for all 63,791 other distinct ID strings. Yet 6,059 later strings corresponded to more than one earlier string. A confident guess about the missing digit could give the wrong person credit.</p>
+<p>The prototype leaves the files untouched. A curator can compare the paired records, keep the useful blank and investigate the damaged IDs.</p>
+<p class="muted">This retrospective test uses a previously documented export problem. Agreement measures how well the programs describe that change. It does not measure attribution accuracy. The example learner runs in your browser. Full-file counts come from a separate local audit of the two releases.</p>
+<footer>
+<span>The Met · Open Access data · CC0</span>
+<a href="https://github.com/Kapersky1337/keep-the-fix">Get the code</a>
+<a href="https://github.com/metmuseum/openaccess/commit/117ac604063d2ec5beef39bff30f5da588f87077">Earlier file</a>
+<a href="https://github.com/metmuseum/openaccess/commit/26f972959e9555e6eb6ce6a7d8109af23eb56a28">Later file</a>
+<a href="https://github.com/Kapersky1337/the-missing-digit/tree/main/keys/history">Background</a>
+</footer>
+</main>
+<script>
+"use strict";
+const data=@@DATA@@;
+const edits=[
+ ["Trim",s=>s.trim()],["Lowercase",s=>s.toLowerCase()],["Uppercase",s=>s.toUpperCase()],
+ ["Remove leading zeros",s=>s.replace(/^0+/,"")],["Keep digits",s=>s.replace(/[^0-9]/g,"")],
+ ["Remove whitespace",s=>s.replace(/\s/g,"")]
+];
+for(const n of [1,2,3]){
+ edits.push(["Drop first "+n,s=>s.slice(n)],["Drop final "+n,s=>s.slice(0,-n)]);
+}
+for(const sep of ["|",",",";",":","-","/",".","_"," "]){
+ const name=sep==="|"?"bars":sep;
+ edits.push(["Remove "+name,s=>s.split(sep).join("")],["Keep first part",s=>s.split(sep)[0]],["Keep last part",s=>s.split(sep).at(-1)]);
+}
+function run(program,text){
+ for(const [,apply] of program) text=apply(text);
+ return text;
+}
+function learn(){
+ const groups=[[[]],edits.map(a=>[a]),edits.flatMap(a=>edits.map(b=>[a,b]))];
+ for(const group of groups) {
+  const matches=group.filter(p=>data.every(([,a,b])=>run(p,a)===b));
+  if(matches.length>0)return matches;
+ }
+ return [];
+}
+const rules=learn();
+const el=id=>document.getElementById(id);
+function order(later){
+ for(const [id,code] of [["deer",later?"Q685795":"Q144"],["dog",later?"Q144":"Q685795"]]){
+  el(id).textContent=code;
+  el(id).className=later?"good":"bad";
+ }
+ el("diff").textContent=later?"4 of 4 positions match the earlier single-tag references.":"2 of 4 positions match. The last two links are reversed.";
+ el("older").setAttribute("aria-pressed",String(!later));
+ el("later").setAttribute("aria-pressed",String(later));
+}
+function compare(split){
+ const rows=split?[["Main department",18878,18878],["Smaller department",0,994]]:[["Whole collection",18878,19872]];
+ const lines=rows.map(([label,n,d])=>{
+  const p=document.createElement("p");
+  p.textContent=label+" · "+n.toLocaleString("en-US")+" of "+d.toLocaleString("en-US")+" agree ("+(100*n/d).toFixed(1)+"%)";
+  return p;
+ });
+ const verdict=document.createElement("strong");
+ const pass=rows.every(([,n,d])=>d>=16&&5*n>=4*d);
+ verdict.textContent=pass?"Candidate for review":"Unresolved. The smaller department follows a different rule.";
+ verdict.className=pass?"good":"bad";
+ el("groups").replaceChildren(...lines,verdict);
+ el("pooled").setAttribute("aria-pressed",String(!split));
+ el("split").setAttribute("aria-pressed",String(split));
+}
+el("older").addEventListener("click",()=>order(false));
+el("later").addEventListener("click",()=>order(true));
+el("pooled").addEventListener("click",()=>compare(false));
+el("split").addEventListener("click",()=>compare(true));
+order(false);
+compare(false);
+function show(){
+ const value=el("probe").value;
+ const results=rules.map(p=>run(p,value));
+ const n=new Set(results).size;
+ const rows=rules.map((program,i)=>{
+  const row=document.createElement("div");
+  row.className="rule";
+  const heading=document.createElement("span");
+  heading.textContent=program.map(([label])=>label).join(" → ");
+  const answer=document.createElement("output");
+  answer.textContent=results[i]||"∅ empty";
+  row.append(heading,answer);
+  return row;
+ });
+ el("rules").replaceChildren(...rows);
+ el("status").textContent=n===1?"All four programs agree on this input.":n+" different outputs. Ask for a source record before deciding.";
+ el("bench").setAttribute("aria-pressed",String(value==="162541|162542"));
+ el("synthetic").setAttribute("aria-pressed",String(value==="A3|"));
+}
+for(const sample of data){
+ const tr=document.createElement("tr");
+ for(const item of sample){const td=document.createElement("td");td.textContent=item;tr.append(td);}
+ el("samples").append(tr);
+}
+for(const [button,value] of [["bench","162541|162542"],["synthetic","A3|"]]){
+ el(button).addEventListener("click",()=>{el("probe").value=value;show();});
+}
+el("probe").addEventListener("input",show);
+show();
+</script>
+</html>

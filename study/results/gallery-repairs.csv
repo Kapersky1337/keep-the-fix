@@ -1,0 +1,193 @@
+release,kind,file,columns,count,followed,put right,first after days,last after days,line on the note
+2021-08-01,emptied,objects.csv,locationid,22,22,16,31,549,22 cells lost their value
+2021-09-01,emptied,objects.csv,medium,55,55,0,,,55 cells lost their value
+2021-09-01,keys-repeated,objects_text_entries.csv,objectid + text,1,1,0,,,1 value of “objectid and text” is used by more than one record
+2021-10-01,rows-gone,media_items.csv,,580,580,565,31,31,580 records are gone
+2021-10-01,emptied,objects.csv,locationid,28,28,21,31,1859,28 cells lost their value
+2021-10-01,keys-repeated,objects_text_entries.csv,objectid + text,1,1,0,,,1 value of “objectid and text” is used by more than one record
+2021-12-01,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,3,3,3,577,1247,3 values of “tmslocationid” are used by more than one record
+2022-01-01,keys-repeated,objects_text_entries.csv,objectid + text,1,1,0,,,1 value of “objectid and text” is used by more than one record
+2022-02-01,emptied,objects.csv,locationid,72,72,9,181,1130,72 cells lost their value
+2022-02-01,rows-gone,locations.csv,,23,23,23,181,181,23 records are gone
+2022-02-01,rows-gone,preferred_locations_tms_locations.csv,,23,23,23,212,212,23 records are gone
+2022-03-01,emptied,objects.csv,locationid,528,528,319,122,858,528 cells lost their value
+2022-03-01,rows-gone,locations.csv,,224,224,216,122,814,224 records are gone
+2022-03-01,rows-gone,preferred_locations_tms_locations.csv,,224,224,212,153,671,224 records are gone
+2022-04-01,emptied,objects.csv,locationid,289,289,18,30,1340,289 cells lost their value
+2022-04-01,emptied,objects.csv,volume,120,120,0,,,120 cells lost their value
+2022-05-01,rule,objects.csv,title,22,22,0,,,Drop the last 3 characters
+2022-05-01,links-broken,locations.csv,room,11,11,11,31,31,11 links point to a record that is not there
+2022-05-01,rows-gone,preferred_locations.csv,,8,8,0,,,8 records are gone
+2022-05-01,keys-repeated,objects_text_entries.csv,objectid + text,1,1,1,184,184,1 value of “objectid and text” is used by more than one record
+2022-06-01,emptied,objects.csv,locationid,87,87,55,30,722,87 cells lost their value
+2022-06-01,rows-gone,locations.csv,,21,21,21,245,722,21 records are gone
+2022-06-01,rows-gone,preferred_locations_tms_locations.csv,,21,21,19,722,722,21 records are gone
+2022-06-01,links-broken,constituents_text_entries.csv,constituentid,1,1,0,,,1 link points to a record that is not there
+2022-07-01,emptied,objects.csv,locationid,330,330,242,62,1586,330 cells lost their value
+2022-07-01,rows-gone,locations.csv,,127,127,127,215,215,127 records are gone
+2022-07-01,rows-gone,preferred_locations_tms_locations.csv,,127,127,127,243,243,127 records are gone
+2022-07-01,keys-repeated,preferred_locations.csv,locationkey,1,1,1,692,692,1 value of “locationkey” is used by more than one record
+2022-07-01,links-broken,locations.csv,room,1,1,1,304,304,1 link points to a record that is not there
+2022-08-01,emptied,objects.csv,locationid,39,39,5,365,949,39 cells lost their value
+2022-08-01,rows-gone,locations.csv,,12,12,11,243,243,12 records are gone
+2022-08-01,keys-repeated,preferred_locations.csv,locationkey,1,1,0,,,1 value of “locationkey” is used by more than one record
+2022-09-01,emptied,published_images.csv,maxpixels,1399,1399,0,,,"1,399 cells lost their value"
+2022-09-01,emptied,objects.csv,locationid,60,60,51,61,1126,60 cells lost their value
+2022-09-01,keys-repeated,objects_historical_data.csv,objectid + forwardtext,1,1,0,,,1 value of “objectid and forwardtext” is used by more than one record
+2022-09-01,keys-repeated,objects_text_entries.csv,objectid + text,1,1,0,,,1 value of “objectid and text” is used by more than one record
+2022-10-01,emptied,published_images.csv,maxpixels,253,253,1,365,365,253 cells lost their value
+2022-10-01,emptied,objects.csv,locationid,26,26,12,151,600,26 cells lost their value
+2022-11-01,file-gone,objects_altnums.csv,,65091,1,0,,,objects_altnums.csv is missing from this release
+2022-11-01,emptied,objects.csv,locationid,108,108,0,,,108 cells lost their value
+2022-11-01,rows-gone,locations.csv,,24,24,24,151,151,24 records are gone
+2022-11-01,rows-gone,preferred_locations_tms_locations.csv,,24,24,24,151,151,24 records are gone
+2022-12-01,rows-gone,published_images.csv,,9894,9894,0,,,"9,894 records are gone"
+2022-12-01,emptied,objects.csv,locationid,64,64,8,243,1035,64 cells lost their value
+2022-12-01,rows-gone,locations.csv,,60,60,60,121,852,60 records are gone
+2022-12-01,rows-gone,preferred_locations_tms_locations.csv,,60,60,54,121,121,60 records are gone
+2022-12-01,keys-repeated,alternative_identifiers.csv,identifier,3,3,0,,,3 values of “identifier” are used by more than one record
+2022-12-01,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,3,3,3,212,212,3 values of “tmslocationid” are used by more than one record
+2022-12-01,keys-repeated,objects_text_entries.csv,objectid + text,1,1,0,,,1 value of “objectid and text” is used by more than one record
+2023-01-01,rows-gone,published_images.csv,,12507,12507,0,,,"12,507 records are gone"
+2023-02-01,rows-gone,published_images.csv,,13121,13121,1,59,59,"13,121 records are gone"
+2023-02-01,emptied,objects.csv,locationid,280,280,162,181,851,280 cells lost their value
+2023-02-01,rule,objects.csv,displaydate,107,107,0,,,"Keep what comes before the first “,”"
+2023-02-01,rows-gone,locations.csv,,91,91,91,181,181,91 records are gone
+2023-02-01,rows-gone,preferred_locations_tms_locations.csv,,91,91,91,181,181,91 records are gone
+2023-02-01,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,1,1,1,150,150,1 value of “tmslocationid” is used by more than one record
+2023-03-01,rows-gone,published_images.csv,,10008,10008,0,,,"10,008 records are gone"
+2023-03-01,emptied,objects.csv,locationid,146,146,71,31,1343,146 cells lost their value
+2023-03-01,rows-gone,locations.csv,,84,84,66,153,737,84 records are gone
+2023-03-01,rows-gone,preferred_locations_tms_locations.csv,,68,68,49,153,449,68 records are gone
+2023-03-01,keys-repeated,objects_historical_data.csv,objectid + forwardtext,1,1,0,,,1 value of “objectid and forwardtext” is used by more than one record
+2023-04-01,rows-gone,published_images.csv,,3046,3046,0,,,"3,046 records are gone"
+2023-04-01,emptied,objects.csv,locationid,82,82,60,30,418,82 cells lost their value
+2023-04-01,emptied,published_images.csv,maxpixels,69,69,0,,,69 cells lost their value
+2023-04-01,links-broken,constituents_text_entries.csv,constituentid,1,1,1,30,30,1 link points to a record that is not there
+2023-05-01,emptied,objects.csv,locationid,22,22,16,31,388,22 cells lost their value
+2023-05-01,keys-repeated,alternative_identifiers.csv,identifier,9,9,5,92,92,9 values of “identifier” are used by more than one record
+2023-06-01,emptied,published_images.csv,maxpixels,139,139,0,,,139 cells lost their value
+2023-06-01,columns-gone,constituents.csv,uuid,1,1,1,1051,1051,“uuid” is no longer in the file
+2023-06-01,columns-gone,objects.csv,uuid,1,1,1,1051,1051,“uuid” is no longer in the file
+2023-07-01,emptied,objects.csv,locationid,94,94,7,31,615,94 cells lost their value
+2023-07-01,rows-gone,locations.csv,,46,46,46,92,615,46 records are gone
+2023-07-01,rows-gone,preferred_locations_tms_locations.csv,,46,46,16,123,123,46 records are gone
+2023-07-01,keys-repeated,alternative_identifiers.csv,identifier,2,2,0,,,2 values of “identifier” are used by more than one record
+2023-07-01,keys-repeated,objects_text_entries.csv,objectid + text,1,1,1,327,327,1 value of “objectid and text” is used by more than one record
+2023-08-01,emptied,objects.csv,locationid,368,368,270,296,1218,368 cells lost their value
+2023-08-01,rows-gone,locations.csv,,129,129,128,153,584,129 records are gone
+2023-08-01,rows-gone,preferred_locations_tms_locations.csv,,129,129,125,153,296,129 records are gone
+2023-08-01,keys-repeated,alternative_identifiers.csv,identifier,1,1,0,,,1 value of “identifier” is used by more than one record
+2023-09-01,emptied,objects.csv,locationid,103,103,10,265,553,103 cells lost their value
+2023-09-01,rows-gone,locations.csv,,74,74,69,91,553,74 records are gone
+2023-09-01,rows-gone,preferred_locations_tms_locations.csv,,74,74,20,91,91,74 records are gone
+2023-09-01,keys-repeated,alternative_identifiers.csv,identifier,1,1,0,,,1 value of “identifier” is used by more than one record
+2023-10-01,emptied,objects.csv,locationid,53,53,7,31,578,53 cells lost their value
+2023-10-01,rows-gone,locations.csv,,27,27,27,92,639,27 records are gone
+2023-10-01,rows-gone,preferred_locations_tms_locations.csv,,27,27,24,92,92,27 records are gone
+2023-12-01,emptied,published_images.csv,maxpixels,101,101,0,,,101 cells lost their value
+2023-12-01,keys-repeated,alternative_identifiers.csv,identifier,19,19,0,,,19 values of “identifier” are used by more than one record
+2024-02-01,emptied,objects.csv,locationid,22,22,9,400,400,22 cells lost their value
+2024-02-01,rows-gone,locations.csv,,18,18,18,425,425,18 records are gone
+2024-02-01,rows-gone,preferred_locations_tms_locations.csv,,18,18,0,,,18 records are gone
+2024-02-01,keys-repeated,alternative_identifiers.csv,identifier,1,1,1,731,731,1 value of “identifier” is used by more than one record
+2024-02-01,keys-repeated,objects_historical_data.csv,objectid + forwardtext,1,1,0,,,1 value of “objectid and forwardtext” is used by more than one record
+2024-02-01,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,1,1,0,,,1 value of “tmslocationid” is used by more than one record
+2024-05-23,emptied,published_images.csv,maxpixels,471,471,0,,,471 cells lost their value
+2024-05-23,emptied,objects.csv,locationid,407,407,153,288,800,407 cells lost their value
+2024-05-23,rule,published_images.csv,depictstmsobjectid,100,100,0,,,"Drop the last 2 characters, then put “19355” at the end, then drop the first 3 characters"
+2024-05-23,rule,published_images.csv,depictstmsobjectid,100,100,0,,,"Drop the last 2 characters, then drop the last 3 characters, then put “19354” at the end"
+2024-05-23,rows-gone,locations.csv,,87,87,72,288,288,87 records are gone
+2024-05-23,rows-gone,preferred_locations_tms_locations.csv,,87,87,0,,,87 records are gone
+2024-05-23,rule,objects.csv,displaydate,25,25,0,,,Keep only the digits
+2024-05-23,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,7,7,7,9,288,7 values of “tmslocationid” are used by more than one record
+2024-05-23,keys-repeated,alternative_identifiers.csv,identifier,3,3,0,,,3 values of “identifier” are used by more than one record
+2024-05-23,keys-repeated,objects_historical_data.csv,objectid + forwardtext,2,2,0,,,2 values of “objectid and forwardtext” are used by more than one record
+2024-05-23,keys-repeated,objects_text_entries.csv,objectid + text,1,1,0,,,1 value of “objectid and text” is used by more than one record
+2024-05-23,keys-repeated,preferred_locations.csv,locationkey,1,1,0,,,1 value of “locationkey” is used by more than one record
+2024-05-23,links-broken,locations.csv,room,1,1,0,,,1 link points to a record that is not there
+2024-06-01,emptied,objects.csv,locationid,364,364,3,279,279,364 cells lost their value
+2024-06-01,rows-gone,locations.csv,,29,29,28,365,365,29 records are gone
+2024-06-01,rows-gone,preferred_locations_tms_locations.csv,,29,29,28,365,365,29 records are gone
+2024-07-06,emptied,objects.csv,locationid,64,64,9,244,850,64 cells lost their value
+2025-03-07,emptied,objects.csv,portfolio,11452,11452,0,,,"11,452 cells lost their value"
+2025-03-07,emptied,published_images.csv,maxpixels,715,715,0,,,715 cells lost their value
+2025-03-07,emptied,objects.csv,subclassification,451,451,0,,,451 cells lost their value
+2025-03-07,links-broken,published_images.csv,depictstmsobjectid,133,133,11,55,269,133 links point to a record that is not there
+2025-03-07,emptied,objects.csv,locationid,117,117,16,25,451,117 cells lost their value
+2025-03-07,rule,objects.csv,portfolio,99,99,0,,,"Keep what comes before the first “,”"
+2025-03-07,rows-gone,locations.csv,,71,71,63,25,606,71 records are gone
+2025-03-07,rows-gone,preferred_locations_tms_locations.csv,,24,24,19,25,406,24 records are gone
+2025-03-07,keys-repeated,alternative_identifiers.csv,identifier,9,9,0,,,9 values of “identifier” are used by more than one record
+2025-03-07,keys-repeated,objects_text_entries.csv,objectid + text,8,8,0,,,8 values of “objectid and text” are used by more than one record
+2025-03-07,keys-repeated,objects_historical_data.csv,objectid + forwardtext,1,1,0,,,1 value of “objectid and forwardtext” is used by more than one record
+2025-04-01,links-broken,published_images.csv,depictstmsobjectid,835,835,353,30,548,835 links point to a record that is not there
+2025-04-01,emptied,published_images.csv,maxpixels,487,487,0,,,487 cells lost their value
+2025-04-01,emptied,objects.csv,locationid,33,33,5,30,581,33 cells lost their value
+2025-04-01,rows-gone,locations.csv,,23,23,23,91,91,23 records are gone
+2025-04-01,rows-gone,preferred_locations_tms_locations.csv,,23,23,23,91,91,23 records are gone
+2025-05-01,links-broken,published_images.csv,depictstmsobjectid,521,521,174,31,518,521 links point to a record that is not there
+2025-05-01,emptied,objects.csv,locationid,209,209,4,31,551,209 cells lost their value
+2025-05-01,emptied,published_images.csv,maxpixels,64,64,0,,,64 cells lost their value
+2025-05-01,rows-gone,locations.csv,,54,54,32,31,579,54 records are gone
+2025-05-01,rows-gone,preferred_locations_tms_locations.csv,,35,35,17,31,579,35 records are gone
+2025-05-01,keys-repeated,alternative_identifiers.csv,identifier,1,1,0,,,1 value of “identifier” is used by more than one record
+2025-06-01,links-broken,published_images.csv,depictstmsobjectid,29,29,11,61,214,29 links point to a record that is not there
+2025-06-01,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,6,6,6,320,487,6 values of “tmslocationid” are used by more than one record
+2025-07-01,rows-gone,published_images.csv,,80066,0,0,,,"80,066 records are gone"
+2025-07-01,links-broken,published_images.csv,depictstmsobjectid,43,43,18,31,184,43 links point to a record that is not there
+2025-07-01,rule,objects.csv,medium,36,36,0,,,Keep what comes before the first space
+2025-07-01,emptied,objects.csv,locationid,33,33,0,,,33 cells lost their value
+2025-08-01,links-broken,published_images.csv,depictstmsobjectid,605,605,88,31,426,605 links point to a record that is not there
+2025-08-01,emptied,objects.csv,locationid,31,31,6,31,365,31 cells lost their value
+2025-09-01,emptied,objects.csv,locationid,210,210,8,61,334,210 cells lost their value
+2025-09-01,emptied,published_images.csv,maxpixels,191,191,0,,,191 cells lost their value
+2025-09-01,links-broken,published_images.csv,depictstmsobjectid,43,43,2,30,30,43 links point to a record that is not there
+2025-09-01,rows-gone,locations.csv,,24,24,9,30,30,24 records are gone
+2025-09-01,rows-gone,preferred_locations_tms_locations.csv,,22,22,7,30,30,22 records are gone
+2025-10-01,links-broken,published_images.csv,depictstmsobjectid,141,141,49,92,198,141 links point to a record that is not there
+2025-10-01,emptied,objects.csv,locationid,56,56,5,151,426,56 cells lost their value
+2025-10-01,keys-repeated,objects_historical_data.csv,objectid + forwardtext,2,2,0,,,2 values of “objectid and forwardtext” are used by more than one record
+2025-10-01,keys-repeated,alternative_identifiers.csv,identifier,1,1,0,,,1 value of “identifier” is used by more than one record
+2025-10-01,keys-repeated,object_associations.csv,childobjectid,1,1,0,,,1 value of “childobjectid” is used by more than one record
+2025-10-01,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,1,1,0,,,1 value of “tmslocationid” is used by more than one record
+2025-11-01,emptied,objects.csv,locationid,34,34,4,273,334,34 cells lost their value
+2025-11-01,rows-gone,locations.csv,,32,32,28,273,395,32 records are gone
+2025-11-01,rows-gone,preferred_locations_tms_locations.csv,,29,29,28,273,395,29 records are gone
+2025-11-01,links-broken,published_images.csv,depictstmsobjectid,16,16,0,,,16 links point to a record that is not there
+2025-12-01,emptied,objects.csv,locationid,424,424,1,31,31,424 cells lost their value
+2025-12-01,links-broken,published_images.csv,depictstmsobjectid,34,34,0,,,34 links point to a record that is not there
+2025-12-01,rows-gone,locations.csv,,31,31,22,137,137,31 records are gone
+2026-01-01,links-broken,published_images.csv,depictstmsobjectid,2230,2230,1333,31,273,"2,230 links point to a record that is not there"
+2026-01-01,emptied,published_images.csv,maxpixels,28,28,0,,,28 cells lost their value
+2026-01-01,emptied,objects.csv,locationid,21,21,7,212,212,21 cells lost their value
+2026-02-01,emptied,objects.csv,locationid,297,297,21,242,275,297 cells lost their value
+2026-02-01,rows-gone,locations.csv,,34,34,0,,,34 records are gone
+2026-02-01,keys-repeated,alternative_identifiers.csv,identifier,1,1,0,,,1 value of “identifier” is used by more than one record
+2026-03-01,emptied,objects.csv,locationid,57,57,4,247,275,57 cells lost their value
+2026-03-01,emptied,published_images.csv,maxpixels,35,35,0,,,35 cells lost their value
+2026-04-17,links-broken,published_images.csv,depictstmsobjectid,89,89,18,75,167,89 links point to a record that is not there
+2026-04-17,rows-gone,preferred_locations_tms_locations.csv,,42,42,0,,,42 records are gone
+2026-04-17,keys-repeated,alternative_identifiers.csv,identifier,1,1,0,,,1 value of “identifier” is used by more than one record
+2026-05-01,rows-gone,published_images.csv,,2403,2403,55,31,153,"2,403 records are gone"
+2026-05-01,keys-repeated,object_associations.csv,childobjectid,15,15,0,,,15 values of “childobjectid” are used by more than one record
+2026-07-01,file-gone,media_relationships.csv,,2983,1,0,,,media_relationships.csv is missing from this release
+2026-07-01,file-gone,media_items.csv,,2685,1,0,,,media_items.csv is missing from this release
+2026-07-01,rows-gone,published_images.csv,,1353,1353,1,125,125,"1,353 records are gone"
+2026-07-01,emptied,published_images.csv,maxpixels,255,255,0,,,255 cells lost their value
+2026-07-01,emptied,objects.csv,locationid,50,50,9,31,31,50 cells lost their value
+2026-08-01,emptied,objects.csv,locationid,31,31,1,94,94,31 cells lost their value
+2026-08-01,keys-repeated,alternative_identifiers.csv,identifier,2,2,0,,,2 values of “identifier” are used by more than one record
+2026-09-01,rule,objects.csv,displaydate,425,425,0,,,Keep what comes after the last space
+2026-09-01,emptied,objects.csv,locationid,44,44,2,30,30,44 cells lost their value
+2026-10-01,emptied,published_images.csv,maxpixels,439,439,0,,,439 cells lost their value
+2026-10-01,emptied,objects.csv,locationid,331,331,1,33,33,331 cells lost their value
+2026-10-01,rows-gone,locations.csv,,42,42,0,,,42 records are gone
+2026-10-01,rows-gone,preferred_locations_tms_locations.csv,,22,22,0,,,22 records are gone
+2026-10-01,keys-repeated,object_associations.csv,childobjectid,21,21,0,,,21 values of “childobjectid” are used by more than one record
+2026-10-01,keys-repeated,alternative_identifiers.csv,identifier,3,3,0,,,3 values of “identifier” are used by more than one record
+2026-11-03,emptied,objects.csv,locationid,28,28,1,28,28,28 cells lost their value
+2026-12-01,emptied,objects.csv,locationid,50,50,0,,,50 cells lost their value
+2026-12-01,keys-repeated,alternative_identifiers.csv,identifier,2,2,0,,,2 values of “identifier” are used by more than one record
+2026-12-01,links-broken,locations.csv,room,2,2,0,,,2 links point to a record that is not there
+2026-12-01,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,1,1,0,,,1 value of “tmslocationid” is used by more than one record

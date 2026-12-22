@@ -1,0 +1,40 @@
+2025-12-21  →  2025-12-28
+A plain comparison lists 9,761 changes.
+
+HOLD
+    9,003  records are gone
+           artworks.csv
+           26,961 records in the last release, 17,958 in this one.
+           12162  Vietnam Series: Helicopters
+           7251  Untitled (Body Buildings)
+           582  The Awakening
+
+      752  records are gone
+           artists.csv
+           4,071 records in the last release, 3,321 in this one. Nothing in this release still points to them.
+           8441  Keith Achepol
+           9278  Aric Obrosey
+           4104  Komar and Melamid
+
+KEEP
+        2  new records
+           artists.csv
+           Nothing already published was overwritten.
+           21040  Ligia Lewis
+           20294  Dorothy Wiley
+
+EVERYDAY EDITS
+        2  everyday edits
+           artists.csv · getty_ulan_id, wikidata_id
+           getty_ulan_id 1, wikidata_id 1
+           5496  500114619
+           11894  Q21290821
+
+        2  everyday edits
+           artworks.csv · classification, dimensions
+           classification 1, dimensions 1
+           2926  Models  →  Paintings
+           60672  Overall: 39 1/2 × 27 5/8in. (100.3 × 70.2 cm)   Frame: 41 3/4 × 30 5/8in. (106 × 77.8 c…  →  Sheet (sight): 39 × 27 5/8in. (99.1 × 70.2 cm)
+
+21,280 records checked in 0.34 s
+exit code 1

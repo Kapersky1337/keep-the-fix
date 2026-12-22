@@ -94,7 +94,7 @@ output{text-align:left}.buttons button{flex:auto}
 <p class="muted">Reference links open the museum objects. To see exactly what the earlier export said, <a href="order/example-2021.csv" download>download the five original rows</a> and <a href="order/example-2026.csv" download>their later versions</a>. The extracts retain the key and three relevant fields.</p>
 </div>
 <p>Among 89,355 matching objects with unchanged multi-tag strings, 442 Wikidata lists changed only in order, counting blank positions. In 433, the populated values themselves changed order. Single-tag records gave an unambiguous comparison for 277. In every one the later order agreed and the earlier one did not. We left 165 unresolved. In the parallel Getty AAT lists there were no order-only changes.</p>
-<p class="muted">This exploratory comparison uses June 2021 and December 2026 exports. Agreement with a reference sequence cannot establish the intended pairing or explain why the order changed. <a href="https://github.com/Kapersky1337/keep-the-fix/tree/main/order">Reproduce the comparison</a>.</p>
+<p class="muted">This exploratory comparison uses June 2021 and December 2026 exports. Agreement with a reference sequence cannot establish the intended pairing or explain why the order changed. <a href="https://github.com/Kapersky1337/keep-the-fix/tree/main/stage-3/order">Reproduce the comparison</a>.</p>
 </section>
 <section id="stress">
 <small>03 / A test with a known answer</small>
@@ -106,7 +106,7 @@ output{text-align:left}.buttons button{flex:auto}
 <p class="muted">Synthetic records · 20,000 rows · 128 training examples. An observed review group needs at least 16 held-out rows and 80% agreement. A suggestion never changes the file.</p>
 </div>
 <p>In a separate simulation of two reordered exports with 1,001,001 rows each, 988,000 keys could be compared safely. Seven planted exceptions were in training. The checker found all 49,993 others in the test. A local run took 14.56 seconds with 56 MiB of peak resident memory plus temporary disk space.</p>
-<p class="muted">These trials deliberately include a rule the tool can express. Real files may contain other transformations and unmarked subgroups. <a href="https://github.com/Kapersky1337/keep-the-fix/tree/main/scale">Inspect the generator, assumptions and measurements</a>.</p>
+<p class="muted">These trials deliberately include a rule the tool can express. Real files may contain other transformations and unmarked subgroups. <a href="https://github.com/Kapersky1337/keep-the-fix/tree/main/stage-3/scale">Inspect the generator, assumptions and measurements</a>.</p>
 </section>
 <small>Before publication</small>
 <h2>Ask the person who owns the data.</h2>
@@ -115,7 +115,7 @@ output{text-align:left}.buttons button{flex:auto}
 <p class="muted">This retrospective test uses a previously documented export problem. Agreement measures how well the programs describe that change. It does not measure attribution accuracy. The example learner runs in your browser. Full-file counts come from a separate local audit of the two releases.</p>
 <footer>
 <span>The Met · Open Access data · CC0</span>
-<a href="https://github.com/Kapersky1337/keep-the-fix">Get the code</a>
+<a href="https://github.com/Kapersky1337/keep-the-fix/tree/main/stage-3">Get the code</a>
 <a href="https://github.com/metmuseum/openaccess/commit/117ac604063d2ec5beef39bff30f5da588f87077">Earlier file</a>
 <a href="https://github.com/metmuseum/openaccess/commit/26f972959e9555e6eb6ce6a7d8109af23eb56a28">Later file</a>
 <a href="https://github.com/Kapersky1337/the-missing-digit/tree/main/keys/history">Background</a>

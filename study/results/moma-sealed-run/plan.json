@@ -1,0 +1,377 @@
+[
+{
+"day": "2024-12-03",
+"files": {
+"Artists.csv": "2024-12-03-Artists.csv.gz",
+"Artworks.csv": "2024-12-03-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "95ca02bf9fc3dcb0d53c3624dcb2e5aa2c2306a6a700e797fa427ed299d65800",
+"Artworks.csv": "9c6f421de74014f042c707f1ab268a53617d7439aaf6aea3449780ec7590d72f"
+},
+"bytes": {
+"Artists.csv": 1031359,
+"Artworks.csv": 70995166
+}
+},
+{
+"day": "2025-01-07",
+"files": {
+"Artists.csv": "2025-01-07-Artists.csv.gz",
+"Artworks.csv": "2025-01-07-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "f07c3a27469a7eeca76689543f4587ba425f512bf4cf66d50ef2de626449ac60",
+"Artworks.csv": "92d065dca8d59df3044fefcfca9253c12ce51b0a67777af6e6e5de99b6453be5"
+},
+"bytes": {
+"Artists.csv": 1031288,
+"Artworks.csv": 71010157
+}
+},
+{
+"day": "2025-02-04",
+"files": {
+"Artists.csv": "2025-02-04-Artists.csv.gz",
+"Artworks.csv": "2025-02-04-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "cc23b4db1783e93a6397a22f3eb7619a0182acad535fcb3bed73b9a1097c8006",
+"Artworks.csv": "ce6e982883d25c8e8e2ebea7c432e44fd62591b8c9c5a0f3b1959fe2aed63b22"
+},
+"bytes": {
+"Artists.csv": 1032244,
+"Artworks.csv": 71043607
+}
+},
+{
+"day": "2025-03-04",
+"files": {
+"Artists.csv": "2025-03-04-Artists.csv.gz",
+"Artworks.csv": "2025-03-04-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "c2f8a10bd7a7abf44e44c6b2473a761e38128d579ee61cfaf40431882419c664",
+"Artworks.csv": "84c1b70e89e4a921cecc513772632f3435e0a5d74960055a689ca7ee78ff845c"
+},
+"bytes": {
+"Artists.csv": 1033517,
+"Artworks.csv": 71056963
+}
+},
+{
+"day": "2025-04-01",
+"files": {
+"Artists.csv": "2025-04-01-Artists.csv.gz",
+"Artworks.csv": "2025-04-01-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "35e9240d3f27d6bbcef280140ed387a34093b8b6e00112de245a32828ae049e7",
+"Artworks.csv": "089265ff5350f0204b5863166fc7768b04479462c56b301c5dc874240fefede7"
+},
+"bytes": {
+"Artists.csv": 1034443,
+"Artworks.csv": 71427500
+}
+},
+{
+"day": "2025-05-06",
+"files": {
+"Artists.csv": "2025-05-06-Artists.csv.gz",
+"Artworks.csv": "2025-05-06-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "111eea82a7da69ed4b39edaeb5f3c8284159ee9b0c5d698e12317ddf42e82005",
+"Artworks.csv": "f2ed94aaaf9c83e17162ba5eca7a77aac097584652152174d6c7bf1f5016ed28"
+},
+"bytes": {
+"Artists.csv": 1034646,
+"Artworks.csv": 71579463
+}
+},
+{
+"day": "2025-06-03",
+"files": {
+"Artists.csv": "2025-06-03-Artists.csv.gz",
+"Artworks.csv": "2025-06-03-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "6f749a2c2023955023b05361a9157fccb941cc218cb83ca2c045105fd6200a9e",
+"Artworks.csv": "bf864e71ff5024850067ea9868ec816d103973ba5e3d3c88b300d2218e1e2f31"
+},
+"bytes": {
+"Artists.csv": 1034822,
+"Artworks.csv": 71627812
+}
+},
+{
+"day": "2025-07-01",
+"files": {
+"Artists.csv": "2025-07-01-Artists.csv.gz",
+"Artworks.csv": "2025-07-01-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "a7d10b3b8a78d47a250338391a2982480d486d659e481d12f530cfc76c8028d7",
+"Artworks.csv": "b07d125800c2cf03179bf4af0b11cea50bb69ff888e0508945e07b33718dbea6"
+},
+"bytes": {
+"Artists.csv": 1037415,
+"Artworks.csv": 71984152
+}
+},
+{
+"day": "2025-08-05",
+"files": {
+"Artists.csv": "2025-08-05-Artists.csv.gz",
+"Artworks.csv": "2025-08-05-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "61921575f3b56c8dc63331d4cb5a187bfac15c042a9863fb90ced641a4bb839a",
+"Artworks.csv": "a37933696bbbc895d869a0b7ec3ccdd5ef35a094e2971342976659e28d460bab"
+},
+"bytes": {
+"Artists.csv": 1037922,
+"Artworks.csv": 72041065
+}
+},
+{
+"day": "2025-09-02",
+"files": {
+"Artists.csv": "2025-09-02-Artists.csv.gz",
+"Artworks.csv": "2025-09-02-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "b0319a55a31f7521bd2c9163dd77a039ff03cea63084dc0721d8ee549bc2273c",
+"Artworks.csv": "1174d93b214c8ed7bbfd6a820e80c5ae91f376f8d3ee98cecfefb56a4adcfd53"
+},
+"bytes": {
+"Artists.csv": 1038094,
+"Artworks.csv": 72071040
+}
+},
+{
+"day": "2025-10-07",
+"files": {
+"Artists.csv": "2025-10-07-Artists.csv.gz",
+"Artworks.csv": "2025-10-07-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "f0173d6d4c4cbe38a884a8550752c0a210499a9b7433d2e656b8845c14f7490e",
+"Artworks.csv": "d299c0519241c6529f579f9fd830af35c224c3144a88a00b0d78106c8df0d52a"
+},
+"bytes": {
+"Artists.csv": 1038070,
+"Artworks.csv": 72184144
+}
+},
+{
+"day": "2025-11-04",
+"files": {
+"Artists.csv": "2025-11-04-Artists.csv.gz",
+"Artworks.csv": "2025-11-04-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "315685fa65fe7dbae6c4ee2b414a63a369b13fcd0012c662b49ed7020983e4bb",
+"Artworks.csv": "79cb8a2699f8fbd899205cd3d646231814eb1c80868dbc3dc3eb5117362cb648"
+},
+"bytes": {
+"Artists.csv": 1038678,
+"Artworks.csv": 72243626
+}
+},
+{
+"day": "2025-12-02",
+"files": {
+"Artists.csv": "2025-12-02-Artists.csv.gz",
+"Artworks.csv": "2025-12-02-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "66c9bcb74a0def585cac9aa065fabb01fb5b80647683060ba7cc083cde1d6bda",
+"Artworks.csv": "01bbb90542363e4e1ecf5d4f706e4981aab4fe641cfcb30842009e5a2b20b29c"
+},
+"bytes": {
+"Artists.csv": 1040942,
+"Artworks.csv": 72343387
+}
+},
+{
+"day": "2026-01-06",
+"files": {
+"Artists.csv": "2026-01-06-Artists.csv.gz",
+"Artworks.csv": "2026-01-06-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "a9ef0198a352d40001f91a225dd55be51550f3781d7701c098ad3c6e2f0911f4",
+"Artworks.csv": "2e1247235be5e6fae5488985fd289a49309070f4d25e4575d260613e01b59c96"
+},
+"bytes": {
+"Artists.csv": 1041798,
+"Artworks.csv": 72389541
+}
+},
+{
+"day": "2026-02-03",
+"files": {
+"Artists.csv": "2026-02-03-Artists.csv.gz",
+"Artworks.csv": "2026-02-03-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "873e871edcc61d63b8ea200bffe221ff344fc2b650730a5140a74c9ab6cd2114",
+"Artworks.csv": "514c2fa262fedec7c1b621feaff6f71beb1730c9e1abbc75bde202894b9d1c1a"
+},
+"bytes": {
+"Artists.csv": 1042312,
+"Artworks.csv": 72441359
+}
+},
+{
+"day": "2026-03-03",
+"files": {
+"Artists.csv": "2026-03-03-Artists.csv.gz",
+"Artworks.csv": "2026-03-03-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "e4ba85651110ce33e4ed5ed5b57ed4c965b5ef8d47e8de1746061fdbc9e61870",
+"Artworks.csv": "7b762ebcbbe6d11dda2f70074c200518a95bee4b33a738a42cf23b1bce48c0d8"
+},
+"bytes": {
+"Artists.csv": 1044974,
+"Artworks.csv": 72484900
+}
+},
+{
+"day": "2026-04-07",
+"files": {
+"Artists.csv": "2026-04-07-Artists.csv.gz",
+"Artworks.csv": "2026-04-07-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "4e916f29676fc1ba11a1db86544f171566ffe2240976a52140e319f5ad127889",
+"Artworks.csv": "3622035d1adf1db64bb73828bfb9d862b01228cdbd22b923d31fcadc70d0b21a"
+},
+"bytes": {
+"Artists.csv": 1048911,
+"Artworks.csv": 72631025
+}
+},
+{
+"day": "2026-05-05",
+"files": {
+"Artists.csv": "2026-05-05-Artists.csv.gz",
+"Artworks.csv": "2026-05-05-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "97aecf99762fde6117140eaf277c2ef4ac6ba12c279b71c19f33db017f2c1fda",
+"Artworks.csv": "50f3eed8d46ac0f00294df356a73db7336e81e176b01c49cda692dd0c82c3ff6"
+},
+"bytes": {
+"Artists.csv": 1051696,
+"Artworks.csv": 72890106
+}
+},
+{
+"day": "2026-06-02",
+"files": {
+"Artists.csv": "2026-06-02-Artists.csv.gz",
+"Artworks.csv": "2026-06-02-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "a12b5a5e40a1d01663c3936683ff58a2eb09aab79a42ab692de630c5e1fd5035",
+"Artworks.csv": "103b9b8440e15d9b8cf2ec57be035473d596f3c5b60b3281ca640a8b544fdce2"
+},
+"bytes": {
+"Artists.csv": 1053260,
+"Artworks.csv": 72889985
+}
+},
+{
+"day": "2026-07-07",
+"files": {
+"Artists.csv": "2026-07-07-Artists.csv.gz",
+"Artworks.csv": "2026-07-07-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "958d8e1188f87734785aba1ffdfe1aae6fa26a58d1876d6560d4945b78a6efec",
+"Artworks.csv": "0415c8fa6d5c4c2864d7c7c2de9c7ffdecd258d720125443769543888c3cabce"
+},
+"bytes": {
+"Artists.csv": 1055121,
+"Artworks.csv": 72984526
+}
+},
+{
+"day": "2026-08-04",
+"files": {
+"Artists.csv": "2026-08-04-Artists.csv.gz",
+"Artworks.csv": "2026-08-04-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "67151d6ca2fe4af13ac25e5c88adb1438023e8c726db6302d17dc0add5af86d1",
+"Artworks.csv": "54b434b7ae356cffa80533451b9c854a1748019b8e7093baf844b909f66a58c0"
+},
+"bytes": {
+"Artists.csv": 1055187,
+"Artworks.csv": 73026461
+}
+},
+{
+"day": "2026-09-01",
+"files": {
+"Artists.csv": "2026-09-01-Artists.csv.gz",
+"Artworks.csv": "2026-09-01-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "87db6fbb596be7c2f2919d8e46e39abaebdcbfbdeb78d8f83fb326533dcf30d2",
+"Artworks.csv": "5319a07f8126c32278fa287b5047e3e9b8e3771c110eefaebf8ae38ba751f4be"
+},
+"bytes": {
+"Artists.csv": 1055493,
+"Artworks.csv": 73152139
+}
+},
+{
+"day": "2026-10-06",
+"files": {
+"Artists.csv": "2026-10-06-Artists.csv.gz",
+"Artworks.csv": "2026-10-06-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "4c4489a03a1b461745411a04bedabde4346dd1e89040e391be7814730bfa669c",
+"Artworks.csv": "1ab3e1720e26624a8c6dab8e23e3821a23435c8fc8dcad6aa7a8251a56e48ad6"
+},
+"bytes": {
+"Artists.csv": 1055804,
+"Artworks.csv": 73287812
+}
+},
+{
+"day": "2026-11-10",
+"files": {
+"Artists.csv": "2026-11-10-Artists.csv.gz",
+"Artworks.csv": "2026-11-10-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "55e598c30200d21b1cf2eaf2d8db516d1191fc0c26b5f71574ccd3a24acedbdd",
+"Artworks.csv": "3386a8b1d4e0149cd5912b213f27ee6d308c4bdc4eeb99b00308b8edfea4b1a6"
+},
+"bytes": {
+"Artists.csv": 1062006,
+"Artworks.csv": 73459738
+}
+},
+{
+"day": "2026-12-01",
+"files": {
+"Artists.csv": "2026-12-01-Artists.csv.gz",
+"Artworks.csv": "2026-12-01-Artworks.csv.gz"
+},
+"sha256": {
+"Artists.csv": "e239c631b5b6211a755b3fd235a30b861920bf3fa615968c2740bfaede4fe7ce",
+"Artworks.csv": "b233c327c48d51a885409b9fc0ae48e7c79ccef1cce9df697e46c8c1207648bd"
+},
+"bytes": {
+"Artists.csv": 1062747,
+"Artworks.csv": 73494895
+}
+}
+]

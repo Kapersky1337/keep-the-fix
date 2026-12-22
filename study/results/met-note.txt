@@ -1,0 +1,90 @@
+before.csv  →  after.csv
+A plain comparison lists 1,073,649 changes.
+
+HOLD
+  273,831  Remove every “|”, then drop the last character
+           after.csv · Constituent ID
+           What was cut off differs from record to record, so it cannot be put back from this file. 6,059 new values stand for more than one old value. Learned from 128 examples, then matched 63,695 values it had not seen. 4 rules fit equally well and agree on every value here. They would disagree on “A3|”.
+           259967  161869  →  16186
+           49779  12342  →  1234
+           370929  69001|69567|166372  →  690016956716637
+
+   93,449  lists no longer line up with “Artist Display Name”
+           after.csv · Constituent ID
+           273,831 of 273,831 lined up in the last release, 180,382 in this one.
+           35  1083|162539  →  108316253
+           354195  94692|162212|86982|94693  →  94692162212869829469
+           410420  163671|164905|164969  →  16367116490516496
+
+ASK
+  167,615  lists gained or lost blank places
+           after.csv · Artist Suffix
+           The entries and their order did not change.
+           1   
+           267193   
+           381347   
+
+KEEP
+  225,432  lists now line up with “Artist Display Name”
+           after.csv · Artist Prefix
+           48,399 of 273,831 lined up in the last release, 273,831 in this one. Blank places were added. The entries and their order did not change.
+           1   
+           274018   
+           384608   
+
+  109,416  lists now line up with “Artist Display Name”
+           after.csv · Artist Nationality
+           164,415 of 273,831 lined up in the last release, 273,831 in this one. Blank places were added. The entries and their order did not change.
+           2   
+           339458  American  →  American| 
+           668630   
+
+  101,856  lists now line up with “Artist Gender”
+           after.csv · Artist Suffix
+           162 of 102,018 lined up in the last release, 102,018 in this one. Blank places were added. The entries and their order did not change.
+           35   | 
+           350015   | 
+           408053   | 
+
+   63,927  lists now line up with “Artist Role”
+           after.csv · Artist Display Bio
+           207,805 of 271,732 lined up in the last release, 271,732 in this one. Blank places were added. The entries and their order did not change.
+           139   
+           362176   
+           469056   
+
+   63,815  lists now line up with “Artist Display Name”
+           after.csv · Artist End Date
+           210,016 of 273,831 lined up in the last release, 273,831 in this one. Blank places were added. The entries and their order did not change.
+           41            
+           349597  1714      |1704      |1695        →  1714      |          |1704      |1695      
+           420161            |          
+
+   63,116  lists now line up with “Artist Display Name”
+           after.csv · Artist Begin Date
+           210,715 of 273,831 lined up in the last release, 273,831 in this one. Blank places were added. The entries and their order did not change.
+           41            
+           349363  1598      |1495        →  1598      |          |1495      
+           418876            
+
+    3,375  lists now line up with “Tags”
+           after.csv · Tags AAT URL
+           205,205 of 208,580 lined up in the last release, 208,580 in this one. Blank places were added. The entries and their order did not change.
+           946  http://vocab.getty.edu/page/aat/300082981|http://vocab.getty.edu/page/aat/300025928|htt…  →  http://vocab.getty.edu/page/aat/300082981|http://vocab.getty.edu/page/aat/300025928|htt…
+           271476  http://vocab.getty.edu/page/aat/300047090  →  http://vocab.getty.edu/page/aat/300047090| 
+           372442  http://vocab.getty.edu/page/aat/300005182|http://vocab.getty.edu/page/aat/300025928|htt…  →  http://vocab.getty.edu/page/aat/300005182|http://vocab.getty.edu/page/aat/300025928|htt…
+
+    1,167  lists now line up with “Tags”
+           after.csv · Tags Wikidata URL
+           207,413 of 208,580 lined up in the last release, 208,580 in this one. Blank places were added. The entries and their order did not change.
+           4996   
+           197057  https://www.wikidata.org/wiki/Q40446  →  https://www.wikidata.org/wiki/Q40446| 
+           443184   
+
+       99  lists now line up with “Artist Display Name”
+           after.csv · Artist Alpha Sort
+           273,732 of 273,831 lined up in the last release, 273,831 in this one. Blank places were added. The entries and their order did not change.
+           2055   
+           211387   
+           491779  Lam, Wifredo  →  Lam, Wifredo| 
+

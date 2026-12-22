@@ -1,0 +1,256 @@
+{
+ "notch": {
+  "before": 26961,
+  "after": 17958,
+  "gone": 9003,
+  "back": 9002,
+  "next": 27015,
+  "share": 0.3339,
+  "artistsGone": 752,
+  "days": 100,
+  "shas": [
+   "9d2b1a9933cf933188f283216830183a9fa15fcf",
+   "8f44e76257270cd98a5b5088e025596d63e57eab",
+   "c4bd59300a5b87e430e7fa2a5cdb8464c96f8e06"
+  ]
+ },
+ "notchArtists": [
+  [
+   "Christian Marclay",
+   194,
+   0
+  ],
+  [
+   "Reginald Marsh",
+   188,
+   0
+  ],
+  [
+   "Unknown artist",
+   148,
+   0
+  ],
+  [
+   "Kenneth Hayes Miller",
+   134,
+   0
+  ],
+  [
+   "Guerrilla Girls",
+   120,
+   0
+  ],
+  [
+   "Armin Landeck",
+   97,
+   0
+  ],
+  [
+   "Brice Marden",
+   92,
+   0
+  ],
+  [
+   "Boris Margo",
+   85,
+   0
+  ],
+  [
+   "Joel Meyerowitz",
+   67,
+   0
+  ],
+  [
+   "Gordon Matta-Clark",
+   59,
+   0
+  ],
+  [
+   "Matt Mullican",
+   52,
+   0
+  ],
+  [
+   "Elizabeth Murray",
+   49,
+   0
+  ]
+ ],
+ "notchM": [
+  2142,
+  1905
+ ],
+ "hopper": [
+  [
+   "Edward Hopper",
+   3151,
+   2949
+  ]
+ ],
+ "readmeBefore": "over 26,000 works created by more than 4,000 artists",
+ "readmeAfter": "over 17,000 works created by more than 3,300 artists",
+ "readmeBack": "over 27,000 works created by more than 4,000 artists",
+ "credit": {
+  "changed": 17939,
+  "rule": 17573,
+  "distinct": 2274,
+  "rest": 366,
+  "spaces": 307,
+  "shear": 8
+ },
+ "circus": {
+  "runs": [
+   [
+    "2021-02-25",
+    true
+   ],
+   [
+    "2024-02-11",
+    false
+   ],
+   [
+    "2026-09-10",
+    true
+   ]
+  ],
+  "days": 942,
+  "title": "Calder's Circus",
+  "accession_number": "83.36.1-72",
+  "display_date": "1926–1931"
+ },
+ "last": {
+  "sha": "30d57df8f4ef0ac6f32b3e5092e70cf91608e96e",
+  "date": "2026-12-22T06:00:14Z",
+  "works": 27086,
+  "artists": 4132,
+  "missing": [
+   [
+    "68091",
+    "A Sublime Concealment of Time",
+    "21011"
+   ]
+  ]
+ },
+ "landau": {
+  "found": 89,
+  "hidden": 314
+ },
+ "met": {
+  "records": 476014,
+  "columns": 54,
+  "sha256": {
+   "before": "bed6ed6220bd4d3b0c76c03f1bb254d5b95f3a73e4e771f4545cbbd6e3bcba61",
+   "after": "418ca33a5b878066e5c3c8efce3a3717bce492b637788e1028489fd83b319dc2",
+   "today": "80a36c9f1ee744fcfa243f2a5ba01fdadad9e1525800e4496015650df1a65189"
+  },
+  "bench": {
+   "before": [
+    "162541|162542",
+    "Tiffany Studios|Louis Comfort Tiffany",
+    "American",
+    "Bench",
+    "Bench"
+   ],
+   "after": [
+    "16254116254",
+    "Tiffany Studios|Louis Comfort Tiffany",
+    " |American",
+    "Bench",
+    "Bench"
+   ],
+   "today": [
+    "16254116254",
+    "Tiffany Studios|Louis C. Tiffany",
+    " |American",
+    "Bench",
+    "Bench"
+   ]
+  }
+ },
+ "metNationality": {
+  "several": 42888,
+  "written": 17877,
+  "spaces": 66528
+ },
+ "metToday": {
+  "objects": 504013,
+  "withId": 304295,
+  "several": 104733,
+  "withSeparator": 0,
+  "restorable": 245984,
+  "severalRestorable": 68867,
+  "added": 27335,
+  "changed": 27199,
+  "blankBefore": 3777,
+  "undamaged": 0,
+  "ambiguous": 5910
+ },
+ "metShared": {
+  "number": "16229",
+  "was": {
+   "162290": "Pierre Ranson",
+   "162291": "Raphael (Raffaello Sanzio or Santi)",
+   "162292": "Armand-Albert Rateau",
+   "162293": "Robert Rauschenberg",
+   "162294": "Charles Ray",
+   "162295": "Odilon Redon",
+   "162296": "Ad Reinhardt",
+   "162297": "Rembrandt (Rembrandt van Rijn)",
+   "162298": "Seymour Remenick",
+   "162299": "Frederic Remington"
+  },
+  "today": [
+   [
+    "Rembrandt (Rembrandt van Rijn)",
+    319
+   ],
+   [
+    "Odilon Redon",
+    35
+   ],
+   [
+    "Raphael (Raffaello Sanzio or Santi)",
+    22
+   ],
+   [
+    "Rembrandt",
+    16
+   ],
+   [
+    "Robert Rauschenberg",
+    11
+   ],
+   [
+    "Frederic Remington",
+    8
+   ],
+   [
+    "Pierre Ranson",
+    3
+   ],
+   [
+    "Ad Reinhardt",
+    3
+   ],
+   [
+    "Charles Ray",
+    2
+   ],
+   [
+    "Armand-Albert Rateau",
+    2
+   ],
+   [
+    "Raphael",
+    1
+   ],
+   [
+    "Seymour Remenick",
+    1
+   ]
+  ]
+ },
+ "metApi": {
+  "objects": 60
+ }
+}

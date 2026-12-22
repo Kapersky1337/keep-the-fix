@@ -1,43 +1,65 @@
 # Keep the Fix
 
-**Zeel Patel · 21 December 2026**
+Compares the release of a dataset you published last with the one you are about to publish, and writes a note for the person who has to approve it.
 
-[Run the interactive study](https://kapersky1337.github.io/keep-the-fix/) or open index.html offline. The four candidate editing programs are learned in your browser from 32 paired records. Choose the counterexample and watch the answers separate. The full-file results come from a separate Python replay.
+**[Try it](https://kapersky1337.github.io/keep-the-fix/)** on any of the Whitney Museum's 367 releases, or on two files of your own. They stay in your browser.
 
-[The scale test](scale/README.md) covers mixed, noisy files. [The five-object replay](order/README.md) tests link order across releases. [The audit report](report.json) contains counts and the four matching rules.
+- **Hold**: something was lost. Records, links between files, cells, or the difference between two values.
+- **Ask**: no rule explains it, or a rule was applied to some records and not to others. Someone who knows the records has to decide.
+- **Keep**: nothing was lost. Where one edit explains the change, it also held on values it had not seen.
 
-## Run the tests
+"Keep" does not mean the new text is true. The checker compares two files. It cannot say why something changed.
 
-Python 3.11 or later and a current Node.js release suffice. There are no external packages.
+## Use it
 
-```sh
-python3 -B -m unittest -v
-python3 -B demo.py
-node --single-threaded test_page.mjs
-```
+Node 22.18 or newer. Nothing to install.
 
-The page test exercises the JavaScript with a small simulated DOM. It checks learning and the inputs. It does not verify visual rendering.
+    node tool/src/cli.ts LAST-RELEASE NEW-RELEASE
 
-## Replay the public case
+Each side is a CSV file or a folder of CSV files. Which columns identify a record, and which files point to each other, is worked out from the data.
 
-[The Met’s Open Access project](https://github.com/metmuseum/openaccess) provides two public CSV releases from 14 June 2021 under CC0. Use the [earlier file](https://media.githubusercontent.com/media/metmuseum/openaccess/117ac604063d2ec5beef39bff30f5da588f87077/MetObjects.csv) as `before.csv` and the [later file](https://media.githubusercontent.com/media/metmuseum/openaccess/26f972959e9555e6eb6ce6a7d8109af23eb56a28/MetObjects.csv) as `after.csv`. Allow about 616 MB. The source checksums are in `releases.sha256`.
+    --write DIR      also write the new release with every change on hold put back, and the note beside it
+    --history FILE   remember what a normal release looks like, so ordinary edits stop being questions
+    --key COLUMN     name the key yourself. file.csv=column+column for one file or a composite key
+    --json           the note as data
 
-```sh
-shasum -a 256 -c releases.sha256
-sh replay.sh before.csv after.csv > replay.json
-diff -u report.json replay.json
-```
+It ends with exit code 1 when something is on hold, so a publishing script can stop there. The two inputs are never written to. `npm link` in `tool` gives you the command `keepfix`.
 
-The paired pass compares 476,014 rows and 54 columns. `column_groups` only counts a row when the anchor field is nonempty and unchanged. Missing counters mean zero. A match in the number of list positions cannot establish that the same person occupies each position. A collision counts a later string with at least two distinct earlier strings, regardless of whether the combination was intended.
+## How it finds the rules
 
-The earlier [export investigation](https://github.com/Kapersky1337/the-missing-digit/tree/main/keys/history) predated this retrospective experiment. The learner searches a fixed set of common edits. There was no blind deployment test. `demo-data.json` contains the first 32 distinct populated constituent strings, their first object IDs and paired values, and the bench example. `tiffany.json` is an archived [object response](https://collectionapi.metmuseum.org/public/collection/v1/objects/462). The museum has not endorsed this tool.
+For every column it pairs the old and the new value of each record and reads the edits off up to 128 of them: text removed or added at the ends, text replaced, capitals changed, lists cut or joined. It then searches for the shortest sequences of up to four edits that explain them all. A rule counts only when it also predicts values that were not in the sample. All rules that tie are kept, and where they would disagree, the note says so. What one rule cannot explain is looked at again on its own, so a small group of odd changes cannot hide behind a large ordinary one.
 
-## Try another aligned CSV pair
+There is no trained model and no network call. The same two files give the same note every time.
 
-```sh
-python3 -B audit.py old.csv new.csv --key 'row_id' --field 'author_ids' --pair 'authors' 'author_ids'
-```
+## How well it works
 
-The default sample size is 32 distinct nonempty source strings. With fewer distinct inputs the learner leaves the program list empty. Use `--examples 4` for a small example. If no short program matches the examples, the program list is also empty. An empty rule within the list denotes the identity transformation. Later counterexamples are counted for each candidate. Any conflicting training repeats, incomplete rows or unaligned keys require manual inspection.
+| Data | Comparisons | What happened |
+|---|---|---|
+| Whitney Museum of American Art | 366 | 306 needed nothing, 48 had a question and 18 were held (six had both). The museum has since repaired 15 of the 18. |
+| Local government directory, India | 59 | Failed. A median of 13 lines a month, most of them noise. |
+| OurAirports | 60 | Failed. A median of 8 questions a month, and 232 of 257 Holds were false alarms. |
+| National Gallery of Art, Washington | 57 | Failed. A median of 12 questions a month. |
+| Museum of Modern Art, New York | 24 | Failed by one Hold. A median of 3 questions, but 3 of 10 Holds were false alarms. |
+| HUGO Gene Nomenclature Committee | 54 | Passed. A median of 3 questions, and 3 of 23 Holds were false alarms. Four more Holds were about a helper column. Counted as false alarms too, they would have made it fail. |
 
-Inputs stay local. The command prints summary data and may include a row key when a rule fails. Review before sharing output. The local learner searches the file pair you supply. No external model receives the records and no automatic repair is applied.
+The last five were blind: the code was frozen and the rules for judging it were written down before the files were opened. The checker was changed after each of the first three. The last two ran on the version in `tool/src`, and nothing in it that decides has been changed since: [study/engine-4](study/engine-4) is the copy that was frozen. [study](study) has the protocols, every result and the commands to repeat them.
+
+## What it does not catch
+
+- One wrong digit looks like any ordinary correction. Up to thirty in a column, or one record in a thousand in a larger file, are in the full list and nobody is asked.
+- It looks one release back. When an earlier mistake is repaired, it can put the repair on hold.
+- With `--history`, a harm that comes back every month begins to look normal.
+- A date written in another format, or "Last, First" turned into "First Last", is reported as an edit no rule explains.
+- Links from a file to itself are not followed.
+
+## Tests
+
+    node --test tool/test/checker.test.ts
+
+69 tests. `tool/web` builds the page with esbuild, the only tool it needs.
+
+## Also here
+
+[stage-3](stage-3) holds the prototype from the earlier stage of the contest: 39 fixed edits, one column at a time.
+
+Made for the NeuraViz AI Challenge 2026–27 by Zeel Patel, with the help of AI assistants. MIT licence. The museums and registers whose public data is used here were not involved.

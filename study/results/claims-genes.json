@@ -1,0 +1,789 @@
+{
+ "months": 55,
+ "money": {
+  "2021-12-01": {
+   "symbol": 53,
+   "alias_symbol": 23,
+   "prev_symbol": 23,
+   "examples": [
+    [
+     "AMD 1.00",
+     "AMD1",
+     "adenosylmethionine decarboxylase 1",
+     "HGNC:457"
+    ],
+    [
+     "ARL 1.00",
+     "ARL1",
+     "ADP ribosylation factor like GTPase 1",
+     "HGNC:692"
+    ],
+    [
+     "ARL 2.00",
+     "ARL2",
+     "ADP ribosylation factor like GTPase 2",
+     "HGNC:693"
+    ],
+    [
+     "ARL 3.00",
+     "ARL3",
+     "ADP ribosylation factor like GTPase 3",
+     "HGNC:694"
+    ],
+    [
+     "ARL 6.00",
+     "ARL6",
+     "ADP ribosylation factor like GTPase 6",
+     "HGNC:13210"
+    ],
+    [
+     "ARL 9.00",
+     "ARL9",
+     "ADP ribosylation factor like GTPase 9",
+     "HGNC:23592"
+    ],
+    [
+     "ARL 10.00",
+     "ARL10",
+     "ADP ribosylation factor like GTPase 10",
+     "HGNC:22042"
+    ],
+    [
+     "ARL 11.00",
+     "ARL11",
+     "ADP ribosylation factor like GTPase 11",
+     "HGNC:24046"
+    ],
+    [
+     "ARL 14.00",
+     "ARL14",
+     "ADP ribosylation factor like GTPase 14",
+     "HGNC:22974"
+    ],
+    [
+     "ARL 15.00",
+     "ARL15",
+     "ADP ribosylation factor like GTPase 15",
+     "HGNC:25945"
+    ],
+    [
+     "ARL 16.00",
+     "ARL16",
+     "ADP ribosylation factor like GTPase 16",
+     "HGNC:27902"
+    ],
+    [
+     "BOP 1.00",
+     "BOP1",
+     "BOP1 ribosomal biogenesis factor",
+     "HGNC:15519"
+    ],
+    [
+     "CLP 1",
+     "CLP1",
+     "cleavage factor polyribonucleotide kinase subunit 1",
+     "HGNC:16999"
+    ],
+    [
+     "COP 1",
+     "COP1",
+     "COP1 E3 ubiquitin ligase",
+     "HGNC:17440"
+    ],
+    [
+     "CYP 20.00",
+     "CYP2E1",
+     "cytochrome P450 family 2 subfamily E member 1",
+     "HGNC:2631"
+    ],
+    [
+     "DKK 1.00",
+     "DKK1",
+     "dickkopf WNT signaling pathway inhibitor 1",
+     "HGNC:2891"
+    ],
+    [
+     "DKK 2.00",
+     "DKK2",
+     "dickkopf WNT signaling pathway inhibitor 2",
+     "HGNC:2892"
+    ],
+    [
+     "DKK 3.00",
+     "DKK3",
+     "dickkopf WNT signaling pathway inhibitor 3",
+     "HGNC:2893"
+    ],
+    [
+     "DKK 4.00",
+     "DKK4",
+     "dickkopf WNT signaling pathway inhibitor 4",
+     "HGNC:2894"
+    ],
+    [
+     "ERN 1.00",
+     "ERN1",
+     "endoplasmic reticulum to nucleus signaling 1",
+     "HGNC:3449"
+    ],
+    [
+     "ERN 2.00",
+     "ERN2",
+     "endoplasmic reticulum to nucleus signaling 2",
+     "HGNC:16942"
+    ],
+    [
+     "ESA 4.00",
+     "ESA4",
+     "esterase A4",
+     "HGNC:3462"
+    ],
+    [
+     "ESB 3.00",
+     "ESB3",
+     "esterase B3",
+     "HGNC:3464"
+    ],
+    [
+     "LSM 1.00",
+     "LSM1",
+     "LSM1 homolog, mRNA degradation associated",
+     "HGNC:20472"
+    ],
+    [
+     "LSM 2.00",
+     "LSM2",
+     "LSM2 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:13940"
+    ],
+    [
+     "LSM 3.00",
+     "LSM3",
+     "LSM3 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:17874"
+    ],
+    [
+     "LSM 4.00",
+     "LSM4",
+     "LSM4 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:17259"
+    ],
+    [
+     "LSM 5.00",
+     "LSM5",
+     "LSM5 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:17162"
+    ],
+    [
+     "LSM 6.00",
+     "LSM6",
+     "LSM6 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:17017"
+    ],
+    [
+     "LSM 7.00",
+     "LSM7",
+     "LSM7 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:20470"
+    ],
+    [
+     "LSM 8.00",
+     "LSM8",
+     "LSM8 homolog, U6 small nuclear RNA associated",
+     "HGNC:20471"
+    ],
+    [
+     "LSM 10.00",
+     "LSM10",
+     "LSM10, U7 small nuclear RNA associated",
+     "HGNC:17562"
+    ],
+    [
+     "LSM 11.00",
+     "LSM11",
+     "LSM11, U7 small nuclear RNA associated",
+     "HGNC:30860"
+    ],
+    [
+     "LSM 12.00",
+     "LSM12",
+     "LSM12 homolog",
+     "HGNC:26407"
+    ],
+    [
+     "MAF 1.00",
+     "MAF1",
+     "MAF1 homolog, negative regulator of RNA polymerase III",
+     "HGNC:24966"
+    ],
+    [
+     "MCF 2.00",
+     "MCF2",
+     "MCF.2 cell line derived transforming sequence",
+     "HGNC:6940"
+    ],
+    [
+     "MDC 1.00",
+     "MDC1",
+     "mediator of DNA damage checkpoint 1",
+     "HGNC:21163"
+    ],
+    [
+     "MLF 1.00",
+     "MLF1",
+     "myeloid leukemia factor 1",
+     "HGNC:7125"
+    ],
+    [
+     "MLF 2.00",
+     "MLF2",
+     "myeloid leukemia factor 2",
+     "HGNC:7126"
+    ],
+    [
+     "NPR 1.00",
+     "NPR1",
+     "natriuretic peptide receptor 1",
+     "HGNC:7943"
+    ],
+    [
+     "NPR 2.00",
+     "NPR2",
+     "natriuretic peptide receptor 2",
+     "HGNC:7944"
+    ],
+    [
+     "NPR 3.00",
+     "NPR3",
+     "natriuretic peptide receptor 3",
+     "HGNC:7945"
+    ],
+    [
+     "PES 1.00",
+     "PES1",
+     "pescadillo ribosomal biogenesis factor 1",
+     "HGNC:8848"
+    ],
+    [
+     "PGK 1.00",
+     "PGK1",
+     "phosphoglycerate kinase 1",
+     "HGNC:8896"
+    ],
+    [
+     "PGK 2.00",
+     "PGK2",
+     "phosphoglycerate kinase 2",
+     "HGNC:8898"
+    ],
+    [
+     "SIT 1.00",
+     "SIT1",
+     "signaling threshold regulating transmembrane adaptor 1",
+     "HGNC:17710"
+    ],
+    [
+     "SOS 1",
+     "SOS1",
+     "SOS Ras/Rac guanine nucleotide exchange factor 1",
+     "HGNC:11187"
+    ],
+    [
+     "SOS 2",
+     "SOS2",
+     "SOS Ras/Rho guanine nucleotide exchange factor 2",
+     "HGNC:11188"
+    ],
+    [
+     "STN 1.00",
+     "STN1",
+     "STN1 subunit of CST complex",
+     "HGNC:26200"
+    ],
+    [
+     "TOP 1.00",
+     "TOP1",
+     "DNA topoisomerase I",
+     "HGNC:11986"
+    ],
+    [
+     "VNN 1.00",
+     "VNN1",
+     "vanin 1",
+     "HGNC:12705"
+    ],
+    [
+     "VNN 2.00",
+     "VNN2",
+     "vanin 2",
+     "HGNC:12706"
+    ],
+    [
+     "ZAR 1.00",
+     "ZAR1",
+     "zygote arrest 1",
+     "HGNC:20436"
+    ]
+   ],
+   "repaired": [
+    "2022-01-01",
+    53
+   ],
+   "exact": 53
+  },
+  "2025-10-07": {
+   "symbol": 53,
+   "alias_symbol": 24,
+   "prev_symbol": 24,
+   "examples": [
+    [
+     "LSM 1.00",
+     "LSM1",
+     "LSM1 homolog, mRNA degradation associated",
+     "HGNC:20472"
+    ],
+    [
+     "LSM 2.00",
+     "LSM2",
+     "LSM2 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:13940"
+    ],
+    [
+     "LSM 3.00",
+     "LSM3",
+     "LSM3 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:17874"
+    ],
+    [
+     "LSM 4.00",
+     "LSM4",
+     "LSM4 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:17259"
+    ],
+    [
+     "LSM 5.00",
+     "LSM5",
+     "LSM5 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:17162"
+    ],
+    [
+     "LSM 6.00",
+     "LSM6",
+     "LSM6 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:17017"
+    ],
+    [
+     "LSM 7.00",
+     "LSM7",
+     "LSM7 homolog, U6 small nuclear RNA and mRNA degradation associated",
+     "HGNC:20470"
+    ],
+    [
+     "LSM 8.00",
+     "LSM8",
+     "LSM8 homolog, U6 small nuclear RNA associated",
+     "HGNC:20471"
+    ],
+    [
+     "LSM 10.00",
+     "LSM10",
+     "LSM10, U7 small nuclear RNA associated",
+     "HGNC:17562"
+    ],
+    [
+     "LSM 11.00",
+     "LSM11",
+     "LSM11, U7 small nuclear RNA associated",
+     "HGNC:30860"
+    ],
+    [
+     "LSM 12.00",
+     "LSM12",
+     "LSM12 homolog",
+     "HGNC:26407"
+    ],
+    [
+     "MAF 1.00",
+     "MAF1",
+     "MAF1 negative regulator of RNA polymerase III",
+     "HGNC:24966"
+    ],
+    [
+     "AMD 1.00",
+     "AMD1",
+     "adenosylmethionine decarboxylase 1",
+     "HGNC:457"
+    ],
+    [
+     "ARL 1.00",
+     "ARL1",
+     "ARF like GTPase 1",
+     "HGNC:692"
+    ],
+    [
+     "ARL 2.00",
+     "ARL2",
+     "ARF like GTPase 2",
+     "HGNC:693"
+    ],
+    [
+     "ARL 3.00",
+     "ARL3",
+     "ARF like GTPase 3",
+     "HGNC:694"
+    ],
+    [
+     "ARL 6.00",
+     "ARL6",
+     "ARF like GTPase 6",
+     "HGNC:13210"
+    ],
+    [
+     "ARL 9.00",
+     "ARL9",
+     "ARF like GTPase 9",
+     "HGNC:23592"
+    ],
+    [
+     "ARL 10.00",
+     "ARL10",
+     "ARF like GTPase 10",
+     "HGNC:22042"
+    ],
+    [
+     "ARL 11.00",
+     "ARL11",
+     "ARF like GTPase 11",
+     "HGNC:24046"
+    ],
+    [
+     "ARL 14.00",
+     "ARL14",
+     "ARF like GTPase 14",
+     "HGNC:22974"
+    ],
+    [
+     "ARL 15.00",
+     "ARL15",
+     "ARF like GTPase 15",
+     "HGNC:25945"
+    ],
+    [
+     "ARL 16.00",
+     "ARL16",
+     "ARF like GTPase 16",
+     "HGNC:27902"
+    ],
+    [
+     "MCF 2.00",
+     "MCF2",
+     "MCF.2 cell line derived transforming sequence",
+     "HGNC:6940"
+    ],
+    [
+     "MDC 1.00",
+     "MDC1",
+     "mediator of DNA damage checkpoint 1",
+     "HGNC:21163"
+    ],
+    [
+     "MLF 1.00",
+     "MLF1",
+     "myeloid leukemia factor 1",
+     "HGNC:7125"
+    ],
+    [
+     "MLF 2.00",
+     "MLF2",
+     "myeloid leukemia factor 2",
+     "HGNC:7126"
+    ],
+    [
+     "NPR 1.00",
+     "NPR1",
+     "natriuretic peptide receptor 1",
+     "HGNC:7943"
+    ],
+    [
+     "NPR 2.00",
+     "NPR2",
+     "natriuretic peptide receptor 2",
+     "HGNC:7944"
+    ],
+    [
+     "NPR 3.00",
+     "NPR3",
+     "natriuretic peptide receptor 3",
+     "HGNC:7945"
+    ],
+    [
+     "PES 1.00",
+     "PES1",
+     "pescadillo ribosomal biogenesis factor 1",
+     "HGNC:8848"
+    ],
+    [
+     "PGK 1.00",
+     "PGK1",
+     "phosphoglycerate kinase 1",
+     "HGNC:8896"
+    ],
+    [
+     "PGK 2.00",
+     "PGK2",
+     "phosphoglycerate kinase 2",
+     "HGNC:8898"
+    ],
+    [
+     "BOP 1.00",
+     "BOP1",
+     "BOP1 ribosomal biogenesis factor",
+     "HGNC:15519"
+    ],
+    [
+     "SIT 1.00",
+     "SIT1",
+     "signaling threshold regulating transmembrane adaptor 1",
+     "HGNC:17710"
+    ],
+    [
+     "SOS 1",
+     "SOS1",
+     "SOS Ras/Rac guanine nucleotide exchange factor 1",
+     "HGNC:11187"
+    ],
+    [
+     "SOS 2",
+     "SOS2",
+     "SOS Ras/Rho guanine nucleotide exchange factor 2",
+     "HGNC:11188"
+    ],
+    [
+     "STN 1.00",
+     "STN1",
+     "STN1 subunit of CST complex",
+     "HGNC:26200"
+    ],
+    [
+     "TOP 1.00",
+     "TOP1",
+     "DNA topoisomerase I",
+     "HGNC:11986"
+    ],
+    [
+     "VNN 1.00",
+     "VNN1",
+     "vanin 1",
+     "HGNC:12705"
+    ],
+    [
+     "VNN 2.00",
+     "VNN2",
+     "vanin 2",
+     "HGNC:12706"
+    ],
+    [
+     "ZAR 1.00",
+     "ZAR1",
+     "zygote arrest 1",
+     "HGNC:20436"
+    ],
+    [
+     "CLP 1",
+     "CLP1",
+     "cleavage factor polyribonucleotide kinase subunit 1",
+     "HGNC:16999"
+    ],
+    [
+     "COP 1",
+     "COP1",
+     "COP1 E3 ubiquitin ligase",
+     "HGNC:17440"
+    ],
+    [
+     "CYP 20.00",
+     "CYP2E1",
+     "cytochrome P450 family 2 subfamily E member 1",
+     "HGNC:2631"
+    ],
+    [
+     "DKK 1.00",
+     "DKK1",
+     "dickkopf Wnt signaling pathway inhibitor 1",
+     "HGNC:2891"
+    ],
+    [
+     "DKK 2.00",
+     "DKK2",
+     "dickkopf Wnt signaling pathway inhibitor 2",
+     "HGNC:2892"
+    ],
+    [
+     "DKK 3.00",
+     "DKK3",
+     "dickkopf Wnt signaling pathway inhibitor 3",
+     "HGNC:2893"
+    ],
+    [
+     "DKK 4.00",
+     "DKK4",
+     "dickkopf Wnt signaling pathway inhibitor 4",
+     "HGNC:2894"
+    ],
+    [
+     "ERN 1.00",
+     "ERN1",
+     "endoplasmic reticulum to nucleus signaling 1",
+     "HGNC:3449"
+    ],
+    [
+     "ERN 2.00",
+     "ERN2",
+     "endoplasmic reticulum to nucleus signaling 2",
+     "HGNC:16942"
+    ],
+    [
+     "ESA 4.00",
+     "ESA4",
+     "esterase A4",
+     "HGNC:3462"
+    ],
+    [
+     "ESB 3.00",
+     "ESB3",
+     "esterase B3",
+     "HGNC:3464"
+    ]
+   ],
+   "repaired": [
+    "2025-11-04",
+    53
+   ],
+   "exact": 53
+  }
+ },
+ "codes": [
+  [
+   "LSM",
+   22
+  ],
+  [
+   "ARL",
+   20
+  ],
+  [
+   "DKK",
+   8
+  ],
+  [
+   "NPR",
+   6
+  ],
+  [
+   "ERN",
+   4
+  ],
+  [
+   "MLF",
+   4
+  ],
+  [
+   "PGK",
+   4
+  ],
+  [
+   "SOS",
+   4
+  ],
+  [
+   "VNN",
+   4
+  ],
+  [
+   "AMD",
+   2
+  ],
+  [
+   "BOP",
+   2
+  ],
+  [
+   "CLP",
+   2
+  ],
+  [
+   "COP",
+   2
+  ],
+  [
+   "CYP",
+   2
+  ],
+  [
+   "ESA",
+   2
+  ],
+  [
+   "ESB",
+   2
+  ],
+  [
+   "MAF",
+   2
+  ],
+  [
+   "MCF",
+   2
+  ],
+  [
+   "MDC",
+   2
+  ],
+  [
+   "PES",
+   2
+  ],
+  [
+   "SIT",
+   2
+  ],
+  [
+   "STN",
+   2
+  ],
+  [
+   "TOP",
+   2
+  ],
+  [
+   "ZAR",
+   2
+  ]
+ ],
+ "currencies": {
+  "LSM": "Lesotho Loti (withdrawn 1985)",
+  "ARL": "Argentine Peso Ley (1970–1983)",
+  "DKK": "Danish Krone",
+  "NPR": "Nepalese Rupee",
+  "ERN": "Eritrean Nakfa",
+  "MLF": "Malian Franc",
+  "PGK": "Papua New Guinean Kina",
+  "SOS": "Somali Shilling",
+  "VNN": "Vietnamese Dong (1978–1985)",
+  "AMD": "Armenian Dram",
+  "BOP": "Bolivian Peso",
+  "CLP": "Chilean Peso",
+  "COP": "Colombian Peso",
+  "CYP": "Cypriot Pound",
+  "ESA": "Spanish Peseta (A account)",
+  "ESB": "Spanish Peseta (convertible account)",
+  "MAF": "Moroccan Franc",
+  "MCF": "Monegasque Franc",
+  "MDC": "Moldovan Cupon",
+  "PES": "Peruvian Sol (1863–1965)",
+  "SIT": "Slovenian Tolar",
+  "STN": "São Tomé & Príncipe Dobra",
+  "TOP": "Tongan Paʻanga",
+  "ZAR": "South African Rand"
+ }
+}

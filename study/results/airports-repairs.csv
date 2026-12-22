@@ -1,0 +1,258 @@
+release,kind,file,columns,count,followed,put right,first after days,last after days,line on the note
+2022-01-01,numbers,airports.csv,latitude_deg,110,110,0,,,110 numbers lost decimals
+2022-01-01,numbers,airports.csv,longitude_deg,107,107,0,,,107 numbers lost decimals
+2022-01-01,emptied,airports.csv,gps_code,58,58,1,1765,1765,58 cells lost their value
+2022-01-01,emptied,airports.csv,local_code,37,37,1,273,273,37 cells lost their value
+2022-02-01,numbers,airports.csv,longitude_deg,128,128,0,,,128 numbers lost decimals
+2022-02-01,numbers,airports.csv,latitude_deg,126,126,0,,,126 numbers lost decimals
+2022-02-01,rows-gone,regions.csv,,61,61,0,,,61 records are gone
+2022-02-01,emptied,airports.csv,gps_code,28,28,1,1489,1489,28 cells lost their value
+2022-02-01,emptied,airports.csv,local_code,22,22,0,,,22 cells lost their value
+2022-03-01,numbers,airports.csv,longitude_deg,110,110,0,,,110 numbers lost decimals
+2022-03-01,numbers,airports.csv,latitude_deg,106,106,0,,,106 numbers lost decimals
+2022-03-01,emptied,airports.csv,gps_code,47,47,0,,,47 cells lost their value
+2022-03-01,emptied,airports.csv,local_code,39,39,2,762,1614,39 cells lost their value
+2022-04-01,numbers,airports.csv,latitude_deg,215,215,0,,,215 numbers lost decimals
+2022-04-01,numbers,airports.csv,longitude_deg,206,206,0,,,206 numbers lost decimals
+2022-04-01,emptied,airports.csv,gps_code,62,62,1,518,518,62 cells lost their value
+2022-04-01,emptied,airports.csv,local_code,39,39,0,,,39 cells lost their value
+2022-05-01,emptied,airports.csv,gps_code,47,47,3,915,1219,47 cells lost their value
+2022-05-01,rule,airports.csv,latitude_deg,22,22,0,,,Keep only the first 9 characters
+2022-05-01,emptied,airports.csv,local_code,20,20,1,1035,1035,20 cells lost their value
+2022-06-01,emptied,airports.csv,gps_code,37,37,0,,,37 cells lost their value
+2022-06-01,rule,airports.csv,latitude_deg,19,19,0,,,Keep only the first 9 characters
+2022-07-01,numbers,airports.csv,latitude_deg,174,174,0,,,174 numbers lost decimals
+2022-07-01,numbers,airports.csv,longitude_deg,172,172,0,,,172 numbers lost decimals
+2022-07-01,emptied,airports.csv,gps_code,40,40,1,396,396,40 cells lost their value
+2022-07-01,emptied,airports.csv,local_code,28,28,0,,,28 cells lost their value
+2022-07-01,rule,runways.csv,he_longitude_deg,16,16,0,,,Keep only the first 10 characters
+2022-07-01,rule,runways.csv,le_latitude_deg,12,12,0,,,Keep only the first 9 characters
+2022-08-01,numbers,airports.csv,latitude_deg,115,115,0,,,115 numbers lost decimals
+2022-08-01,numbers,airports.csv,longitude_deg,109,109,0,,,109 numbers lost decimals
+2022-08-01,emptied,airports.csv,gps_code,86,86,21,700,1127,86 cells lost their value
+2022-08-01,emptied,airports.csv,local_code,35,35,2,943,943,35 cells lost their value
+2022-09-01,numbers,airports.csv,latitude_deg,161,161,0,,,161 numbers lost decimals
+2022-09-01,numbers,airports.csv,longitude_deg,156,156,0,,,156 numbers lost decimals
+2022-09-01,emptied,airports.csv,gps_code,56,56,0,,,56 cells lost their value
+2022-09-01,emptied,airports.csv,local_code,45,45,1,912,912,45 cells lost their value
+2022-10-01,rows-gone,airport-comments.csv,,278,278,0,,,278 records are gone
+2022-10-01,numbers,airports.csv,longitude_deg,152,152,0,,,152 numbers lost decimals
+2022-10-01,numbers,airports.csv,latitude_deg,147,147,0,,,147 numbers lost decimals
+2022-10-01,rule,airports.csv,municipality,53,53,0,,,"Keep what comes before the first “,”, then keep what comes before the first “-”"
+2022-10-01,emptied,airports.csv,gps_code,44,44,2,365,1369,44 cells lost their value
+2022-10-01,rows-gone,regions.csv,,43,43,0,,,43 records are gone
+2022-10-01,emptied,airports.csv,local_code,24,24,1,882,882,24 cells lost their value
+2022-11-01,numbers,airports.csv,latitude_deg,153,153,0,,,153 numbers lost decimals
+2022-11-01,numbers,airports.csv,longitude_deg,147,147,0,,,147 numbers lost decimals
+2022-11-01,emptied,airports.csv,gps_code,84,84,2,517,547,84 cells lost their value
+2022-11-01,emptied,airports.csv,iata_code,74,74,1,1188,1188,74 cells lost their value
+2022-11-01,rows-gone,regions.csv,,58,58,0,,,58 records are gone
+2022-11-01,emptied,airports.csv,local_code,53,53,1,1188,1188,53 cells lost their value
+2022-11-01,rule,airports.csv,municipality,41,41,0,,,Keep what comes before the first “-”
+2022-12-01,emptied,airports.csv,gps_code,2142,2142,76,31,1370,"2,142 cells lost their value"
+2022-12-01,emptied,airports.csv,local_code,998,998,16,90,1308,998 cells lost their value
+2022-12-01,numbers,airports.csv,longitude_deg,933,933,0,,,933 numbers lost decimals
+2022-12-01,numbers,airports.csv,latitude_deg,927,927,0,,,927 numbers lost decimals
+2022-12-01,emptied,airports.csv,iata_code,301,301,22,90,1339,301 cells lost their value
+2022-12-01,rule,airports.csv,municipality,97,97,0,,,"Keep what comes before the first “,”"
+2023-01-01,numbers,airports.csv,latitude_deg,159,159,0,,,159 numbers lost decimals
+2023-01-01,numbers,airports.csv,longitude_deg,154,154,0,,,154 numbers lost decimals
+2023-01-01,emptied,airports.csv,gps_code,109,109,0,,,109 cells lost their value
+2023-01-01,emptied,airports.csv,local_code,49,49,0,,,49 cells lost their value
+2023-02-01,emptied,airports.csv,gps_code,48,48,1,181,181,48 cells lost their value
+2023-02-01,emptied,airports.csv,local_code,27,27,0,,,27 cells lost their value
+2023-03-01,emptied,airports.csv,gps_code,35,35,2,519,823,35 cells lost their value
+2023-03-01,emptied,airports.csv,local_code,24,24,0,,,24 cells lost their value
+2023-03-01,rule,airports.csv,latitude_deg,20,20,0,,,Keep only the first 9 characters
+2023-04-01,numbers,airports.csv,longitude_deg,169,169,0,,,169 numbers lost decimals
+2023-04-01,numbers,airports.csv,latitude_deg,167,167,0,,,167 numbers lost decimals
+2023-04-01,emptied,airports.csv,gps_code,39,39,7,61,1187,39 cells lost their value
+2023-04-01,emptied,airports.csv,local_code,22,22,0,,,22 cells lost their value
+2023-05-01,numbers,airports.csv,latitude_deg,110,110,0,,,110 numbers lost decimals
+2023-05-01,numbers,airports.csv,longitude_deg,107,107,0,,,107 numbers lost decimals
+2023-05-01,emptied,airports.csv,gps_code,67,67,12,366,1280,67 cells lost their value
+2023-06-01,numbers,airports.csv,latitude_deg,156,156,0,,,156 numbers lost decimals
+2023-06-01,numbers,airports.csv,longitude_deg,150,150,0,,,150 numbers lost decimals
+2023-06-01,emptied,airports.csv,gps_code,73,73,2,61,731,73 cells lost their value
+2023-06-01,emptied,airports.csv,local_code,62,62,0,,,62 cells lost their value
+2023-06-01,emptied,airports.csv,keywords,34,34,1,92,92,34 cells lost their value
+2023-07-01,emptied,airports.csv,gps_code,30,30,1,640,640,30 cells lost their value
+2023-07-01,emptied,airports.csv,local_code,22,22,0,,,22 cells lost their value
+2023-07-01,rule,airports.csv,latitude_deg,16,16,0,,,Keep only the first 9 characters
+2023-08-01,emptied,airports.csv,gps_code,43,43,0,,,43 cells lost their value
+2023-08-01,emptied,airports.csv,local_code,37,37,2,61,578,37 cells lost their value
+2023-08-01,rule,airports.csv,latitude_deg,14,14,0,,,Keep only the first 9 characters
+2023-09-01,numbers,airports.csv,latitude_deg,78,78,0,,,78 numbers lost decimals
+2023-09-01,emptied,airports.csv,gps_code,56,56,0,,,56 cells lost their value
+2023-09-01,emptied,airports.csv,local_code,49,49,1,213,213,49 cells lost their value
+2023-09-01,rule,airports.csv,longitude_deg,20,20,0,,,Keep only the first 10 characters
+2023-10-01,emptied,airports.csv,local_code,30,30,2,244,336,30 cells lost their value
+2023-10-01,emptied,airports.csv,gps_code,27,27,1,762,762,27 cells lost their value
+2023-10-01,rule,airports.csv,latitude_deg,21,21,0,,,Keep only the first 9 characters
+2023-11-01,numbers,airports.csv,longitude_deg,88,88,0,,,88 numbers lost decimals
+2023-11-01,numbers,airports.csv,latitude_deg,86,86,0,,,86 numbers lost decimals
+2023-11-01,emptied,airports.csv,gps_code,43,43,1,366,366,43 cells lost their value
+2023-11-01,emptied,airports.csv,local_code,39,39,0,,,39 cells lost their value
+2023-12-01,numbers,airports.csv,longitude_deg,143,143,0,,,143 numbers lost decimals
+2023-12-01,numbers,airports.csv,latitude_deg,139,139,0,,,139 numbers lost decimals
+2023-12-01,emptied,airports.csv,gps_code,35,35,0,,,35 cells lost their value
+2023-12-01,rule,airports.csv,keywords,34,34,0,,,"Keep what comes before the first “,”"
+2023-12-01,emptied,airports.csv,local_code,33,33,0,,,33 cells lost their value
+2024-01-01,numbers,airports.csv,latitude_deg,137,137,0,,,137 numbers lost decimals
+2024-01-01,numbers,airports.csv,longitude_deg,135,135,0,,,135 numbers lost decimals
+2024-01-01,emptied,airports.csv,local_code,27,27,0,,,27 cells lost their value
+2024-01-01,emptied,airports.csv,gps_code,22,22,2,152,456,22 cells lost their value
+2024-02-01,numbers,airports.csv,latitude_deg,115,115,0,,,115 numbers lost decimals
+2024-02-01,numbers,airports.csv,longitude_deg,113,113,0,,,113 numbers lost decimals
+2024-02-01,emptied,airports.csv,gps_code,35,35,0,,,35 cells lost their value
+2024-02-01,emptied,airports.csv,local_code,29,29,0,,,29 cells lost their value
+2024-03-01,emptied,airports.csv,gps_code,31,31,5,61,975,31 cells lost their value
+2024-03-01,emptied,airports.csv,local_code,30,30,0,,,30 cells lost their value
+2024-03-01,rule,airports.csv,latitude_deg,17,17,0,,,Keep only the first 9 characters
+2024-04-01,emptied,airports.csv,gps_code,27,27,3,821,821,27 cells lost their value
+2024-05-01,numbers,airports.csv,latitude_deg,481,481,0,,,481 numbers lost decimals
+2024-05-01,numbers,airports.csv,longitude_deg,472,472,0,,,472 numbers lost decimals
+2024-05-01,numbers,runways.csv,le_latitude_deg,82,82,0,,,82 numbers lost decimals
+2024-05-01,numbers,runways.csv,he_latitude_deg,82,82,0,,,82 numbers lost decimals
+2024-05-01,numbers,runways.csv,he_longitude_deg,82,82,0,,,82 numbers lost decimals
+2024-05-01,numbers,runways.csv,le_longitude_deg,81,81,0,,,81 numbers lost decimals
+2024-05-01,emptied,airports.csv,gps_code,37,37,0,,,37 cells lost their value
+2024-05-01,emptied,airports.csv,elevation_ft,25,25,0,,,25 cells lost their value
+2024-05-01,emptied,airports.csv,local_code,23,23,4,123,853,23 cells lost their value
+2024-06-01,numbers,airports.csv,latitude_deg,2123,2123,0,,,"2,123 numbers lost decimals"
+2024-06-01,numbers,airports.csv,longitude_deg,2106,2106,0,,,"2,106 numbers lost decimals"
+2024-06-01,emptied,airports.csv,local_code,45,45,1,273,273,45 cells lost their value
+2024-06-01,emptied,airports.csv,gps_code,29,29,2,760,760,29 cells lost their value
+2024-07-01,numbers,airports.csv,latitude_deg,237,237,0,,,237 numbers lost decimals
+2024-07-01,numbers,airports.csv,longitude_deg,229,229,0,,,229 numbers lost decimals
+2024-07-01,rule,airports.csv,name,116,116,0,,,"Keep what comes after the last space, then put “ Airfield” at the end"
+2024-07-01,emptied,airports.csv,local_code,32,32,0,,,32 cells lost their value
+2024-07-01,emptied,airports.csv,gps_code,24,24,1,730,730,24 cells lost their value
+2024-07-01,rule,airports.csv,keywords,18,18,0,,,"Keep what comes before the first “,”"
+2024-08-01,numbers,airports.csv,latitude_deg,184,184,0,,,184 numbers lost decimals
+2024-08-01,numbers,airports.csv,longitude_deg,182,182,0,,,182 numbers lost decimals
+2024-08-01,emptied,airports.csv,local_code,107,107,2,212,212,107 cells lost their value
+2024-08-01,emptied,airports.csv,gps_code,103,103,3,92,699,103 cells lost their value
+2024-08-01,rule,airports.csv,gps_code,49,49,4,304,304,Drop the first character
+2024-09-01,rule,airports.csv,latitude_deg,25,25,0,,,Keep only the first 9 characters
+2024-09-01,rule,airports.csv,longitude_deg,24,24,0,,,Keep only the first 9 characters
+2024-09-01,emptied,airports.csv,gps_code,21,21,2,668,668,21 cells lost their value
+2024-09-01,emptied,airports.csv,local_code,21,21,2,181,730,21 cells lost their value
+2024-10-01,emptied,airports.csv,gps_code,25,25,0,,,25 cells lost their value
+2024-11-01,numbers,runways.csv,le_latitude_deg,55,55,0,,,55 numbers lost decimals
+2024-11-01,numbers,runways.csv,le_longitude_deg,55,55,0,,,55 numbers lost decimals
+2024-11-01,numbers,runways.csv,he_latitude_deg,55,55,0,,,55 numbers lost decimals
+2024-11-01,numbers,runways.csv,he_longitude_deg,55,55,0,,,55 numbers lost decimals
+2025-02-01,numbers,airport-frequencies.csv,frequency_mhz,31,31,0,,,31 numbers lost decimals
+2025-02-01,emptied,airports.csv,gps_code,28,28,1,28,28,28 cells lost their value
+2025-02-01,emptied,airports.csv,local_code,28,28,2,28,28,28 cells lost their value
+2025-02-01,rule,airports.csv,latitude_deg,19,19,0,,,Keep only the first 9 characters
+2025-03-01,numbers,airports.csv,latitude_deg,254,254,0,,,254 numbers lost decimals
+2025-03-01,numbers,airports.csv,longitude_deg,238,238,0,,,238 numbers lost decimals
+2025-03-01,emptied,airports.csv,local_code,71,71,0,,,71 cells lost their value
+2025-03-01,emptied,airports.csv,gps_code,65,65,3,184,337,65 cells lost their value
+2025-03-01,rows-gone,regions.csv,,53,53,0,,,53 records are gone
+2025-04-01,emptied,airports.csv,local_code,174,174,1,244,244,174 cells lost their value
+2025-04-01,numbers,airports.csv,latitude_deg,116,116,0,,,116 numbers lost decimals
+2025-04-01,numbers,airports.csv,longitude_deg,116,116,0,,,116 numbers lost decimals
+2025-04-01,emptied,airports.csv,gps_code,27,27,0,,,27 cells lost their value
+2025-04-01,rule,airports.csv,keywords,24,24,0,,,"Keep what comes before the first “,”"
+2025-05-01,emptied,airports.csv,local_code,156,156,0,,,156 cells lost their value
+2025-05-01,emptied,airports.csv,gps_code,66,66,19,61,396,66 cells lost their value
+2025-06-01,emptied,airports.csv,local_code,110,110,0,,,110 cells lost their value
+2025-06-01,emptied,airports.csv,gps_code,47,47,0,,,47 cells lost their value
+2025-06-01,rule,airports.csv,longitude_deg,19,19,0,,,Keep only the first 10 characters
+2025-07-01,numbers,airports.csv,longitude_deg,125,125,0,,,125 numbers lost decimals
+2025-07-01,numbers,airports.csv,latitude_deg,124,124,0,,,124 numbers lost decimals
+2025-07-01,emptied,airports.csv,local_code,73,73,0,,,73 cells lost their value
+2025-07-01,emptied,airports.csv,iata_code,32,32,0,,,32 cells lost their value
+2025-07-01,emptied,airports.csv,gps_code,31,31,2,243,488,31 cells lost their value
+2025-08-01,numbers,runways.csv,le_latitude_deg,130,130,0,,,130 numbers lost decimals
+2025-08-01,numbers,runways.csv,le_longitude_deg,130,130,0,,,130 numbers lost decimals
+2025-08-01,numbers,runways.csv,he_latitude_deg,130,130,0,,,130 numbers lost decimals
+2025-08-01,numbers,runways.csv,he_longitude_deg,130,130,0,,,130 numbers lost decimals
+2025-08-01,emptied,airports.csv,local_code,94,94,0,,,94 cells lost their value
+2025-08-01,numbers,runways.csv,le_heading_degT,63,63,0,,,63 numbers lost decimals
+2025-08-01,numbers,runways.csv,he_heading_degT,61,61,0,,,61 numbers lost decimals
+2025-08-01,emptied,airports.csv,gps_code,33,33,0,,,33 cells lost their value
+2025-09-01,emptied,airports.csv,local_code,90,90,0,,,90 cells lost their value
+2025-09-01,rule,airports.csv,municipality,18,18,0,,,Keep what comes before the first “/”
+2025-10-01,emptied,airports.csv,local_code,38,38,0,,,38 cells lost their value
+2025-10-01,emptied,airports.csv,gps_code,26,26,0,,,26 cells lost their value
+2025-10-01,rule,airports.csv,longitude_deg,15,15,0,,,Keep only the first 10 characters
+2025-11-01,emptied,airports.csv,local_code,103,103,0,,,103 cells lost their value
+2025-11-01,numbers,runways.csv,he_longitude_deg,51,51,0,,,51 numbers lost decimals
+2025-11-01,numbers,runways.csv,le_latitude_deg,50,50,0,,,50 numbers lost decimals
+2025-11-01,numbers,runways.csv,le_longitude_deg,50,50,0,,,50 numbers lost decimals
+2025-11-01,numbers,runways.csv,he_latitude_deg,50,50,0,,,50 numbers lost decimals
+2025-11-01,emptied,airports.csv,keywords,31,31,1,151,151,31 cells lost their value
+2025-11-01,rule,airports.csv,latitude_deg,25,25,0,,,Keep only the first 9 characters
+2025-12-01,emptied,airports.csv,local_code,105,105,2,31,31,105 cells lost their value
+2025-12-01,emptied,airports.csv,gps_code,83,83,4,31,182,83 cells lost their value
+2025-12-01,rule,airports.csv,longitude_deg,33,33,0,,,Keep only the first 10 characters
+2025-12-01,rule,airports.csv,latitude_deg,20,20,0,,,Keep only the first 8 characters
+2026-01-01,emptied,airports.csv,local_code,44,44,1,31,31,44 cells lost their value
+2026-01-01,emptied,airports.csv,gps_code,43,43,1,31,31,43 cells lost their value
+2026-01-01,rule,airports.csv,latitude_deg,15,15,0,,,Keep only the first 9 characters
+2026-02-01,numbers,airports.csv,longitude_deg,133,133,0,,,133 numbers lost decimals
+2026-02-01,numbers,airports.csv,latitude_deg,131,131,0,,,131 numbers lost decimals
+2026-02-01,numbers,runways.csv,he_latitude_deg,109,109,0,,,109 numbers lost decimals
+2026-02-01,numbers,runways.csv,he_longitude_deg,109,109,0,,,109 numbers lost decimals
+2026-02-01,numbers,runways.csv,le_latitude_deg,108,108,0,,,108 numbers lost decimals
+2026-02-01,numbers,runways.csv,le_longitude_deg,106,106,0,,,106 numbers lost decimals
+2026-02-01,emptied,airports.csv,local_code,46,46,0,,,46 cells lost their value
+2026-02-01,emptied,airports.csv,gps_code,34,34,0,,,34 cells lost their value
+2026-02-01,rule,runways.csv,le_heading_degT,23,23,0,,,Keep what comes before the first “.”
+2026-02-01,rule,runways.csv,he_heading_degT,23,23,0,,,Keep what comes before the first “.”
+2026-03-01,numbers,runways.csv,he_latitude_deg,3211,3211,0,,,"3,211 numbers lost decimals"
+2026-03-01,numbers,runways.csv,le_latitude_deg,3210,3210,0,,,"3,210 numbers lost decimals"
+2026-03-01,numbers,runways.csv,he_longitude_deg,3205,3205,0,,,"3,205 numbers lost decimals"
+2026-03-01,numbers,runways.csv,le_longitude_deg,3204,3204,0,,,"3,204 numbers lost decimals"
+2026-03-01,emptied,runways.csv,he_displaced_threshold_ft,522,522,23,92,275,522 cells lost their value
+2026-03-01,numbers,runways.csv,le_heading_degT,159,159,0,,,159 numbers lost decimals
+2026-03-01,numbers,runways.csv,he_heading_degT,154,154,0,,,154 numbers lost decimals
+2026-03-01,emptied,airports.csv,gps_code,26,26,2,184,245,26 cells lost their value
+2026-04-01,emptied,airports.csv,local_code,32,32,0,,,32 cells lost their value
+2026-05-01,emptied,airports.csv,local_code,62,62,1,31,31,62 cells lost their value
+2026-05-01,emptied,airports.csv,gps_code,42,42,1,31,31,42 cells lost their value
+2026-05-01,rule,airports.csv,longitude_deg,22,22,0,,,Keep only the first 9 characters
+2026-05-01,emptied,runways.csv,he_latitude_deg,22,22,0,,,22 cells lost their value
+2026-05-01,emptied,runways.csv,he_longitude_deg,22,22,0,,,22 cells lost their value
+2026-05-01,emptied,runways.csv,he_heading_degT,22,22,0,,,22 cells lost their value
+2026-05-01,emptied,runways.csv,le_heading_degT,20,20,0,,,20 cells lost their value
+2026-06-01,emptied,airports.csv,local_code,80,80,1,122,122,80 cells lost their value
+2026-06-01,numbers,runways.csv,he_heading_degT,71,71,0,,,71 numbers lost decimals
+2026-06-01,numbers,runways.csv,le_heading_degT,70,70,0,,,70 numbers lost decimals
+2026-06-01,emptied,runways.csv,he_displaced_threshold_ft,24,24,1,183,183,24 cells lost their value
+2026-06-01,emptied,airports.csv,gps_code,22,22,0,,,22 cells lost their value
+2026-06-01,emptied,runways.csv,le_displaced_threshold_ft,21,21,0,,,21 cells lost their value
+2026-07-01,emptied,airports.csv,local_code,236,236,0,,,236 cells lost their value
+2026-07-01,emptied,airports.csv,gps_code,86,86,0,,,86 cells lost their value
+2026-07-01,rule,runways.csv,he_heading_degT,18,18,0,,,Keep what comes before the first “.”
+2026-08-01,emptied,airports.csv,gps_code,36,36,0,,,36 cells lost their value
+2026-08-01,emptied,airports.csv,local_code,21,21,0,,,21 cells lost their value
+2026-09-01,emptied,airports.csv,gps_code,77,77,0,,,77 cells lost their value
+2026-09-01,emptied,airports.csv,local_code,70,70,0,,,70 cells lost their value
+2026-09-01,rule,airports.csv,latitude_deg,32,32,0,,,Keep only the first 9 characters
+2026-09-01,rule,airports.csv,longitude_deg,18,18,0,,,Keep only the first 10 characters
+2026-10-01,emptied,airports.csv,gps_code,35,35,0,,,35 cells lost their value
+2026-10-01,emptied,airports.csv,local_code,28,28,0,,,28 cells lost their value
+2026-11-01,numbers,airports.csv,latitude_deg,125,125,0,,,125 numbers lost decimals
+2026-11-01,numbers,airports.csv,longitude_deg,123,123,0,,,123 numbers lost decimals
+2026-11-01,emptied,airports.csv,gps_code,119,119,0,,,119 cells lost their value
+2026-11-01,emptied,airports.csv,local_code,67,67,0,,,67 cells lost their value
+2026-11-01,numbers,runways.csv,le_latitude_deg,50,50,0,,,50 numbers lost decimals
+2026-11-01,numbers,runways.csv,le_longitude_deg,50,50,0,,,50 numbers lost decimals
+2026-11-01,numbers,runways.csv,he_latitude_deg,50,50,0,,,50 numbers lost decimals
+2026-12-01,numbers,runways.csv,he_heading_degT,1254,1254,0,,,"1,254 numbers lost decimals"
+2026-12-01,numbers,runways.csv,le_heading_degT,1230,1230,0,,,"1,230 numbers lost decimals"
+2026-12-01,numbers,runways.csv,he_latitude_deg,1036,1036,0,,,"1,036 numbers lost decimals"
+2026-12-01,numbers,runways.csv,le_latitude_deg,1014,1014,0,,,"1,014 numbers lost decimals"
+2026-12-01,numbers,runways.csv,he_longitude_deg,1012,1012,0,,,"1,012 numbers lost decimals"
+2026-12-01,numbers,runways.csv,le_longitude_deg,980,980,0,,,980 numbers lost decimals
+2026-12-01,emptied,runways.csv,le_displaced_threshold_ft,136,136,0,,,136 cells lost their value
+2026-12-01,emptied,runways.csv,he_displaced_threshold_ft,63,63,0,,,63 cells lost their value
+2026-12-01,emptied,airports.csv,gps_code,48,48,0,,,48 cells lost their value
+2026-12-01,emptied,airports.csv,local_code,33,33,0,,,33 cells lost their value
+2026-12-01,rule,runways.csv,he_ident,29,29,0,,,Keep only the digits
+2026-12-01,rule,runways.csv,le_ident,21,21,0,,,Keep only the digits

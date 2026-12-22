@@ -1,0 +1,109 @@
+release,verdict,kind,file,columns,count,label,reason,line on the note,question
+2025-01-07,ask,edits,Artworks.csv,ArtistBio + EndDate,1126,noise,"it follows Artists.csv, which has its own line","1,126 edits that no rule explains",1
+2025-01-07,ask,edits,Artworks.csv,Date,204,noise,the rest of the same column is on Hold,204 edits that no rule explains,2
+2025-01-07,hold,rule,Artworks.csv,Date,92,loss,"7 of 92 lost words, such as “1965.  (Wood engravings published posthumously).”; the rest lost only brackets",Keep only the digits,0
+2025-01-07,ask,edits,Artists.csv,ArtistBio + EndDate,92,confirm,a real change,92 edits that no rule explains,3
+2025-01-07,ask,rows-gone,Artworks.csv,,75,confirm,records removed,75 records are gone,4
+2025-01-07,ask,order,Artworks.csv,Artist + ConstituentID,11,confirm,a real change,11 lists have the same entries in a different order,5
+2025-01-07,ask,emptied,Artworks.csv,ImageURL,6,confirm,a real change,6 cells lost their value,6
+2025-01-07,ask,rows-gone,Artists.csv,,4,confirm,records removed,4 records are gone,4
+2025-02-04,ask,emptied,Artworks.csv,OnView,202,noise,a work that left the wall has no room,202 cells lost their value,0
+2025-02-04,ask,edits,Artworks.csv,ArtistBio,163,confirm,a real change,163 edits that no rule explains,1
+2025-02-04,ask,edits,Artworks.csv,EndDate,159,confirm,a real change,159 edits that no rule explains,2
+2025-02-04,ask,first-seen,Artworks.csv,ArtistBio,17,noise,the same records are on the line about EndDate,“—” appears in this column for the first time,3
+2025-02-04,ask,rows-gone,Artworks.csv,,1,confirm,records removed,1 record is gone,4
+2025-03-04,ask,edits,Artworks.csv,Nationality,729,confirm,a real change,729 edits that no rule explains,2
+2025-03-04,hold,emptied,Artworks.csv,ArtistBio,659,noise,the same records are on the line about Nationality,659 cells lost their value,0
+2025-03-04,ask,edits,Artworks.csv,ArtistBio,181,noise,the rest of the same column is on Hold,181 edits that no rule explains,3
+2025-03-04,hold,emptied,Artworks.csv,OnView,137,noise,a work that left the wall has no room,137 cells lost their value,1
+2025-03-04,ask,rows-gone,Artworks.csv,,31,confirm,records removed,31 records are gone,4
+2025-04-01,ask,edits,Artworks.csv,ArtistBio + EndDate + BeginDate,618,confirm,a real change,618 edits that no rule explains,0
+2025-04-01,ask,edits,Artworks.csv,Cataloged,200,confirm,a real change,200 edits that no rule explains,1
+2025-04-01,ask,edits,Artworks.csv,Dimensions,174,confirm,a real change,174 edits that no rule explains,2
+2025-04-01,ask,emptied,Artworks.csv,OnView,82,noise,a work that left the wall has no room,82 cells lost their value,3
+2025-04-01,ask,rows-gone,Artworks.csv,,43,confirm,records removed,43 records are gone,4
+2025-04-01,ask,emptied,Artworks.csv,Dimensions,14,confirm,a real change,14 cells lost their value,5
+2025-04-01,ask,emptied,Artworks.csv,ImageURL,7,confirm,a real change,7 cells lost their value,6
+2025-04-01,ask,rows-gone,Artists.csv,,5,confirm,records removed,5 records are gone,4
+2025-05-06,ask,rule,Artists.csv,ArtistBio,304,confirm,a real change,"Turn “-” into “–”, then turn “ – ” into “–”",0
+2025-05-06,ask,emptied,Artworks.csv,OnView,49,noise,a work that left the wall has no room,49 cells lost their value,1
+2025-05-06,ask,rows-gone,Artworks.csv,,24,confirm,records removed,24 records are gone,2
+2025-05-06,ask,rows-gone,Artists.csv,,12,confirm,records removed,12 records are gone,2
+2025-06-03,ask,emptied,Artworks.csv,OnView,164,noise,a work that left the wall has no room,164 cells lost their value,0
+2025-06-03,ask,rows-gone,Artworks.csv,,11,confirm,records removed,11 records are gone,1
+2025-06-03,ask,rows-gone,Artists.csv,,2,confirm,records removed,2 records are gone,1
+2025-07-01,hold,emptied,Artworks.csv,URL,123,confirm,the link to the work’s own page was taken out,123 cells lost their value,0
+2025-07-01,ask,rows-gone,Artworks.csv,,95,confirm,records removed,95 records are gone,1
+2025-07-01,ask,rows-gone,Artists.csv,,8,confirm,records removed,8 records are gone,1
+2025-07-01,ask,first-seen,Artworks.csv,Medium,7,confirm,a real change,“<” and “>” appear in this column for the first time,2
+2025-08-05,ask,edits,Artworks.csv,Gender,172,confirm,a real change,172 edits that no rule explains,0
+2025-08-05,ask,order,Artworks.csv,Artist + ConstituentID,60,confirm,a real change,60 lists have the same entries in a different order,1
+2025-08-05,ask,emptied,Artworks.csv,Dimensions + Diameter (cm),10,confirm,a real change,10 cells lost their value,3
+2025-08-05,ask,rows-gone,Artworks.csv,,10,confirm,records removed,10 records are gone,2
+2025-09-02,ask,rows-gone,Artworks.csv,,6,confirm,records removed,6 records are gone,0
+2025-09-02,ask,rows-gone,Artists.csv,,2,confirm,records removed,2 records are gone,0
+2025-10-07,ask,emptied,Artworks.csv,OnView,240,noise,a work that left the wall has no room,240 cells lost their value,0
+2025-10-07,ask,rows-gone,Artists.csv,,12,confirm,records removed,12 records are gone,1
+2025-10-07,ask,rows-gone,Artworks.csv,,6,confirm,records removed,6 records are gone,1
+2025-11-04,ask,emptied,Artworks.csv,OnView,183,noise,a work that left the wall has no room,183 cells lost their value,0
+2025-11-04,ask,rows-gone,Artworks.csv,,63,confirm,records removed,63 records are gone,1
+2025-11-04,ask,rows-gone,Artists.csv,,5,confirm,records removed,5 records are gone,1
+2025-12-02,ask,edits,Artworks.csv,Title,206,confirm,a real change,206 edits that no rule explains,0
+2025-12-02,ask,first-seen,Artworks.csv,Gender,11,confirm,a real change,“?” appears in this column for the first time,1
+2025-12-02,ask,rows-gone,Artworks.csv,,5,confirm,records removed,5 records are gone,2
+2025-12-02,ask,rows-gone,Artists.csv,,2,confirm,records removed,2 records are gone,2
+2026-01-06,ask,rows-gone,Artworks.csv,,3,confirm,records removed,3 records are gone,0
+2026-02-03,ask,edits,Artworks.csv,Medium,184,confirm,a real change,184 edits that no rule explains,0
+2026-02-03,ask,emptied,Artworks.csv,ImageURL,114,confirm,a real change,114 cells lost their value,1
+2026-02-03,ask,rows-gone,Artworks.csv,,3,confirm,records removed,3 records are gone,2
+2026-03-03,ask,emptied,Artworks.csv,URL,259,confirm,the link to the work’s own page was taken out,259 cells lost their value,0
+2026-03-03,ask,edits,Artworks.csv,Title,237,confirm,a real change,237 edits that no rule explains,1
+2026-03-03,ask,rows-gone,Artworks.csv,,59,confirm,records removed,59 records are gone,2
+2026-03-03,ask,rows-gone,Artists.csv,,2,confirm,records removed,2 records are gone,2
+2026-04-07,ask,edits,Artworks.csv,Cataloged,462,confirm,a real change,462 edits that no rule explains,0
+2026-04-07,ask,emptied,Artworks.csv,ImageURL,200,noise,the same records are on the line about Cataloged,200 cells lost their value,1
+2026-04-07,ask,emptied,Artworks.csv,URL,199,noise,the same records are on the line about Cataloged,199 cells lost their value,2
+2026-04-07,ask,rows-gone,Artworks.csv,,23,confirm,records removed,23 records are gone,3
+2026-04-07,ask,rows-gone,Artists.csv,,2,confirm,records removed,2 records are gone,3
+2026-05-05,ask,edits,Artworks.csv,Cataloged,1406,confirm,a real change,"1,406 edits that no rule explains",1
+2026-05-05,ask,edits,Artworks.csv,ArtistBio + EndDate,690,confirm,a real change,690 edits that no rule explains,2
+2026-05-05,hold,rule,Artworks.csv,Date,93,loss,"83 of 93 lost words, such as “c. 1918”; the rest lost only brackets","Keep what comes after the last “,”, then keep only the digits",0
+2026-05-05,ask,first-seen,Artworks.csv,CreditLine,9,confirm,a real change,“<” and “>” appear in this column for the first time,3
+2026-05-05,ask,rows-gone,Artworks.csv,,6,confirm,records removed,6 records are gone,4
+2026-05-05,ask,order,Artworks.csv,Artist + ConstituentID,5,noise,the same records are on the line about ArtistBio and EndDate,5 lists have the same entries in a different order,5
+2026-05-05,ask,rows-gone,Artists.csv,,4,confirm,records removed,4 records are gone,4
+2026-06-02,ask,rows-gone,Artworks.csv,,379,confirm,records removed,379 records are gone,1
+2026-06-02,hold,rule,Artworks.csv,Date,103,loss,"101 of 103 lost words, such as “(newspaper published January 4, 2002)”; the rest lost only brackets","Keep what comes after the last space, then keep only the digits",0
+2026-06-02,ask,rows-gone,Artists.csv,,3,confirm,records removed,3 records are gone,1
+2026-07-07,ask,edits,Artworks.csv,ArtistBio + EndDate,861,confirm,a real change,861 edits that no rule explains,1
+2026-07-07,hold,rule,Artworks.csv,Date,197,loss,"192 of 197 lost words, such as “(newspaper published March 11/12, 2000)”; the rest lost only brackets","Keep what comes after the last “,”, then keep only the digits",0
+2026-07-07,ask,rows-gone,Artworks.csv,,42,confirm,records removed,42 records are gone,2
+2026-07-07,ask,rows-gone,Artists.csv,,3,confirm,records removed,3 records are gone,2
+2026-08-04,ask,edits,Artworks.csv,ArtistBio + EndDate,555,confirm,a real change,555 edits that no rule explains,2
+2026-08-04,ask,edits,Artworks.csv,Dimensions,184,confirm,a real change,184 edits that no rule explains,3
+2026-08-04,hold,emptied,Artworks.csv,Depth (cm),40,noise,the same records are on the line about Dimensions,40 cells lost their value,0
+2026-08-04,hold,rule,Artworks.csv,Date,36,loss,"35 of 36 lost words, such as “(newspaper published March 8, 1995)”; the rest lost only brackets","Keep what comes after the last “,”, then keep only the digits",1
+2026-08-04,ask,rows-gone,Artworks.csv,,6,confirm,records removed,6 records are gone,4
+2026-08-04,ask,rows-gone,Artists.csv,,3,confirm,records removed,3 records are gone,4
+2026-09-01,ask,edits,Artworks.csv,Medium,296,confirm,a real change,296 edits that no rule explains,0
+2026-09-01,ask,emptied,Artworks.csv,Depth (cm),5,confirm,a real change,5 cells lost their value,1
+2026-09-01,ask,rows-gone,Artworks.csv,,1,confirm,records removed,1 record is gone,2
+2026-10-06,ask,edits,Artworks.csv,Title,489,confirm,a real change,489 edits that no rule explains,0
+2026-10-06,ask,edits,Artworks.csv,Medium,452,confirm,a real change,452 edits that no rule explains,1
+2026-10-06,ask,edits,Artworks.csv,Dimensions,416,confirm,a real change,416 edits that no rule explains,2
+2026-10-06,ask,edits,Artworks.csv,Date,325,confirm,a real change,325 edits that no rule explains,3
+2026-10-06,ask,rule,Artworks.csv,ArtistBio,239,confirm,a real change,"Turn “-” into “–”, then turn “ – ” into “–”",4
+2026-10-06,ask,rule,Artworks.csv,Date,216,confirm,a real change,Put “Published ” at the start,5
+2026-10-06,ask,emptied,Artworks.csv,Depth (cm),14,noise,the same records are on the line about Dimensions,14 cells lost their value,6
+2026-10-06,ask,rows-gone,Artworks.csv,,12,confirm,records removed,12 records are gone,7
+2026-10-06,ask,rows-gone,Artists.csv,,3,confirm,records removed,3 records are gone,7
+2026-11-10,ask,edits,Artworks.csv,ArtistBio,1408,noise,"it follows Artists.csv, which has its own line","1,408 edits that no rule explains",0
+2026-11-10,ask,rows-gone,Artworks.csv,,73,confirm,records removed,73 records are gone,1
+2026-11-10,ask,edits,Artists.csv,ArtistBio,49,confirm,a real change,49 edits that no rule explains,2
+2026-11-10,ask,emptied,Artworks.csv,Depth (cm),6,confirm,a real change,6 cells lost their value,4
+2026-11-10,ask,first-seen,Artworks.csv,Artist,6,confirm,a real change,A non-breaking space appears in this column for the first time,3
+2026-11-10,ask,rows-gone,Artists.csv,,2,confirm,records removed,2 records are gone,1
+2026-12-01,ask,edits,Artworks.csv,BeginDate + ArtistBio + EndDate + Gender + Nationality,13463,confirm,a real change,"13,463 edits that no rule explains",1
+2026-12-01,ask,order,Artworks.csv,Artist + ConstituentID + ArtistBio,3732,noise,the same records are on the line about BeginDate and ArtistBio and EndDate and Gender and Nationality,"3,732 lists have the same entries in a different order",2
+2026-12-01,ask,rows-gone,Artworks.csv,,5,confirm,records removed,5 records are gone,3
+2026-12-01,hold,keys-repeated,Artworks.csv,AccessionNumber,1,confirm,two works now share one accession number,1 value of “AccessionNumber” is used by more than one record,0

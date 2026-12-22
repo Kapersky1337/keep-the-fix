@@ -1,0 +1,288 @@
+{"base":13,"date":"2021-06-13","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":13,"date":"2021-06-13","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":13,"date":"2021-06-13","fault":"Text cut to its first word","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Keep what comes before the first space"}
+{"base":13,"date":"2021-06-13","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":13,"date":"2021-06-13","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":13,"date":"2021-06-13","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":13,"date":"2021-06-13","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":13,"date":"2021-06-13","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":13,"date":"2021-06-13","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":13,"date":"2021-06-13","fault":"Values moved to the wrong record","size":1000,"planted":987,"caught":987,"listed":987,"verdict":"ask","kind":"edits","title":"987 edits that no rule explains"}
+{"base":13,"date":"2021-06-13","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":13,"date":"2021-06-13","fault":"Names in a new order","size":1000,"planted":218,"caught":218,"listed":218,"verdict":"ask","kind":"order","title":"218 lists have the same entries in a different order"}
+{"base":13,"date":"2021-06-13","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":13,"date":"2021-06-13","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":13,"date":"2021-06-13","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":13,"date":"2021-06-13","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":13,"date":"2021-06-13","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":13,"date":"2021-06-13","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":37,"date":"2022-02-06","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":37,"date":"2022-02-06","fault":"Last character cut off","size":1000,"planted":999,"caught":999,"listed":999,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":37,"date":"2022-02-06","fault":"Text cut to its first word","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":37,"date":"2022-02-06","fault":"Text cut to its first word","size":1000,"planted":997,"caught":997,"listed":997,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":37,"date":"2022-02-06","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":37,"date":"2022-02-06","fault":"Accents turned to rubbish","size":1000,"planted":999,"caught":999,"listed":999,"verdict":"hold","kind":"garbled","title":"999 values are garbled"}
+{"base":37,"date":"2022-02-06","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":37,"date":"2022-02-06","fault":"One digit wrong","size":1000,"planted":999,"caught":999,"listed":999,"verdict":"ask","kind":"edits","title":"999 edits that no rule explains"}
+{"base":37,"date":"2022-02-06","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":37,"date":"2022-02-06","fault":"Values moved to the wrong record","size":1000,"planted":992,"caught":992,"listed":992,"verdict":"ask","kind":"edits","title":"993 edits that no rule explains"}
+{"base":37,"date":"2022-02-06","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":37,"date":"2022-02-06","fault":"Names in a new order","size":1000,"planted":219,"caught":219,"listed":219,"verdict":"ask","kind":"order","title":"219 lists have the same entries in a different order"}
+{"base":37,"date":"2022-02-06","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":37,"date":"2022-02-06","fault":"Cells emptied","size":1000,"planted":997,"caught":997,"listed":997,"verdict":"hold","kind":"emptied","title":"997 cells lost their value"}
+{"base":37,"date":"2022-02-06","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":37,"date":"2022-02-06","fault":"Records left out","size":1000,"planted":998,"caught":998,"listed":998,"verdict":"hold","kind":"rows-gone","title":"998 records are gone"}
+{"base":37,"date":"2022-02-06","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":37,"date":"2022-02-06","fault":"Artists left out of the linked file","size":1000,"planted":998,"caught":998,"listed":998,"verdict":"hold","kind":"rows-gone","title":"998 records are gone"}
+{"base":59,"date":"2022-07-24","fault":"Last character cut off","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":59,"date":"2022-07-24","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":59,"date":"2022-07-24","fault":"Text cut to its first word","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Keep what comes before the first space"}
+{"base":59,"date":"2022-07-24","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":59,"date":"2022-07-24","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":59,"date":"2022-07-24","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":59,"date":"2022-07-24","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":59,"date":"2022-07-24","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":59,"date":"2022-07-24","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":59,"date":"2022-07-24","fault":"Values moved to the wrong record","size":1000,"planted":994,"caught":994,"listed":994,"verdict":"ask","kind":"edits","title":"994 edits that no rule explains"}
+{"base":59,"date":"2022-07-24","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":59,"date":"2022-07-24","fault":"Names in a new order","size":1000,"planted":225,"caught":225,"listed":225,"verdict":"ask","kind":"order","title":"225 lists have the same entries in a different order"}
+{"base":59,"date":"2022-07-24","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":59,"date":"2022-07-24","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":59,"date":"2022-07-24","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":59,"date":"2022-07-24","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":59,"date":"2022-07-24","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":59,"date":"2022-07-24","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":85,"date":"2023-01-22","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":85,"date":"2023-01-22","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":85,"date":"2023-01-22","fault":"Text cut to its first word","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Keep what comes before the first space"}
+{"base":85,"date":"2023-01-22","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":85,"date":"2023-01-22","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":85,"date":"2023-01-22","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":85,"date":"2023-01-22","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":85,"date":"2023-01-22","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":85,"date":"2023-01-22","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":85,"date":"2023-01-22","fault":"Values moved to the wrong record","size":1000,"planted":993,"caught":993,"listed":993,"verdict":"ask","kind":"edits","title":"994 edits that no rule explains"}
+{"base":85,"date":"2023-01-22","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":85,"date":"2023-01-22","fault":"Names in a new order","size":1000,"planted":239,"caught":239,"listed":239,"verdict":"ask","kind":"order","title":"239 lists have the same entries in a different order"}
+{"base":85,"date":"2023-01-22","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":85,"date":"2023-01-22","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":85,"date":"2023-01-22","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":85,"date":"2023-01-22","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":85,"date":"2023-01-22","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":85,"date":"2023-01-22","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":108,"date":"2023-07-02","fault":"Last character cut off","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":108,"date":"2023-07-02","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":108,"date":"2023-07-02","fault":"Text cut to its first word","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":108,"date":"2023-07-02","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":108,"date":"2023-07-02","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":108,"date":"2023-07-02","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":108,"date":"2023-07-02","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":108,"date":"2023-07-02","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":108,"date":"2023-07-02","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":108,"date":"2023-07-02","fault":"Values moved to the wrong record","size":1000,"planted":991,"caught":991,"listed":991,"verdict":"ask","kind":"edits","title":"992 edits that no rule explains"}
+{"base":108,"date":"2023-07-02","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":108,"date":"2023-07-02","fault":"Names in a new order","size":1000,"planted":240,"caught":240,"listed":240,"verdict":"ask","kind":"order","title":"240 lists have the same entries in a different order"}
+{"base":108,"date":"2023-07-02","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"11 cells lost their value"}
+{"base":108,"date":"2023-07-02","fault":"Cells emptied","size":1000,"planted":998,"caught":998,"listed":998,"verdict":"hold","kind":"emptied","title":"999 cells lost their value"}
+{"base":108,"date":"2023-07-02","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":108,"date":"2023-07-02","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":108,"date":"2023-07-02","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":108,"date":"2023-07-02","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":130,"date":"2023-12-17","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":130,"date":"2023-12-17","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":130,"date":"2023-12-17","fault":"Text cut to its first word","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":130,"date":"2023-12-17","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":130,"date":"2023-12-17","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":130,"date":"2023-12-17","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":130,"date":"2023-12-17","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":130,"date":"2023-12-17","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":130,"date":"2023-12-17","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":130,"date":"2023-12-17","fault":"Values moved to the wrong record","size":1000,"planted":993,"caught":993,"listed":993,"verdict":"ask","kind":"edits","title":"994 edits that no rule explains"}
+{"base":130,"date":"2023-12-17","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":130,"date":"2023-12-17","fault":"Names in a new order","size":1000,"planted":249,"caught":249,"listed":249,"verdict":"ask","kind":"order","title":"249 lists have the same entries in a different order"}
+{"base":130,"date":"2023-12-17","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":130,"date":"2023-12-17","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":130,"date":"2023-12-17","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":130,"date":"2023-12-17","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":130,"date":"2023-12-17","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":130,"date":"2023-12-17","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":155,"date":"2024-08-04","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":155,"date":"2024-08-04","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":155,"date":"2024-08-04","fault":"Text cut to its first word","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":155,"date":"2024-08-04","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":155,"date":"2024-08-04","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":155,"date":"2024-08-04","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":155,"date":"2024-08-04","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":155,"date":"2024-08-04","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":155,"date":"2024-08-04","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":155,"date":"2024-08-04","fault":"Values moved to the wrong record","size":1000,"planted":997,"caught":997,"listed":997,"verdict":"ask","kind":"edits","title":"997 edits that no rule explains"}
+{"base":155,"date":"2024-08-04","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":155,"date":"2024-08-04","fault":"Names in a new order","size":1000,"planted":242,"caught":242,"listed":242,"verdict":"ask","kind":"order","title":"242 lists have the same entries in a different order"}
+{"base":155,"date":"2024-08-04","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":155,"date":"2024-08-04","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":155,"date":"2024-08-04","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":155,"date":"2024-08-04","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":155,"date":"2024-08-04","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":155,"date":"2024-08-04","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":178,"date":"2025-01-12","fault":"Last character cut off","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":178,"date":"2025-01-12","fault":"Last character cut off","size":1000,"planted":998,"caught":998,"listed":998,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":178,"date":"2025-01-12","fault":"Text cut to its first word","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Keep what comes before the first space"}
+{"base":178,"date":"2025-01-12","fault":"Text cut to its first word","size":1000,"planted":996,"caught":996,"listed":996,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":178,"date":"2025-01-12","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":178,"date":"2025-01-12","fault":"Accents turned to rubbish","size":1000,"planted":999,"caught":999,"listed":999,"verdict":"hold","kind":"garbled","title":"999 values are garbled"}
+{"base":178,"date":"2025-01-12","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":178,"date":"2025-01-12","fault":"One digit wrong","size":1000,"planted":999,"caught":999,"listed":999,"verdict":"ask","kind":"edits","title":"999 edits that no rule explains"}
+{"base":178,"date":"2025-01-12","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":178,"date":"2025-01-12","fault":"Values moved to the wrong record","size":1000,"planted":990,"caught":990,"listed":990,"verdict":"ask","kind":"edits","title":"990 edits that no rule explains"}
+{"base":178,"date":"2025-01-12","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":178,"date":"2025-01-12","fault":"Names in a new order","size":1000,"planted":245,"caught":245,"listed":245,"verdict":"ask","kind":"order","title":"245 lists have the same entries in a different order"}
+{"base":178,"date":"2025-01-12","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":178,"date":"2025-01-12","fault":"Cells emptied","size":1000,"planted":998,"caught":998,"listed":998,"verdict":"hold","kind":"emptied","title":"998 cells lost their value"}
+{"base":178,"date":"2025-01-12","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":178,"date":"2025-01-12","fault":"Records left out","size":1000,"planted":997,"caught":997,"listed":997,"verdict":"hold","kind":"rows-gone","title":"997 records are gone"}
+{"base":178,"date":"2025-01-12","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":178,"date":"2025-01-12","fault":"Artists left out of the linked file","size":1000,"planted":999,"caught":999,"listed":999,"verdict":"hold","kind":"rows-gone","title":"999 records are gone"}
+{"base":201,"date":"2025-06-22","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":201,"date":"2025-06-22","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":201,"date":"2025-06-22","fault":"Text cut to its first word","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Keep what comes before the first space"}
+{"base":201,"date":"2025-06-22","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":201,"date":"2025-06-22","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":201,"date":"2025-06-22","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":201,"date":"2025-06-22","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":201,"date":"2025-06-22","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":201,"date":"2025-06-22","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":201,"date":"2025-06-22","fault":"Values moved to the wrong record","size":1000,"planted":998,"caught":998,"listed":998,"verdict":"ask","kind":"edits","title":"998 edits that no rule explains"}
+{"base":201,"date":"2025-06-22","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":201,"date":"2025-06-22","fault":"Names in a new order","size":1000,"planted":262,"caught":262,"listed":262,"verdict":"ask","kind":"order","title":"262 lists have the same entries in a different order"}
+{"base":201,"date":"2025-06-22","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":201,"date":"2025-06-22","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":201,"date":"2025-06-22","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":201,"date":"2025-06-22","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":201,"date":"2025-06-22","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":201,"date":"2025-06-22","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":226,"date":"2025-12-21","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":226,"date":"2025-12-21","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":226,"date":"2025-12-21","fault":"Text cut to its first word","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":226,"date":"2025-12-21","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":226,"date":"2025-12-21","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":226,"date":"2025-12-21","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":226,"date":"2025-12-21","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":226,"date":"2025-12-21","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":226,"date":"2025-12-21","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":226,"date":"2025-12-21","fault":"Values moved to the wrong record","size":1000,"planted":992,"caught":992,"listed":992,"verdict":"ask","kind":"edits","title":"999 edits that no rule explains"}
+{"base":226,"date":"2025-12-21","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":226,"date":"2025-12-21","fault":"Names in a new order","size":1000,"planted":264,"caught":264,"listed":264,"verdict":"ask","kind":"order","title":"264 lists have the same entries in a different order"}
+{"base":226,"date":"2025-12-21","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"11 cells lost their value"}
+{"base":226,"date":"2025-12-21","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,001 cells lost their value"}
+{"base":226,"date":"2025-12-21","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":226,"date":"2025-12-21","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":226,"date":"2025-12-21","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":226,"date":"2025-12-21","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":250,"date":"2026-05-12","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":250,"date":"2026-05-12","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":250,"date":"2026-05-12","fault":"Text cut to its first word","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Keep what comes before the first space"}
+{"base":250,"date":"2026-05-12","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":250,"date":"2026-05-12","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":250,"date":"2026-05-12","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":250,"date":"2026-05-12","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":250,"date":"2026-05-12","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":250,"date":"2026-05-12","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":250,"date":"2026-05-12","fault":"Values moved to the wrong record","size":1000,"planted":991,"caught":991,"listed":991,"verdict":"ask","kind":"edits","title":"992 edits that no rule explains"}
+{"base":250,"date":"2026-05-12","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":250,"date":"2026-05-12","fault":"Names in a new order","size":1000,"planted":264,"caught":264,"listed":264,"verdict":"ask","kind":"order","title":"264 lists have the same entries in a different order"}
+{"base":250,"date":"2026-05-12","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":250,"date":"2026-05-12","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":250,"date":"2026-05-12","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":250,"date":"2026-05-12","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":250,"date":"2026-05-12","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":250,"date":"2026-05-12","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":270,"date":"2026-06-19","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":270,"date":"2026-06-19","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":270,"date":"2026-06-19","fault":"Text cut to its first word","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Keep what comes before the first space"}
+{"base":270,"date":"2026-06-19","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":270,"date":"2026-06-19","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":270,"date":"2026-06-19","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":270,"date":"2026-06-19","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":270,"date":"2026-06-19","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":270,"date":"2026-06-19","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":270,"date":"2026-06-19","fault":"Values moved to the wrong record","size":1000,"planted":991,"caught":991,"listed":991,"verdict":"ask","kind":"edits","title":"993 edits that no rule explains"}
+{"base":270,"date":"2026-06-19","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":270,"date":"2026-06-19","fault":"Names in a new order","size":1000,"planted":267,"caught":267,"listed":267,"verdict":"ask","kind":"order","title":"267 lists have the same entries in a different order"}
+{"base":270,"date":"2026-06-19","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":270,"date":"2026-06-19","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":270,"date":"2026-06-19","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":270,"date":"2026-06-19","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":270,"date":"2026-06-19","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":270,"date":"2026-06-19","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":290,"date":"2026-07-17","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":290,"date":"2026-07-17","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":290,"date":"2026-07-17","fault":"Text cut to its first word","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Keep what comes before the first space"}
+{"base":290,"date":"2026-07-17","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":290,"date":"2026-07-17","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":290,"date":"2026-07-17","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":290,"date":"2026-07-17","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":290,"date":"2026-07-17","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":290,"date":"2026-07-17","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":290,"date":"2026-07-17","fault":"Values moved to the wrong record","size":1000,"planted":993,"caught":993,"listed":993,"verdict":"ask","kind":"edits","title":"993 edits that no rule explains"}
+{"base":290,"date":"2026-07-17","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":290,"date":"2026-07-17","fault":"Names in a new order","size":1000,"planted":267,"caught":267,"listed":267,"verdict":"ask","kind":"order","title":"267 lists have the same entries in a different order"}
+{"base":290,"date":"2026-07-17","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":290,"date":"2026-07-17","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":290,"date":"2026-07-17","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":290,"date":"2026-07-17","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":290,"date":"2026-07-17","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":290,"date":"2026-07-17","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":309,"date":"2026-08-18","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":309,"date":"2026-08-18","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":309,"date":"2026-08-18","fault":"Text cut to its first word","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Keep what comes before the first space"}
+{"base":309,"date":"2026-08-18","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":309,"date":"2026-08-18","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":309,"date":"2026-08-18","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":309,"date":"2026-08-18","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":309,"date":"2026-08-18","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":309,"date":"2026-08-18","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":309,"date":"2026-08-18","fault":"Values moved to the wrong record","size":1000,"planted":996,"caught":996,"listed":996,"verdict":"ask","kind":"edits","title":"996 edits that no rule explains"}
+{"base":309,"date":"2026-08-18","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":309,"date":"2026-08-18","fault":"Names in a new order","size":1000,"planted":267,"caught":267,"listed":267,"verdict":"ask","kind":"order","title":"267 lists have the same entries in a different order"}
+{"base":309,"date":"2026-08-18","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":309,"date":"2026-08-18","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":309,"date":"2026-08-18","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":309,"date":"2026-08-18","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":309,"date":"2026-08-18","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":309,"date":"2026-08-18","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":328,"date":"2026-10-08","fault":"Last character cut off","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":328,"date":"2026-10-08","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":328,"date":"2026-10-08","fault":"Text cut to its first word","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Keep what comes before the first space"}
+{"base":328,"date":"2026-10-08","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":328,"date":"2026-10-08","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":328,"date":"2026-10-08","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":328,"date":"2026-10-08","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":328,"date":"2026-10-08","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":328,"date":"2026-10-08","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":328,"date":"2026-10-08","fault":"Values moved to the wrong record","size":1000,"planted":996,"caught":996,"listed":996,"verdict":"ask","kind":"edits","title":"996 edits that no rule explains"}
+{"base":328,"date":"2026-10-08","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":328,"date":"2026-10-08","fault":"Names in a new order","size":1000,"planted":267,"caught":267,"listed":267,"verdict":"ask","kind":"order","title":"267 lists have the same entries in a different order"}
+{"base":328,"date":"2026-10-08","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":328,"date":"2026-10-08","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":328,"date":"2026-10-08","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":328,"date":"2026-10-08","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":328,"date":"2026-10-08","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":328,"date":"2026-10-08","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":355,"date":"2026-11-29","fault":"Last character cut off","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Drop the last character"}
+{"base":355,"date":"2026-11-29","fault":"Last character cut off","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Drop the last character"}
+{"base":355,"date":"2026-11-29","fault":"Text cut to its first word","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rule","title":"Keep what comes before the first space"}
+{"base":355,"date":"2026-11-29","fault":"Text cut to its first word","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rule","title":"Keep what comes before the first space"}
+{"base":355,"date":"2026-11-29","fault":"Accents turned to rubbish","size":10,"planted":10,"caught":10,"listed":10,"verdict":"hold","kind":"garbled","title":"10 values are garbled"}
+{"base":355,"date":"2026-11-29","fault":"Accents turned to rubbish","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"garbled","title":"1,000 values are garbled"}
+{"base":355,"date":"2026-11-29","fault":"One digit wrong","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":355,"date":"2026-11-29","fault":"One digit wrong","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"ask","kind":"edits","title":"1,000 edits that no rule explains"}
+{"base":355,"date":"2026-11-29","fault":"Values moved to the wrong record","size":10,"planted":10,"caught":0,"listed":10,"verdict":"routine","kind":"","title":""}
+{"base":355,"date":"2026-11-29","fault":"Values moved to the wrong record","size":1000,"planted":997,"caught":997,"listed":997,"verdict":"ask","kind":"edits","title":"997 edits that no rule explains"}
+{"base":355,"date":"2026-11-29","fault":"Names in a new order","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"order","title":"10 lists have the same entries in a different order"}
+{"base":355,"date":"2026-11-29","fault":"Names in a new order","size":1000,"planted":268,"caught":268,"listed":268,"verdict":"ask","kind":"order","title":"268 lists have the same entries in a different order"}
+{"base":355,"date":"2026-11-29","fault":"Cells emptied","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"emptied","title":"10 cells lost their value"}
+{"base":355,"date":"2026-11-29","fault":"Cells emptied","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"emptied","title":"1,000 cells lost their value"}
+{"base":355,"date":"2026-11-29","fault":"Records left out","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":355,"date":"2026-11-29","fault":"Records left out","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}
+{"base":355,"date":"2026-11-29","fault":"Artists left out of the linked file","size":10,"planted":10,"caught":10,"listed":10,"verdict":"ask","kind":"rows-gone","title":"10 records are gone"}
+{"base":355,"date":"2026-11-29","fault":"Artists left out of the linked file","size":1000,"planted":1000,"caught":1000,"listed":1000,"verdict":"hold","kind":"rows-gone","title":"1,000 records are gone"}

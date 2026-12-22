@@ -1,0 +1,11 @@
+{
+  "name": "keep-the-fix",
+  "version": "1.0.0",
+  "description": "Compare two releases of a dataset. Keep the good changes, hold the harmful ones, ask about the rest.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Zeel Patel",
+  "engines": { "node": ">=22.18" },
+  "bin": { "keepfix": "src/cli.ts" },
+  "scripts": { "test": "node --test test/*.test.ts" }
+}

@@ -1,0 +1,202 @@
+release,verdict,kind,file,columns,count,label,reason,line on the note,question
+2021-04-01,ask,order,hgnc_complete_set.txt,ccds_id,5129,noise,these entries come in another order every month,"5,129 lists have the same entries in a different order",0
+2021-04-01,ask,edits,hgnc_complete_set.txt,name + symbol,113,confirm,a real change,113 edits that no rule explains,1
+2021-05-01,ask,order,hgnc_complete_set.txt,ccds_id,5092,noise,these entries come in another order every month,"5,092 lists have the same entries in a different order",1
+2021-05-01,hold,emptied,hgnc_complete_set.txt,kznf_gene_catalog,620,loss,not found in the new record,620 cells lost their value,0
+2021-05-01,ask,edits,hgnc_complete_set.txt,gene_family,59,confirm,a real change,59 edits that no rule explains,2
+2021-05-01,ask,edits,hgnc_complete_set.txt,alias_symbol,57,confirm,a real change,57 edits that no rule explains,3
+2021-06-01,ask,order,hgnc_complete_set.txt,ccds_id,5071,noise,these entries come in another order every month,"5,071 lists have the same entries in a different order",0
+2021-06-01,ask,edits,hgnc_complete_set.txt,gene_family + gene_family_id,333,confirm,a real change,333 edits that no rule explains,1
+2021-06-01,ask,emptied,hgnc_complete_set.txt,gene_family_id,5,confirm,a real change,5 cells lost their value,3
+2021-06-01,ask,emptied,hgnc_complete_set.txt,gene_family,5,noise,the same records are on the line about gene_family_id,5 cells lost their value,2
+2021-07-01,ask,edits,hgnc_complete_set.txt,gene_family + gene_family_id,137,confirm,a real change,137 edits that no rule explains,0
+2021-07-01,ask,rows-gone,hgnc_complete_set.txt,,12,noise,they now stand in the list of withdrawn genes,12 records are gone,1
+2021-08-01,ask,order,hgnc_complete_set.txt,ccds_id,5140,noise,these entries come in another order every month,"5,140 lists have the same entries in a different order",0
+2021-08-01,ask,edits,hgnc_complete_set.txt,name,44,confirm,a real change,44 edits that no rule explains,1
+2021-08-01,ask,emptied,hgnc_complete_set.txt,uniprot_ids,11,confirm,a real change,11 cells lost their value,3
+2021-08-01,ask,rows-gone,hgnc_complete_set.txt,,11,noise,they now stand in the list of withdrawn genes,11 records are gone,2
+2021-09-01,ask,order,hgnc_complete_set.txt,ccds_id,5135,noise,these entries come in another order every month,"5,135 lists have the same entries in a different order",0
+2021-09-01,ask,edits,hgnc_complete_set.txt,mgd_id,217,confirm,a real change,217 edits that no rule explains,1
+2021-09-01,ask,emptied,hgnc_complete_set.txt,mgd_id,97,confirm,a real change,97 cells lost their value,2
+2021-09-01,ask,rule,hgnc_complete_set.txt,omim_id,5,confirm,a real change,Keep what comes before the first “|”,3
+2021-09-01,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,4
+2021-10-01,ask,order,hgnc_complete_set.txt,ccds_id,5170,noise,these entries come in another order every month,"5,170 lists have the same entries in a different order",0
+2021-11-01,ask,order,hgnc_complete_set.txt,ccds_id,5114,noise,these entries come in another order every month,"5,114 lists have the same entries in a different order",0
+2021-11-01,ask,edits,hgnc_complete_set.txt,refseq_accession,114,confirm,a real change,114 edits that no rule explains,1
+2021-12-01,ask,order,hgnc_complete_set.txt,ccds_id,5041,noise,these entries come in another order every month,"5,041 lists have the same entries in a different order",2
+2021-12-01,hold,rows-gone,withdrawn.txt,,1568,loss,records removed,"1,568 records are gone",0
+2021-12-01,ask,spacing,hgnc_complete_set.txt,gene_group,88,noise,only spaces,88 lists gained or lost blank places,3
+2021-12-01,ask,rule,hgnc_complete_set.txt,location_sortable,60,confirm,a real change,Drop leading zeros,4
+2021-12-01,ask,first-seen,hgnc_complete_set.txt,symbol,53,loss,"gene symbols rewritten as amounts of money, “AMD1” as “AMD 1.00”",A non-breaking space appears in this column for the first time,5
+2021-12-01,ask,edits,hgnc_complete_set.txt,refseq_accession,51,confirm,a real change,51 edits that no rule explains,6
+2021-12-01,ask,first-seen,hgnc_complete_set.txt,alias_symbol,25,loss,"gene symbols rewritten as amounts of money, “ARP2” as “ARP 2.00”",A non-breaking space appears in this column for the first time,7
+2021-12-01,ask,first-seen,hgnc_complete_set.txt,prev_symbol,23,loss,"gene symbols rewritten as amounts of money, “PTE1” as “PTE 1.00”",A non-breaking space appears in this column for the first time,8
+2021-12-01,ask,emptied,hgnc_complete_set.txt,gene_group + gene_group_id,22,noise,the rest of the same column is on Hold,22 cells lost their value,9
+2021-12-01,hold,column-renamed,hgnc_complete_set.txt,gene_group + gene_group_id,2,confirm,the values are there under another name,2 columns have a new name,1
+2021-12-01,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,10
+2022-01-01,ask,order,hgnc_complete_set.txt,ccds_id,5074,noise,these entries come in another order every month,"5,074 lists have the same entries in a different order",1
+2022-01-01,ask,spacing,hgnc_complete_set.txt,gene_group,87,noise,only spaces,87 lists gained or lost blank places,2
+2022-01-01,ask,edits,hgnc_complete_set.txt,alias_symbol,62,confirm,a real change,62 edits that no rule explains,3
+2022-01-01,ask,edits,hgnc_complete_set.txt,location_sortable,60,noise,it puts back what the release before had changed,60 edits that no rule explains,4
+2022-01-01,hold,rule,hgnc_complete_set.txt,symbol,52,noise,it puts back what the release before had changed,"Remove every space, then keep what comes before the first “.”",0
+2022-03-01,ask,order,hgnc_complete_set.txt,ccds_id,5130,noise,these entries come in another order every month,"5,130 lists have the same entries in a different order",0
+2022-03-01,ask,edits,hgnc_complete_set.txt,pubmed_id,101,confirm,a real change,101 edits that no rule explains,1
+2022-03-01,ask,rows-gone,hgnc_complete_set.txt,,8,noise,they now stand in the list of withdrawn genes,8 records are gone,2
+2022-04-01,ask,order,hgnc_complete_set.txt,ccds_id,5113,noise,these entries come in another order every month,"5,113 lists have the same entries in a different order",0
+2022-04-01,ask,edits,hgnc_complete_set.txt,gene_group + gene_group_id,190,confirm,a real change,190 edits that no rule explains,1
+2022-04-01,ask,emptied,hgnc_complete_set.txt,uniprot_ids,9,confirm,a real change,9 cells lost their value,2
+2022-05-01,ask,order,hgnc_complete_set.txt,ccds_id,5086,noise,these entries come in another order every month,"5,086 lists have the same entries in a different order",1
+2022-05-01,ask,edits,hgnc_complete_set.txt,refseq_accession + rgd_id,337,confirm,a real change,337 edits that no rule explains,2
+2022-05-01,hold,emptied,hgnc_complete_set.txt,rgd_id,111,loss,not found in the new record,111 cells lost their value,0
+2022-05-01,ask,emptied,hgnc_complete_set.txt,refseq_accession,95,confirm,a real change,95 cells lost their value,3
+2022-05-01,ask,rows-gone,hgnc_complete_set.txt,,2,noise,they now stand in the list of withdrawn genes,2 records are gone,4
+2022-06-01,ask,order,hgnc_complete_set.txt,ccds_id,5086,noise,these entries come in another order every month,"5,086 lists have the same entries in a different order",2
+2022-06-01,ask,edits,hgnc_complete_set.txt,mgd_id,520,noise,the rest of the same column is on Hold,520 edits that no rule explains,3
+2022-06-01,hold,emptied,hgnc_complete_set.txt,mgd_id,155,loss,not found in the new record,155 cells lost their value,0
+2022-06-01,hold,emptied,hgnc_complete_set.txt,rgd_id,109,loss,not found in the new record,109 cells lost their value,1
+2022-06-01,ask,edits,hgnc_complete_set.txt,rgd_id,68,noise,the rest of the same column is on Hold,68 edits that no rule explains,4
+2022-07-01,ask,order,hgnc_complete_set.txt,ccds_id,5125,noise,these entries come in another order every month,"5,125 lists have the same entries in a different order",0
+2022-07-01,ask,emptied,hgnc_complete_set.txt,rgd_id + gene_group + gene_group_id,20,confirm,a real change,20 cells lost their value,1
+2022-09-01,ask,order,hgnc_complete_set.txt,ccds_id,5048,noise,these entries come in another order every month,"5,048 lists have the same entries in a different order",1
+2022-09-01,hold,emptied,hgnc_complete_set.txt,gene_group + gene_group_id,848,loss,not found in the new record,848 cells lost their value,0
+2022-09-01,ask,edits,hgnc_complete_set.txt,alias_symbol,99,confirm,a real change,99 edits that no rule explains,2
+2022-09-01,ask,emptied,hgnc_complete_set.txt,rgd_id + mane_select,29,confirm,a real change,29 cells lost their value,3
+2022-10-01,ask,order,hgnc_complete_set.txt,ccds_id,5073,noise,these entries come in another order every month,"5,073 lists have the same entries in a different order",1
+2022-10-01,ask,edits,hgnc_complete_set.txt,refseq_accession + rgd_id,433,confirm,a real change,433 edits that no rule explains,2
+2022-10-01,hold,emptied,hgnc_complete_set.txt,rgd_id,125,loss,not found in the new record,125 cells lost their value,0
+2022-10-01,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,3
+2023-01-01,ask,order,hgnc_complete_set.txt,ccds_id,4356,noise,these entries come in another order every month,"4,356 lists have the same entries in a different order",1
+2023-01-01,ask,edits,hgnc_complete_set.txt,ccds_id + refseq_accession + name + pubmed_id + alias_symbol,2481,confirm,a real change,"2,481 edits that no rule explains",2
+2023-01-01,ask,edits,hgnc_complete_set.txt,date_name_changed + prev_name,171,confirm,a real change,171 edits that no rule explains,3
+2023-01-01,hold,emptied,hgnc_complete_set.txt,rgd_id,26,loss,not found in the new record,26 cells lost their value,0
+2023-01-01,ask,emptied,hgnc_complete_set.txt,uniprot_ids,8,confirm,a real change,8 cells lost their value,4
+2023-01-01,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,5
+2023-04-01,ask,order,hgnc_complete_set.txt,ccds_id,5748,noise,these entries come in another order every month,"5,748 lists have the same entries in a different order",1
+2023-04-01,ask,edits,hgnc_complete_set.txt,gene_group + gene_group_id,886,confirm,a real change,886 edits that no rule explains,2
+2023-04-01,ask,edits,hgnc_complete_set.txt,refseq_accession + alias_symbol + pubmed_id,667,confirm,a real change,667 edits that no rule explains,3
+2023-04-01,hold,emptied,hgnc_complete_set.txt,ccds_id,236,loss,not found in the new record,236 cells lost their value,0
+2023-04-01,ask,relocated,hgnc_complete_set.txt,intermediate_filament_db,69,noise,the old value still stands in the same record,69 values left this column but still stand in the same record,4
+2023-04-01,ask,emptied,hgnc_complete_set.txt,rgd_id,18,confirm,a real change,18 cells lost their value,5
+2023-04-01,ask,emptied,hgnc_complete_set.txt,ensembl_gene_id + vega_id,16,confirm,a real change,16 cells lost their value,6
+2023-04-01,ask,rows-gone,hgnc_complete_set.txt,,5,noise,they now stand in the list of withdrawn genes,5 records are gone,7
+2023-05-01,ask,order,hgnc_complete_set.txt,ccds_id,5681,noise,these entries come in another order every month,"5,681 lists have the same entries in a different order",0
+2023-05-01,ask,emptied,hgnc_complete_set.txt,rgd_id,110,confirm,a real change,110 cells lost their value,1
+2023-05-01,ask,edits,hgnc_complete_set.txt,rgd_id,65,confirm,a real change,65 edits that no rule explains,2
+2023-06-01,ask,order,hgnc_complete_set.txt,ccds_id,5681,noise,these entries come in another order every month,"5,681 lists have the same entries in a different order",0
+2023-06-01,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,1
+2023-07-01,ask,order,hgnc_complete_set.txt,ccds_id,5671,noise,these entries come in another order every month,"5,671 lists have the same entries in a different order",0
+2023-07-01,ask,edits,hgnc_complete_set.txt,gene_group + gene_group_id,135,confirm,a real change,135 edits that no rule explains,1
+2023-07-01,ask,rows-gone,hgnc_complete_set.txt,,3,noise,they now stand in the list of withdrawn genes,3 records are gone,2
+2023-08-01,ask,order,hgnc_complete_set.txt,ccds_id,5780,noise,these entries come in another order every month,"5,780 lists have the same entries in a different order",0
+2023-08-01,ask,edits,hgnc_complete_set.txt,alias_symbol + pubmed_id,260,confirm,a real change,260 edits that no rule explains,1
+2023-08-01,ask,edits,hgnc_complete_set.txt,location + location_sortable,90,confirm,a real change,90 edits that no rule explains,2
+2023-08-01,ask,rule,hgnc_complete_set.txt,gene_group_id,47,confirm,a real change,Put “|2258” at the end,4
+2023-08-01,ask,rule,hgnc_complete_set.txt,gene_group,47,noise,the same records are on the line about gene_group_id,Put “|Flavoproteins” at the end,3
+2023-08-01,ask,order,hgnc_complete_set.txt,prev_name,29,confirm,a real change,29 lists have the same entries in a different order,5
+2023-08-01,ask,emptied,hgnc_complete_set.txt,ensembl_gene_id,6,confirm,a real change,6 cells lost their value,6
+2023-08-01,ask,rows-gone,hgnc_complete_set.txt,,4,noise,they now stand in the list of withdrawn genes,4 records are gone,7
+2023-09-01,ask,order,hgnc_complete_set.txt,ccds_id,5736,noise,these entries come in another order every month,"5,736 lists have the same entries in a different order",0
+2023-09-01,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,1
+2023-10-01,ask,order,hgnc_complete_set.txt,ccds_id,5740,noise,these entries come in another order every month,"5,740 lists have the same entries in a different order",0
+2023-10-01,ask,edits,hgnc_complete_set.txt,mgd_id,45,confirm,a real change,45 edits that no rule explains,1
+2023-11-01,ask,order,hgnc_complete_set.txt,ccds_id,5701,noise,these entries come in another order every month,"5,701 lists have the same entries in a different order",0
+2023-11-01,ask,edits,hgnc_complete_set.txt,refseq_accession + rgd_id,297,confirm,a real change,297 edits that no rule explains,1
+2023-11-01,ask,emptied,hgnc_complete_set.txt,rgd_id,133,confirm,a real change,133 cells lost their value,2
+2023-11-01,ask,rule,hgnc_complete_set.txt,pubmed_id,72,confirm,a real change,Put “|36180920” at the end,3
+2024-01-01,ask,order,hgnc_complete_set.txt,ccds_id,5727,noise,these entries come in another order every month,"5,727 lists have the same entries in a different order",0
+2024-01-01,ask,rule,hgnc_complete_set.txt,gene_group_id,123,confirm,a real change,Put “|2293” at the end,2
+2024-01-01,ask,rule,hgnc_complete_set.txt,gene_group,123,noise,the same records are on the line about gene_group_id,Put “|Proteins encoded by multiple genes” at the end,1
+2024-01-01,ask,rows-gone,hgnc_complete_set.txt,,6,noise,they now stand in the list of withdrawn genes,6 records are gone,3
+2024-02-01,ask,order,hgnc_complete_set.txt,ccds_id,5692,noise,these entries come in another order every month,"5,692 lists have the same entries in a different order",0
+2024-02-01,ask,rows-gone,hgnc_complete_set.txt,,3,noise,they now stand in the list of withdrawn genes,3 records are gone,1
+2024-03-01,ask,order,hgnc_complete_set.txt,ccds_id,5771,noise,these entries come in another order every month,"5,771 lists have the same entries in a different order",0
+2024-03-01,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,1
+2024-06-04,ask,order,hgnc_complete_set.txt,ccds_id,5803,noise,these entries come in another order every month,"5,803 lists have the same entries in a different order",0
+2024-06-04,ask,emptied,hgnc_complete_set.txt,rgd_id,86,confirm,a real change,86 cells lost their value,1
+2024-07-02,ask,order,hgnc_complete_set.txt,ccds_id,5733,noise,these entries come in another order every month,"5,733 lists have the same entries in a different order",0
+2024-10-01,ask,relocated,hgnc_complete_set.txt,location_sortable,22310,noise,the rest of the same column is on Hold,"22,310 values left this column but still stand in the same record",3
+2024-10-01,hold,emptied,hgnc_complete_set.txt,location_sortable,21517,confirm,"the whole column was emptied; “location” still says the place, written another way","21,517 cells lost their value",0
+2024-10-01,hold,emptied,hgnc_complete_set.txt,ccds_id,5710,loss,not found in the new record,"5,710 cells lost their value",1
+2024-10-01,ask,order,hgnc_complete_set.txt,ccds_id,1483,noise,these entries come in another order every month,"1,483 lists have the same entries in a different order",4
+2024-10-01,ask,edits,hgnc_complete_set.txt,refseq_accession + name,808,confirm,a real change,808 edits that no rule explains,5
+2024-10-01,ask,edits,hgnc_complete_set.txt,date_name_changed + prev_name,224,confirm,a real change,224 edits that no rule explains,6
+2024-10-01,ask,edits,hgnc_complete_set.txt,gene_group + gene_group_id,191,confirm,a real change,191 edits that no rule explains,7
+2024-10-01,ask,spacing,hgnc_complete_set.txt,gene_group,170,noise,only spaces,170 lists gained or lost blank places,8
+2024-10-01,ask,rule,hgnc_complete_set.txt,name,54,noise,the same records are on the line about date_name_changed and prev_name,Turn “ADP ribosylation factor” into “ARF”,9
+2024-10-01,ask,rows-gone,hgnc_complete_set.txt,,24,confirm,records removed,24 records are gone,10
+2024-10-01,ask,first-seen,hgnc_complete_set.txt,lsdb,8,confirm,a real change,“#” appears in this column for the first time,11
+2024-10-01,ask,emptied,hgnc_complete_set.txt,enzyme_id,6,confirm,a real change,6 cells lost their value,12
+2024-10-01,hold,columns-gone,hgnc_complete_set.txt,rna_central_ids,1,loss,no longer published,“rna_central_ids” is no longer in the file,2
+2024-12-03,ask,rows-gone,hgnc_complete_set.txt,,73,noise,they now stand in the list of withdrawn genes,73 records are gone,0
+2025-02-04,ask,edits,hgnc_complete_set.txt,gene_group + gene_group_id,146,confirm,a real change,146 edits that no rule explains,0
+2025-02-04,ask,rule,hgnc_complete_set.txt,gene_group_id,52,confirm,a real change,Put “|3371” at the end,2
+2025-02-04,ask,rule,hgnc_complete_set.txt,gene_group,52,noise,the same records are on the line about gene_group_id,Put “|DNA/RNA methyltransferases” at the end,1
+2025-04-01,ask,edits,hgnc_complete_set.txt,gene_group,86,confirm,a real change,86 edits that no rule explains,0
+2025-04-01,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,1
+2025-05-06,ask,rule,hgnc_complete_set.txt,gene_group_id,152,confirm,a real change,Put “|3418” at the end,1
+2025-05-06,ask,rule,hgnc_complete_set.txt,gene_group,152,noise,the same records are on the line about gene_group_id,Put “|Unitary pseudogenes” at the end,0
+2025-05-06,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,2
+2025-06-03,ask,rows-gone,hgnc_complete_set.txt,,2,noise,they now stand in the list of withdrawn genes,2 records are gone,0
+2025-07-01,ask,edits,hgnc_complete_set.txt,gene_group + gene_group_id,226,confirm,a real change,226 edits that no rule explains,0
+2025-07-01,ask,edits,hgnc_complete_set.txt,name + date_name_changed + prev_name,210,confirm,a real change,210 edits that no rule explains,1
+2025-07-01,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,2
+2025-08-01,ask,edits,hgnc_complete_set.txt,gene_group,432,confirm,a real change,432 edits that no rule explains,0
+2025-08-01,ask,rule,hgnc_complete_set.txt,gene_group_id,369,noise,the same records are on the line about gene_group,Put “|3480” at the end,1
+2025-08-01,ask,edits,hgnc_complete_set.txt,name + date_name_changed + prev_name,342,confirm,a real change,342 edits that no rule explains,2
+2025-08-01,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,3
+2025-09-02,ask,edits,hgnc_complete_set.txt,gene_group_id,145,confirm,a real change,145 edits that no rule explains,0
+2025-09-02,ask,edits,hgnc_complete_set.txt,gene_group,135,confirm,a real change,135 edits that no rule explains,1
+2025-09-02,ask,order,hgnc_complete_set.txt,gene_group,31,noise,the same records are on the line about gene_group_id,31 lists have the same entries in a different order,2
+2025-10-07,hold,emptied,hgnc_complete_set.txt,refseq_accession,8130,loss,not found in the new record,"8,130 cells lost their value",0
+2025-10-07,ask,relocated,hgnc_complete_set.txt,gencc,5533,noise,the old value still stands in the same record,"5,533 values left this column but still stand in the same record",4
+2025-10-07,hold,emptied,hgnc_complete_set.txt,iuphar,3579,loss,not found in the new record,"3,579 cells lost their value",1
+2025-10-07,ask,order,hgnc_complete_set.txt,ccds_id,1502,noise,these entries come in another order every month,"1,502 lists have the same entries in a different order",5
+2025-10-07,ask,edits,hgnc_complete_set.txt,mgd_id,480,noise,the rest of the same column is on Hold,480 edits that no rule explains,6
+2025-10-07,hold,emptied,hgnc_complete_set.txt,mgd_id,179,loss,not found in the new record,179 cells lost their value,2
+2025-10-07,ask,edits,hgnc_complete_set.txt,date_name_changed + prev_name,104,confirm,a real change,104 edits that no rule explains,7
+2025-10-07,ask,spacing,hgnc_complete_set.txt,gene_group,61,noise,only spaces,61 lists gained or lost blank places,8
+2025-10-07,ask,rule,hgnc_complete_set.txt,location_sortable,58,confirm,a real change,Drop the first character,9
+2025-10-07,ask,rule,hgnc_complete_set.txt,name,52,noise,the old value still stands in the same record,Turn “'” into “''”,10
+2025-10-07,ask,first-seen,hgnc_complete_set.txt,alias_symbol,26,loss,"gene symbols rewritten as amounts of money, “ARP2” as “ARP 2.00”",A non-breaking space appears in this column for the first time,11
+2025-10-07,ask,first-seen,hgnc_complete_set.txt,prev_symbol,24,loss,"gene symbols rewritten as amounts of money, “PTE1” as “PTE 1.00”",A non-breaking space appears in this column for the first time,12
+2025-10-07,hold,emptied,hgnc_complete_set.txt,rgd_id,22,loss,not found in the new record,22 cells lost their value,3
+2025-10-07,ask,emptied,hgnc_complete_set.txt,ensembl_gene_id + omim_id,18,confirm,a real change,18 cells lost their value,13
+2025-10-07,ask,rows-gone,hgnc_complete_set.txt,,2,noise,they now stand in the list of withdrawn genes,2 records are gone,14
+2025-11-04,ask,order,hgnc_complete_set.txt,ccds_id,5740,noise,these entries come in another order every month,"5,740 lists have the same entries in a different order",2
+2025-11-04,ask,edits,hgnc_complete_set.txt,location_sortable,71,confirm,a real change,71 edits that no rule explains,3
+2025-11-04,ask,edits,hgnc_complete_set.txt,date_name_changed,71,confirm,a real change,71 edits that no rule explains,4
+2025-11-04,ask,spacing,hgnc_complete_set.txt,gene_group,61,noise,it puts back what the release before had changed,61 lists gained or lost blank places,5
+2025-11-04,hold,rule,hgnc_complete_set.txt,symbol,52,noise,it puts back what the release before had changed,"Remove every space, then keep what comes before the first “.”",0
+2025-11-04,ask,rule,hgnc_complete_set.txt,name,48,noise,it puts back what the release before had changed,Turn “''” into “'”,6
+2025-11-04,ask,emptied,hgnc_complete_set.txt,uniprot_ids + rgd_id,25,confirm,a real change,25 cells lost their value,7
+2025-11-04,hold,rule,hgnc_complete_set.txt,prev_name,19,noise,it puts back what the release before had changed,Keep what comes after the last “|”,1
+2025-12-02,ask,relocated,hgnc_complete_set.txt,location_sortable,22665,noise,the rest of the same column is on Hold,"22,665 values left this column but still stand in the same record",1
+2025-12-02,hold,emptied,hgnc_complete_set.txt,location_sortable,21931,confirm,"the whole column was emptied; “location” still says the place, written another way","21,931 cells lost their value",0
+2025-12-02,ask,order,hgnc_complete_set.txt,ccds_id,5808,noise,these entries come in another order every month,"5,808 lists have the same entries in a different order",2
+2025-12-02,ask,rows-gone,hgnc_complete_set.txt,,2,noise,they now stand in the list of withdrawn genes,2 records are gone,3
+2026-01-06,ask,order,hgnc_complete_set.txt,ccds_id,1049,noise,these entries come in another order every month,"1,049 lists have the same entries in a different order",0
+2026-01-06,ask,emptied,hgnc_complete_set.txt,rgd_id,10,confirm,a real change,10 cells lost their value,1
+2026-02-03,ask,order,hgnc_complete_set.txt,ccds_id,1024,noise,these entries come in another order every month,"1,024 lists have the same entries in a different order",0
+2026-02-03,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,1
+2026-03-03,ask,order,hgnc_complete_set.txt,ccds_id,862,noise,these entries come in another order every month,862 lists have the same entries in a different order,0
+2026-03-03,ask,edits,hgnc_complete_set.txt,gene_group_id,119,confirm,a real change,119 edits that no rule explains,1
+2026-03-03,ask,emptied,hgnc_complete_set.txt,rgd_id,9,confirm,a real change,9 cells lost their value,2
+2026-04-07,ask,order,hgnc_complete_set.txt,ccds_id,2730,noise,these entries come in another order every month,"2,730 lists have the same entries in a different order",0
+2026-04-07,ask,edits,hgnc_complete_set.txt,gene_group_id,123,confirm,a real change,123 edits that no rule explains,1
+2026-04-07,ask,rows-gone,hgnc_complete_set.txt,,2,noise,they now stand in the list of withdrawn genes,2 records are gone,2
+2026-05-05,ask,order,hgnc_complete_set.txt,ccds_id,3850,noise,these entries come in another order every month,"3,850 lists have the same entries in a different order",0
+2026-05-05,ask,emptied,hgnc_complete_set.txt,rgd_id,13,confirm,a real change,13 cells lost their value,1
+2026-06-02,ask,relocated,hgnc_complete_set.txt,location_sortable,22724,noise,the rest of the same column is on Hold,"22,724 values left this column but still stand in the same record",1
+2026-06-02,hold,emptied,hgnc_complete_set.txt,location_sortable,22242,confirm,"the whole column was emptied; “location” still says the place, written another way","22,242 cells lost their value",0
+2026-06-02,ask,emptied,hgnc_complete_set.txt,mane_select,5,confirm,a real change,5 cells lost their value,2
+2026-06-02,ask,rows-gone,hgnc_complete_set.txt,,2,noise,they now stand in the list of withdrawn genes,2 records are gone,3
+2026-07-07,ask,edits,hgnc_complete_set.txt,gene_group + prev_name + date_name_changed,3123,confirm,a real change,"3,123 edits that no rule explains",0
+2026-08-04,ask,edits,hgnc_complete_set.txt,gene_group_id,245,confirm,a real change,245 edits that no rule explains,0
+2026-10-06,ask,edits,hgnc_complete_set.txt,gene_group + gene_group_id,1387,confirm,a real change,"1,387 edits that no rule explains",1
+2026-10-06,ask,rule,hgnc_complete_set.txt,gene_group_id,259,noise,the same records are on the line about gene_group and gene_group_id,Put “|4163” at the end,2
+2026-10-06,ask,rule,hgnc_complete_set.txt,gene_group_id,186,noise,the same records are on the line about gene_group and gene_group_id,Put “|4034” at the end,3
+2026-10-06,ask,emptied,hgnc_complete_set.txt,entrez_id,12,confirm,a real change,12 cells lost their value,4
+2026-10-06,hold,columns-gone,hgnc_complete_set.txt,location_sortable,1,confirm,"the column was dropped; “location” still says the place, written another way",“location_sortable” is no longer in the file,0
+2026-10-06,ask,rows-gone,hgnc_complete_set.txt,,1,noise,they now stand in the list of withdrawn genes,1 record is gone,5
+2026-12-01,ask,rows-gone,hgnc_complete_set.txt,,2,noise,they now stand in the list of withdrawn genes,2 records are gone,0
+2026-12-01,ask,rows-gone,withdrawn.txt,,1,confirm,records removed,1 record is gone,0

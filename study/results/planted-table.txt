@@ -1,0 +1,11 @@
+864 runs on 16 releases; 153037 planted faults; every one listed somewhere: 864 of 864
+                                             1       5      10      31     100    1000
+Last character cut off                    0/16   12/16   12/16   16/16   16/16   16/16 [(('hold', 'rule'), 32)]
+Text cut to its first word                0/16   11/16   11/16   16/16   16/16   16/16 [(('hold', 'rule'), 32)]
+Accents turned to rubbish                 0/16   16/16   16/16   16/16   16/16   16/16 [(('hold', 'garbled'), 32)]
+One digit wrong                           0/16    0/16    0/16   16/16   16/16   16/16 [(('ask', 'edits'), 32)]
+Values moved to the wrong record          0/16    0/16    0/16   16/16   16/16   16/16 [(('ask', 'edits'), 32)]
+Names in a new order                      0/16   16/16   16/16   16/16   16/16   16/16 [(('ask', 'order'), 32)]
+Cells emptied                             0/16   16/16   16/16   16/16   16/16   16/16 [(('hold', 'emptied'), 32)]
+Records left out                         16/16   16/16   16/16   16/16   16/16   16/16 [(('hold', 'rows-gone'), 16), (('ask', 'rows-gone'), 16)]
+Artists left out of the linked file      16/16   16/16   16/16   16/16   16/16   16/16 [(('hold', 'rows-gone'), 32)]

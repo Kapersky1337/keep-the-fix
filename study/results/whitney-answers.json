@@ -1,0 +1,1065 @@
+[
+ {
+  "date": "2021-03-22",
+  "sha": "245bd48e29",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2021-03-31",
+  "sha": "abb3210371",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2021-10-17",
+  "sha": "0ed0e899b7",
+  "kind": "emptied",
+  "file": "artworks.csv",
+  "title": "21 cells lost their value",
+  "count": 21,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2022-01-09",
+  "sha": "d6b2df662b",
+  "kind": "rows-gone-few",
+  "file": "artists.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2022-02-06",
+    "days": 28,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2022-01-09",
+  "sha": "d6b2df662b",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2022-02-06",
+    "days": 28,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2022-04-17",
+  "sha": "ff0342c683",
+  "kind": "rows-gone-few",
+  "file": "artists.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2022-05-08",
+    "days": 21,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2022-04-17",
+  "sha": "ff0342c683",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2022-05-08",
+    "days": 21,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2022-06-12",
+  "sha": "b9dd2bd3c7",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2023-12-10",
+    "days": 546,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2022-06-26",
+  "sha": "d2f88f671d",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "4 records are gone",
+  "count": 4,
+  "repaired": 4,
+  "when": [
+   {
+    "date": "2023-06-04",
+    "days": 343,
+    "how": "record back",
+    "n": 1
+   },
+   {
+    "date": "2023-07-02",
+    "days": 371,
+    "how": "record back",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "date": "2022-08-07",
+  "sha": "4fdd647b1f",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2022-09-11",
+    "days": 35,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2022-09-04",
+  "sha": "5e240fd732",
+  "kind": "rows-gone-few",
+  "file": "artists.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2022-10-09",
+  "sha": "262fdbc24b",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2022-11-20",
+    "days": 42,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2022-10-23",
+  "sha": "d8b60bbfdf",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "3 records are gone",
+  "count": 3,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2022-10-30",
+  "sha": "914b7546c9",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "7 records are gone",
+  "count": 7,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2023-04-23",
+    "days": 175,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2022-11-06",
+  "sha": "39ce703bd7",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "6 records are gone",
+  "count": 6,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2022-12-18",
+  "sha": "bbe0410163",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "2 records are gone",
+  "count": 2,
+  "repaired": 2,
+  "when": [
+   {
+    "date": "2022-12-25",
+    "days": 7,
+    "how": "record back",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "date": "2023-01-29",
+  "sha": "7a278fcddd",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2025-10-26",
+    "days": 1001,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2023-08-13",
+  "sha": "dd4064206f",
+  "kind": "rows-gone-few",
+  "file": "artists.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2023-12-03",
+    "days": 112,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2023-08-13",
+  "sha": "dd4064206f",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2023-12-10",
+    "days": 119,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2023-12-03",
+  "sha": "a63a01a337",
+  "kind": "keys-blank",
+  "file": "artists.csv",
+  "title": "1,975 records have no id",
+  "count": 1975,
+  "repaired": 1975,
+  "when": [
+   {
+    "date": "2024-02-11",
+    "days": 70,
+    "how": "number given",
+    "n": 1
+   },
+   {
+    "date": "2024-02-11",
+    "days": 70,
+    "how": "row taken out",
+    "n": 1974
+   }
+  ]
+ },
+ {
+  "date": "2023-12-10",
+  "sha": "fc45dea80f",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "4 records are gone",
+  "count": 4,
+  "repaired": 3,
+  "when": [
+   {
+    "date": "2026-09-10",
+    "days": 1005,
+    "how": "record back",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "date": "2024-02-11",
+  "sha": "af02713b49",
+  "kind": "links-broken",
+  "file": "artworks.csv",
+  "title": "2 links point to a record that is not there",
+  "count": 2,
+  "repaired": 2,
+  "when": [
+   {
+    "date": "2024-03-03",
+    "days": 21,
+    "how": "artist back",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "date": "2024-02-11",
+  "sha": "af02713b49",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "132 records are gone",
+  "count": 132,
+  "repaired": 3,
+  "when": [
+   {
+    "date": "2026-09-10",
+    "days": 942,
+    "how": "record back",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "date": "2024-02-11",
+  "sha": "af02713b49",
+  "kind": "rows-gone-few",
+  "file": "artists.csv",
+  "title": "7 records are gone",
+  "count": 7,
+  "repaired": 3,
+  "when": [
+   {
+    "date": "2024-03-03",
+    "days": 21,
+    "how": "record back",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "date": "2024-03-17",
+  "sha": "913adf4aee",
+  "kind": "keys-blank",
+  "file": "artists.csv",
+  "title": "2 records have no id",
+  "count": 2,
+  "repaired": 2,
+  "when": [
+   {
+    "date": "2025-03-02",
+    "days": 350,
+    "how": "number given",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "date": "2024-03-17",
+  "sha": "913adf4aee",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "2 records are gone",
+  "count": 2,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2026-10-27",
+    "days": 954,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2024-03-31",
+  "sha": "f0b7e052a7",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2026-12-17",
+    "days": 991,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2024-04-14",
+  "sha": "f833009621",
+  "kind": "links-broken",
+  "file": "artworks.csv",
+  "title": "26,551 links point to a record that is not there",
+  "count": 26551,
+  "repaired": 26551,
+  "when": [
+   {
+    "date": "2024-04-21",
+    "days": 7,
+    "how": "artist back",
+    "n": 26551
+   }
+  ]
+ },
+ {
+  "date": "2024-04-14",
+  "sha": "f833009621",
+  "kind": "file-empty",
+  "file": "artists.csv",
+  "title": "artists.csv is empty",
+  "count": 3943,
+  "repaired": 3943,
+  "when": [
+   {
+    "date": "2024-04-21",
+    "days": 7,
+    "how": "file back",
+    "n": 3943
+   }
+  ]
+ },
+ {
+  "date": "2024-04-21",
+  "sha": "ee5883199b",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "7 records are gone",
+  "count": 7,
+  "repaired": 2,
+  "when": [
+   {
+    "date": "2026-09-10",
+    "days": 872,
+    "how": "record back",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "date": "2024-05-19",
+  "sha": "2ed9023a92",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "15 records are gone",
+  "count": 15,
+  "repaired": 14,
+  "when": [
+   {
+    "date": "2026-12-16",
+    "days": 941,
+    "how": "record back",
+    "n": 1
+   },
+   {
+    "date": "2026-12-17",
+    "days": 942,
+    "how": "record back",
+    "n": 13
+   }
+  ]
+ },
+ {
+  "date": "2024-10-06",
+  "sha": "8f8773f829",
+  "kind": "keys-blank",
+  "file": "artists.csv",
+  "title": "1 record has no id",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2026-04-10",
+    "days": 551,
+    "how": "row taken out",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2024-10-06",
+  "sha": "8f8773f829",
+  "kind": "keys-repeated",
+  "file": "artists.csv",
+  "title": "1 value of \u201cid\u201d is used by more than one record",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2024-12-22",
+    "days": 77,
+    "how": "unique again",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2024-10-06",
+  "sha": "8f8773f829",
+  "kind": "keys-repeated",
+  "file": "artworks.csv",
+  "title": "1 value of \u201cid\u201d is used by more than one record",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2024-12-22",
+    "days": 77,
+    "how": "unique again",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2024-11-24",
+  "sha": "82b0fdf937",
+  "kind": "keys-blank",
+  "file": "artists.csv",
+  "title": "2 records have no id",
+  "count": 2,
+  "repaired": 2,
+  "when": [
+   {
+    "date": "2025-03-02",
+    "days": 98,
+    "how": "number given",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "date": "2024-12-29",
+  "sha": "a73d6311fa",
+  "kind": "links-broken",
+  "file": "artworks.csv",
+  "title": "5 links point to a record that is not there",
+  "count": 5,
+  "repaired": 5,
+  "when": [
+   {
+    "date": "2025-01-05",
+    "days": 7,
+    "how": "artist back",
+    "n": 2
+   },
+   {
+    "date": "2025-05-25",
+    "days": 147,
+    "how": "artist back",
+    "n": 2
+   },
+   {
+    "date": "2025-10-05",
+    "days": 280,
+    "how": "artist back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2024-12-29",
+  "sha": "a73d6311fa",
+  "kind": "rows-gone-few",
+  "file": "artists.csv",
+  "title": "5 records are gone",
+  "count": 5,
+  "repaired": 4,
+  "when": [
+   {
+    "date": "2025-01-05",
+    "days": 7,
+    "how": "record back",
+    "n": 2
+   },
+   {
+    "date": "2025-05-25",
+    "days": 147,
+    "how": "record back",
+    "n": 1
+   },
+   {
+    "date": "2025-10-05",
+    "days": 280,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2025-05-18",
+  "sha": "80254622e3",
+  "kind": "links-broken",
+  "file": "artworks.csv",
+  "title": "1 link points to a record that is not there",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2025-05-25",
+    "days": 7,
+    "how": "artist back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2025-06-01",
+  "sha": "c6764b54a9",
+  "kind": "links-broken",
+  "file": "artworks.csv",
+  "title": "4 links point to a record that is not there",
+  "count": 4,
+  "repaired": 4,
+  "when": [
+   {
+    "date": "2025-06-08",
+    "days": 7,
+    "how": "artist back",
+    "n": 1
+   },
+   {
+    "date": "2025-07-06",
+    "days": 35,
+    "how": "artist back",
+    "n": 1
+   },
+   {
+    "date": "2025-09-14",
+    "days": 105,
+    "how": "artist back",
+    "n": 1
+   },
+   {
+    "date": "2025-11-30",
+    "days": 182,
+    "how": "artist back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2025-07-20",
+  "sha": "5eb63fc8ad",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2025-09-28",
+  "sha": "473b79f6aa",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2025-10-19",
+  "sha": "3e863abd87",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "25 records are gone",
+  "count": 25,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2025-10-26",
+  "sha": "3f76bf69f0",
+  "kind": "links-broken",
+  "file": "artworks.csv",
+  "title": "10 links point to a record that is not there",
+  "count": 10,
+  "repaired": 10,
+  "when": [
+   {
+    "date": "2025-11-23",
+    "days": 28,
+    "how": "artist back",
+    "n": 5
+   },
+   {
+    "date": "2025-12-28",
+    "days": 63,
+    "how": "artist back",
+    "n": 2
+   },
+   {
+    "date": "2026-04-07",
+    "days": 163,
+    "how": "artist back",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "date": "2025-11-23",
+  "sha": "c363f09b8c",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2026-04-07",
+    "days": 135,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2025-12-28",
+  "sha": "8f44e76257",
+  "kind": "rows-gone",
+  "file": "artworks.csv",
+  "title": "9,003 records are gone",
+  "count": 9003,
+  "repaired": 9002,
+  "when": [
+   {
+    "date": "2026-04-07",
+    "days": 100,
+    "how": "record back",
+    "n": 9002
+   }
+  ]
+ },
+ {
+  "date": "2025-12-28",
+  "sha": "8f44e76257",
+  "kind": "rows-gone",
+  "file": "artists.csv",
+  "title": "752 records are gone",
+  "count": 752,
+  "repaired": 752,
+  "when": [
+   {
+    "date": "2026-04-07",
+    "days": 100,
+    "how": "record back",
+    "n": 752
+   }
+  ]
+ },
+ {
+  "date": "2026-04-07",
+  "sha": "c4bd59300a",
+  "kind": "column-renamed",
+  "file": "artists.csv",
+  "title": "2 columns have a new name",
+  "count": 2,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2026-04-07",
+  "sha": "c4bd59300a",
+  "kind": "links-broken",
+  "file": "artworks.csv",
+  "title": "2 links point to a record that is not there",
+  "count": 2,
+  "repaired": 2,
+  "when": [
+   {
+    "date": "2026-04-09",
+    "days": 2,
+    "how": "artist back",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "date": "2026-04-07",
+  "sha": "c4bd59300a",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "18 records are gone",
+  "count": 18,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2026-04-07",
+  "sha": "c4bd59300a",
+  "kind": "rows-gone-few",
+  "file": "artists.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2026-04-11",
+  "sha": "64b4618016",
+  "kind": "rows-gone-few",
+  "file": "artists.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2026-05-27",
+  "sha": "d3e85bd045",
+  "kind": "links-broken",
+  "file": "artworks.csv",
+  "title": "7 links point to a record that is not there",
+  "count": 7,
+  "repaired": 7,
+  "when": [
+   {
+    "date": "2026-05-28",
+    "days": 1,
+    "how": "artist back",
+    "n": 3
+   },
+   {
+    "date": "2026-05-30",
+    "days": 3,
+    "how": "artist back",
+    "n": 1
+   },
+   {
+    "date": "2026-05-31",
+    "days": 4,
+    "how": "artist back",
+    "n": 1
+   },
+   {
+    "date": "2026-06-03",
+    "days": 7,
+    "how": "artist back",
+    "n": 1
+   },
+   {
+    "date": "2026-11-19",
+    "days": 176,
+    "how": "artist back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-10-09",
+  "sha": "b1318f1f29",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "27 records are gone",
+  "count": 27,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2026-10-17",
+  "sha": "fa11a3500c",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2026-10-20",
+  "sha": "f7e39243a7",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "2 records are gone",
+  "count": 2,
+  "repaired": 2,
+  "when": [
+   {
+    "date": "2026-12-17",
+    "days": 58,
+    "how": "record back",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "date": "2026-10-20",
+  "sha": "f7e39243a7",
+  "kind": "rows-gone-few",
+  "file": "artists.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 1,
+  "when": [
+   {
+    "date": "2026-12-17",
+    "days": 58,
+    "how": "record back",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "date": "2026-10-26",
+  "sha": "dfc603953d",
+  "kind": "rows-gone-few",
+  "file": "artists.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2026-10-28",
+  "sha": "95e90ee660",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2026-11-18",
+  "sha": "3948b6721e",
+  "kind": "keys-blank",
+  "file": "artists.csv",
+  "title": "2 records have no id",
+  "count": 2,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2026-11-24",
+  "sha": "263dde3b6d",
+  "kind": "links-broken",
+  "file": "artworks.csv",
+  "title": "17 links point to a record that is not there",
+  "count": 17,
+  "repaired": 17,
+  "when": [
+   {
+    "date": "2026-11-25",
+    "days": 1,
+    "how": "artist back",
+    "n": 6
+   },
+   {
+    "date": "2026-11-27",
+    "days": 3,
+    "how": "artist back",
+    "n": 1
+   },
+   {
+    "date": "2026-12-03",
+    "days": 9,
+    "how": "artist back",
+    "n": 1
+   },
+   {
+    "date": "2026-12-06",
+    "days": 12,
+    "how": "artist back",
+    "n": 9
+   }
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "sha": "5e354fc26d",
+  "kind": "links-broken",
+  "file": "artworks.csv",
+  "title": "7 links point to a record that is not there",
+  "count": 7,
+  "repaired": 7,
+  "when": [
+   {
+    "date": "2026-11-28",
+    "days": 3,
+    "how": "artist back",
+    "n": 3
+   },
+   {
+    "date": "2026-11-29",
+    "days": 4,
+    "how": "artist back",
+    "n": 1
+   },
+   {
+    "date": "2026-12-02",
+    "days": 7,
+    "how": "artist back",
+    "n": 1
+   },
+   {
+    "date": "2026-12-06",
+    "days": 11,
+    "how": "artist back",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "sha": "9516245f5d",
+  "kind": "rows-gone-few",
+  "file": "artworks.csv",
+  "title": "1 record is gone",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ },
+ {
+  "date": "2026-12-17",
+  "sha": "637d86a4e8",
+  "kind": "links-broken",
+  "file": "artworks.csv",
+  "title": "1 link points to a record that is not there",
+  "count": 1,
+  "repaired": 0,
+  "when": []
+ }
+]

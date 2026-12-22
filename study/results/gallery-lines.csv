@@ -1,0 +1,819 @@
+release,verdict,kind,file,columns,count,label,reason,line on the note,question
+2021-07-01,ask,edits,objects.csv,lastdetectedmodification,689,noise,only the date of the last edit,689 edits that no rule explains,0
+2021-07-01,ask,rows-gone,objects_text_entries.csv,,159,confirm,records removed or rewritten,159 records are gone,1
+2021-07-01,ask,rows-gone,published_images.csv,,8,confirm,records removed or rewritten,8 records are gone,2
+2021-07-01,ask,rows-gone,media_items.csv,,3,confirm,records removed or rewritten,3 records are gone,3
+2021-07-01,ask,rows-gone,constituents_altnames.csv,,2,confirm,records removed or rewritten,2 records are gone,4
+2021-07-01,ask,rows-gone,objects_dimensions.csv,,2,confirm,records removed or rewritten,2 records are gone,5
+2021-07-01,ask,rows-gone,objects_terms.csv,,2,confirm,records removed or rewritten,2 records are gone,6
+2021-07-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,7
+2021-07-01,ask,rows-gone,objects_constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,7
+2021-08-01,ask,edits,objects.csv,lastdetectedmodification,11085,noise,only the date of the last edit,"11,085 edits that no rule explains",1
+2021-08-01,ask,rows-gone,objects_terms.csv,,277,noise,"they went with records of objects.csv, which another line asks about",277 records are gone,2
+2021-08-01,ask,rows-gone,objects_constituents.csv,,162,noise,"they went with records of objects.csv, which another line asks about",162 records are gone,3
+2021-08-01,ask,rows-gone,objects_dimensions.csv,,113,noise,"they went with records of objects.csv, which another line asks about",113 records are gone,2
+2021-08-01,ask,edits,media_items.csv,lastmodified,46,noise,only the date of the last edit,46 edits that no rule explains,4
+2021-08-01,ask,rows-gone,object_associations.csv,,41,noise,"they went with records of objects.csv, which another line asks about",41 records are gone,5
+2021-08-01,ask,rows-gone,objects.csv,,41,confirm,records removed or rewritten,41 records are gone,2
+2021-08-01,hold,emptied,objects.csv,locationid,22,noise,a work that left the wall has no public location,22 cells lost their value,0
+2021-08-01,ask,rows-gone,objects_text_entries.csv,,21,confirm,records removed or rewritten,21 records are gone,6
+2021-08-01,ask,rows-gone,published_images.csv,,10,confirm,records removed or rewritten,10 records are gone,7
+2021-08-01,ask,rows-gone,media_items.csv,,4,confirm,records removed or rewritten,4 records are gone,8
+2021-09-01,ask,edits,objects.csv,lastdetectedmodification,11944,noise,only the date of the last edit,"11,944 edits that no rule explains",2
+2021-09-01,ask,rows-gone,objects_text_entries.csv,,71,confirm,records removed or rewritten,71 records are gone,3
+2021-09-01,hold,emptied,objects.csv,medium,55,loss,not found in the new record,55 cells lost their value,0
+2021-09-01,ask,rows-gone,published_images.csv,,34,confirm,records removed or rewritten,34 records are gone,4
+2021-09-01,ask,rows-gone,objects_constituents.csv,,16,confirm,records removed or rewritten,16 records are gone,5
+2021-09-01,ask,emptied,objects.csv,locationid,7,noise,a work that left the wall has no public location,7 cells lost their value,6
+2021-09-01,ask,rows-gone,media_items.csv,,5,confirm,records removed or rewritten,5 records are gone,7
+2021-09-01,ask,rows-gone,objects_terms.csv,,5,noise,"they went with records of objects.csv, which another line asks about",5 records are gone,8
+2021-09-01,ask,rows-gone,objects_dimensions.csv,,3,noise,"they went with records of objects.csv, which another line asks about",3 records are gone,8
+2021-09-01,ask,rows-gone,objects.csv,,2,confirm,records removed or rewritten,2 records are gone,8
+2021-09-01,hold,keys-repeated,objects_text_entries.csv,objectid + text,1,confirm,the same record stands in the file twice,1 value of “objectid and text” is used by more than one record,1
+2021-10-01,ask,edits,objects.csv,lastdetectedmodification,1611,noise,only the date of the last edit,"1,611 edits that no rule explains",3
+2021-10-01,ask,rows-gone,objects_text_entries.csv,,644,confirm,records removed or rewritten,644 records are gone,4
+2021-10-01,hold,rows-gone,media_items.csv,,580,loss,records removed,580 records are gone,0
+2021-10-01,ask,rows-gone,objects_constituents.csv,,482,confirm,records removed or rewritten,482 records are gone,5
+2021-10-01,ask,rows-gone,objects_dimensions.csv,,379,noise,"they went with records of objects.csv, which another line asks about",379 records are gone,6
+2021-10-01,ask,edits,objects.csv,medium,179,confirm,a real change,179 edits that no rule explains,7
+2021-10-01,ask,rows-gone,object_associations.csv,,126,noise,"they went with records of objects.csv, which another line asks about",126 records are gone,8
+2021-10-01,ask,rows-gone,objects.csv,,126,confirm,records removed or rewritten,126 records are gone,9
+2021-10-01,ask,rows-gone,objects_terms.csv,,126,noise,"they went with records of objects.csv, which another line asks about",126 records are gone,9
+2021-10-01,ask,rows-gone,objects_altnums.csv,,125,noise,"they went with records of objects.csv, which another line asks about",125 records are gone,9
+2021-10-01,hold,emptied,objects.csv,locationid,28,noise,a work that left the wall has no public location,28 cells lost their value,1
+2021-10-01,ask,rows-gone,published_images.csv,,20,confirm,records removed or rewritten,20 records are gone,10
+2021-10-01,ask,rows-gone,constituents_text_entries.csv,,17,confirm,records removed or rewritten,17 records are gone,11
+2021-10-01,hold,keys-repeated,objects_text_entries.csv,objectid + text,1,confirm,the same record stands in the file twice,1 value of “objectid and text” is used by more than one record,2
+2021-11-01,ask,edits,objects.csv,lastdetectedmodification,1474,noise,only the date of the last edit,"1,474 edits that no rule explains",0
+2021-11-01,ask,rows-gone,objects_text_entries.csv,,230,confirm,records removed or rewritten,230 records are gone,1
+2021-11-01,ask,rows-gone,objects_terms.csv,,179,noise,"they went with records of objects.csv, which another line asks about",179 records are gone,2
+2021-11-01,ask,edits,objects.csv,medium,166,confirm,a real change,166 edits that no rule explains,3
+2021-11-01,ask,rows-gone,objects_constituents.csv,,118,confirm,records removed or rewritten,118 records are gone,4
+2021-11-01,ask,rows-gone,objects_dimensions.csv,,60,noise,"they went with records of objects.csv, which another line asks about",60 records are gone,2
+2021-11-01,ask,rows-gone,object_associations.csv,,30,noise,"they went with records of objects.csv, which another line asks about",30 records are gone,5
+2021-11-01,ask,rows-gone,objects.csv,,30,confirm,records removed or rewritten,30 records are gone,2
+2021-11-01,ask,rows-gone,published_images.csv,,11,confirm,records removed or rewritten,11 records are gone,6
+2021-11-01,ask,rows-gone,media_relationships.csv,,2,confirm,records removed or rewritten,2 records are gone,7
+2021-12-01,ask,edits,objects.csv,lastdetectedmodification,755,noise,only the date of the last edit,755 edits that no rule explains,1
+2021-12-01,ask,rows-gone,objects_text_entries.csv,,31,confirm,records removed or rewritten,31 records are gone,2
+2021-12-01,ask,rows-gone,published_images.csv,,17,confirm,records removed or rewritten,17 records are gone,3
+2021-12-01,ask,rows-gone,objects_constituents.csv,,14,confirm,records removed or rewritten,14 records are gone,4
+2021-12-01,ask,emptied,objects.csv,locationid,10,noise,a work that left the wall has no public location,10 cells lost their value,5
+2021-12-01,hold,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,3,noise,the dictionary names two columns together as the identifier,3 values of “tmslocationid” are used by more than one record,0
+2021-12-01,ask,rows-gone,media_items.csv,,2,confirm,records removed or rewritten,2 records are gone,6
+2022-01-01,ask,rows-gone,objects_terms.csv,,201,noise,"they went with records of objects.csv, which another line asks about",201 records are gone,1
+2022-01-01,ask,rows-gone,objects_text_entries.csv,,74,confirm,records removed or rewritten,74 records are gone,2
+2022-01-01,ask,rows-gone,objects_constituents.csv,,64,noise,"they went with records of objects.csv, which another line asks about",64 records are gone,3
+2022-01-01,ask,rows-gone,objects_dimensions.csv,,42,noise,"they went with records of objects.csv, which another line asks about",42 records are gone,4
+2022-01-01,ask,rows-gone,object_associations.csv,,20,noise,"they went with records of objects.csv, which another line asks about",20 records are gone,5
+2022-01-01,ask,rows-gone,objects.csv,,20,confirm,records removed or rewritten,20 records are gone,1
+2022-01-01,ask,rows-gone,published_images.csv,,15,confirm,records removed or rewritten,15 records are gone,6
+2022-01-01,ask,emptied,objects.csv,locationid,8,noise,a work that left the wall has no public location,8 cells lost their value,7
+2022-01-01,ask,rows-gone,media_items.csv,,7,confirm,records removed or rewritten,7 records are gone,8
+2022-01-01,ask,rows-gone,locations.csv,,3,confirm,the file lists only the rooms that are open to the public now,3 records are gone,9
+2022-01-01,ask,rows-gone,preferred_locations_tms_locations.csv,,3,noise,"they went with records of locations.csv, which another line asks about",3 records are gone,10
+2022-01-01,hold,keys-repeated,objects_text_entries.csv,objectid + text,1,confirm,the same record stands in the file twice,1 value of “objectid and text” is used by more than one record,0
+2022-02-01,ask,edits,objects.csv,title,192,confirm,a real change,192 edits that no rule explains,3
+2022-02-01,hold,emptied,objects.csv,locationid,72,noise,a work that left the wall has no public location,72 cells lost their value,0
+2022-02-01,ask,rows-gone,objects_text_entries.csv,,48,confirm,records removed or rewritten,48 records are gone,4
+2022-02-01,hold,rows-gone,locations.csv,,23,confirm,the file lists only the rooms that are open to the public now,23 records are gone,1
+2022-02-01,hold,rows-gone,preferred_locations_tms_locations.csv,,23,noise,"they went with records of locations.csv, which another line asks about",23 records are gone,2
+2022-02-01,ask,rows-gone,published_images.csv,,22,confirm,records removed or rewritten,22 records are gone,5
+2022-02-01,ask,rows-gone,objects_constituents.csv,,7,confirm,records removed or rewritten,7 records are gone,6
+2022-02-01,ask,rows-gone,media_items.csv,,3,confirm,records removed or rewritten,3 records are gone,7
+2022-02-01,ask,rows-gone,objects_dimensions.csv,,3,confirm,records removed or rewritten,3 records are gone,8
+2022-02-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,9
+2022-02-01,ask,rows-gone,constituents_altnames.csv,,1,noise,"they went with records of constituents.csv, which another line asks about",1 record is gone,9
+2022-02-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,10
+2022-03-01,hold,emptied,objects.csv,locationid,528,noise,a work that left the wall has no public location,528 cells lost their value,0
+2022-03-01,hold,rows-gone,locations.csv,,224,confirm,the file lists only the rooms that are open to the public now,224 records are gone,1
+2022-03-01,hold,rows-gone,preferred_locations_tms_locations.csv,,224,noise,"they went with records of locations.csv, which another line asks about",224 records are gone,2
+2022-03-01,ask,rows-gone,objects_terms.csv,,78,noise,"they went with records of objects.csv, which another line asks about",78 records are gone,3
+2022-03-01,ask,rows-gone,objects_constituents.csv,,67,confirm,records removed or rewritten,67 records are gone,4
+2022-03-01,ask,rows-gone,objects_text_entries.csv,,51,confirm,records removed or rewritten,51 records are gone,5
+2022-03-01,ask,rows-gone,published_images.csv,,34,confirm,records removed or rewritten,34 records are gone,6
+2022-03-01,ask,rows-gone,objects_dimensions.csv,,18,noise,"they went with records of objects.csv, which another line asks about",18 records are gone,3
+2022-03-01,ask,rows-gone,objects.csv,,9,confirm,records removed or rewritten,9 records are gone,3
+2022-03-01,ask,rule,constituents.csv,nationality,3,confirm,a real change,"Keep what comes before the first “,”",7
+2022-03-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,8
+2022-03-01,ask,rows-gone,constituents_altnames.csv,,1,noise,"they went with records of constituents.csv, which another line asks about",1 record is gone,8
+2022-03-01,ask,rows-gone,media_items.csv,,1,confirm,records removed or rewritten,1 record is gone,9
+2022-03-01,ask,rows-gone,object_associations.csv,,1,noise,"they went with records of objects.csv, which another line asks about",1 record is gone,10
+2022-04-01,ask,edits,published_images.csv,width + height,492,confirm,a real change,492 edits that no rule explains,2
+2022-04-01,hold,emptied,objects.csv,locationid,289,noise,a work that left the wall has no public location,289 cells lost their value,0
+2022-04-01,ask,rows-gone,objects_constituents.csv,,185,confirm,records removed or rewritten,185 records are gone,3
+2022-04-01,ask,rows-gone,objects_terms.csv,,147,noise,"they went with records of objects.csv, which another line asks about",147 records are gone,4
+2022-04-01,hold,emptied,objects.csv,volume,120,loss,not found in the new record,120 cells lost their value,1
+2022-04-01,ask,rows-gone,objects_text_entries.csv,,91,confirm,records removed or rewritten,91 records are gone,5
+2022-04-01,ask,rows-gone,objects_dimensions.csv,,45,noise,"they went with records of objects.csv, which another line asks about",45 records are gone,6
+2022-04-01,ask,rows-gone,objects.csv,,22,confirm,records removed or rewritten,22 records are gone,7
+2022-04-01,ask,rows-gone,published_images.csv,,22,confirm,records removed or rewritten,22 records are gone,8
+2022-04-01,ask,rows-gone,object_associations.csv,,18,noise,"they went with records of objects.csv, which another line asks about",18 records are gone,9
+2022-04-01,ask,rows-gone,media_items.csv,,3,confirm,records removed or rewritten,3 records are gone,10
+2022-05-01,ask,edits,objects.csv,endyear,453,confirm,a real change,453 edits that no rule explains,4
+2022-05-01,ask,edits,objects.csv,beginyear,423,noise,the same records are on the line about endyear,423 edits that no rule explains,5
+2022-05-01,ask,edits,objects.csv,attribution,408,confirm,a real change,408 edits that no rule explains,6
+2022-05-01,ask,edits,objects.csv,attributioninverted,407,noise,the same records are on the line about attribution,407 edits that no rule explains,7
+2022-05-01,ask,edits,objects.csv,title,320,confirm,a real change,320 edits that no rule explains,8
+2022-05-01,ask,edits,preferred_locations.csv,partof,297,confirm,a real change,297 edits that no rule explains,9
+2022-05-01,ask,edits,objects.csv,displaydate,285,confirm,a real change,285 edits that no rule explains,10
+2022-05-01,ask,edits,published_images.csv,width + height,218,confirm,a real change,218 edits that no rule explains,11
+2022-05-01,ask,edits,objects.csv,visualbrowsertimespan,207,noise,the same records are on the line about endyear,207 edits that no rule explains,12
+2022-05-01,ask,rows-gone,objects_constituents.csv,,206,confirm,records removed or rewritten,206 records are gone,13
+2022-05-01,ask,edits,objects_historical_data.csv,displayorder,44,confirm,a real change,44 edits that no rule explains,14
+2022-05-01,ask,rows-gone,objects_text_entries.csv,,32,confirm,records removed or rewritten,32 records are gone,15
+2022-05-01,ask,rows-gone,published_images.csv,,24,confirm,records removed or rewritten,24 records are gone,16
+2022-05-01,hold,rule,objects.csv,title,22,loss,not found in the new record,Drop the last 3 characters,0
+2022-05-01,hold,links-broken,locations.csv,room,11,loss,they lead nowhere now,11 links point to a record that is not there,1
+2022-05-01,ask,emptied,objects.csv,locationid,11,noise,a work that left the wall has no public location,11 cells lost their value,17
+2022-05-01,hold,rows-gone,preferred_locations.csv,,8,loss,records removed,8 records are gone,2
+2022-05-01,ask,rows-gone,constituents_altnames.csv,,6,noise,"they went with records of constituents.csv, which another line asks about",6 records are gone,18
+2022-05-01,ask,rows-gone,constituents.csv,,4,confirm,records removed or rewritten,4 records are gone,18
+2022-05-01,hold,keys-repeated,objects_text_entries.csv,objectid + text,1,confirm,the same record stands in the file twice,1 value of “objectid and text” is used by more than one record,3
+2022-05-01,ask,rows-gone,objects_dimensions.csv,,1,confirm,records removed or rewritten,1 record is gone,19
+2022-06-01,ask,edits,published_images.csv,width + height,230,confirm,a real change,230 edits that no rule explains,4
+2022-06-01,ask,rows-gone,objects_text_entries.csv,,121,confirm,records removed or rewritten,121 records are gone,5
+2022-06-01,hold,emptied,objects.csv,locationid,87,noise,a work that left the wall has no public location,87 cells lost their value,0
+2022-06-01,ask,rows-gone,objects_constituents.csv,,69,confirm,records removed or rewritten,69 records are gone,6
+2022-06-01,ask,rows-gone,published_images.csv,,26,confirm,records removed or rewritten,26 records are gone,7
+2022-06-01,hold,rows-gone,locations.csv,,21,confirm,the file lists only the rooms that are open to the public now,21 records are gone,1
+2022-06-01,hold,rows-gone,preferred_locations_tms_locations.csv,,21,noise,"they went with records of locations.csv, which another line asks about",21 records are gone,2
+2022-06-01,ask,rows-gone,objects_dimensions.csv,,2,noise,"they went with records of objects.csv, which another line asks about",2 records are gone,8
+2022-06-01,ask,rows-gone,objects_terms.csv,,2,noise,"they went with records of objects.csv, which another line asks about",2 records are gone,8
+2022-06-01,hold,links-broken,constituents_text_entries.csv,constituentid,1,loss,they lead nowhere now,1 link points to a record that is not there,3
+2022-06-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,8
+2022-06-01,ask,rows-gone,objects_altnums.csv,,1,noise,"they went with records of objects.csv, which another line asks about",1 record is gone,8
+2022-07-01,ask,edits,published_images.csv,width + height,472,confirm,a real change,472 edits that no rule explains,5
+2022-07-01,hold,emptied,objects.csv,locationid,330,noise,a work that left the wall has no public location,330 cells lost their value,0
+2022-07-01,ask,edits,objects.csv,series,145,confirm,a real change,145 edits that no rule explains,6
+2022-07-01,hold,rows-gone,locations.csv,,127,confirm,the file lists only the rooms that are open to the public now,127 records are gone,1
+2022-07-01,hold,rows-gone,preferred_locations_tms_locations.csv,,127,noise,"they went with records of locations.csv, which another line asks about",127 records are gone,2
+2022-07-01,ask,rows-gone,objects_constituents.csv,,77,confirm,records removed or rewritten,77 records are gone,7
+2022-07-01,ask,rows-gone,objects_text_entries.csv,,76,confirm,records removed or rewritten,76 records are gone,8
+2022-07-01,ask,rows-gone,published_images.csv,,34,confirm,records removed or rewritten,34 records are gone,9
+2022-07-01,ask,rows-gone,objects_terms.csv,,18,noise,"they went with records of objects.csv, which another line asks about",18 records are gone,10
+2022-07-01,ask,emptied,objects.csv,portfolio + series,10,confirm,a real change,10 cells lost their value,11
+2022-07-01,ask,rows-gone,objects_dimensions.csv,,8,noise,"they went with records of objects.csv, which another line asks about",8 records are gone,10
+2022-07-01,ask,emptied,objects.csv,subclassification,5,confirm,a real change,5 cells lost their value,12
+2022-07-01,ask,rows-gone,object_associations.csv,,4,noise,"they went with records of objects.csv, which another line asks about",4 records are gone,13
+2022-07-01,ask,rows-gone,objects.csv,,4,confirm,records removed or rewritten,4 records are gone,10
+2022-07-01,ask,rows-gone,constituents_altnames.csv,,3,confirm,records removed or rewritten,3 records are gone,14
+2022-07-01,hold,links-broken,locations.csv,room,1,loss,they lead nowhere now,1 link points to a record that is not there,4
+2022-07-01,hold,keys-repeated,preferred_locations.csv,locationkey,1,loss,the dictionary calls it the primary key,1 value of “locationkey” is used by more than one record,3
+2022-07-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,15
+2022-07-01,ask,rows-gone,objects_historical_data.csv,,1,confirm,records removed or rewritten,1 record is gone,16
+2022-08-01,ask,edits,published_images.csv,assistivetext,1027,confirm,a real change,"1,027 edits that no rule explains",3
+2022-08-01,ask,edits,published_images.csv,height,502,confirm,a real change,502 edits that no rule explains,4
+2022-08-01,ask,edits,published_images.csv,width,501,noise,the same records are on the line about height,501 edits that no rule explains,5
+2022-08-01,ask,rows-gone,objects_constituents.csv,,49,confirm,records removed or rewritten,49 records are gone,6
+2022-08-01,hold,emptied,objects.csv,locationid,39,noise,a work that left the wall has no public location,39 cells lost their value,0
+2022-08-01,ask,rows-gone,objects_text_entries.csv,,30,confirm,records removed or rewritten,30 records are gone,7
+2022-08-01,ask,rows-gone,published_images.csv,,15,confirm,records removed or rewritten,15 records are gone,8
+2022-08-01,hold,rows-gone,locations.csv,,12,confirm,the file lists only the rooms that are open to the public now,12 records are gone,1
+2022-08-01,ask,emptied,objects.csv,series,5,confirm,a real change,5 cells lost their value,10
+2022-08-01,ask,emptied,objects.csv,portfolio,5,confirm,a real change,5 cells lost their value,9
+2022-08-01,ask,rows-gone,constituents_text_entries.csv,,2,confirm,records removed or rewritten,2 records are gone,11
+2022-08-01,ask,rows-gone,objects_terms.csv,,2,confirm,records removed or rewritten,2 records are gone,12
+2022-08-01,hold,keys-repeated,preferred_locations.csv,locationkey,1,loss,the dictionary calls it the primary key,1 value of “locationkey” is used by more than one record,2
+2022-08-01,ask,rows-gone,object_associations.csv,,1,confirm,records removed or rewritten,1 record is gone,13
+2022-08-01,ask,rows-gone,preferred_locations_tms_locations.csv,,1,noise,"they went with records of locations.csv, which another line asks about",1 record is gone,14
+2022-09-01,ask,edits,published_images.csv,width + height + assistivetext,2849,confirm,a real change,"2,849 edits that no rule explains",4
+2022-09-01,hold,emptied,published_images.csv,maxpixels,1399,confirm,a pixel limit was lifted,"1,399 cells lost their value",0
+2022-09-01,hold,emptied,objects.csv,locationid,60,noise,a work that left the wall has no public location,60 cells lost their value,1
+2022-09-01,ask,rows-gone,objects_text_entries.csv,,51,confirm,records removed or rewritten,51 records are gone,5
+2022-09-01,ask,rows-gone,objects_constituents.csv,,34,confirm,records removed or rewritten,34 records are gone,6
+2022-09-01,ask,rows-gone,published_images.csv,,18,confirm,records removed or rewritten,18 records are gone,7
+2022-09-01,ask,rows-gone,constituents_altnames.csv,,2,confirm,records removed or rewritten,2 records are gone,8
+2022-09-01,hold,keys-repeated,objects_text_entries.csv,objectid + text,1,confirm,the same record stands in the file twice,1 value of “objectid and text” is used by more than one record,3
+2022-09-01,hold,keys-repeated,objects_historical_data.csv,objectid + forwardtext,1,noise,"the rows differ in another column, so these two are not an identifier",1 value of “objectid and forwardtext” is used by more than one record,2
+2022-09-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,9
+2022-09-01,ask,rows-gone,objects_historical_data.csv,,1,confirm,records removed or rewritten,1 record is gone,10
+2022-10-01,ask,edits,published_images.csv,width + height,1314,confirm,a real change,"1,314 edits that no rule explains",2
+2022-10-01,hold,emptied,published_images.csv,maxpixels,253,confirm,a pixel limit was lifted,253 cells lost their value,0
+2022-10-01,ask,rows-gone,objects_text_entries.csv,,221,confirm,records removed or rewritten,221 records are gone,3
+2022-10-01,ask,rows-gone,published_images.csv,,33,confirm,records removed or rewritten,33 records are gone,4
+2022-10-01,ask,rows-gone,objects_constituents.csv,,31,confirm,records removed or rewritten,31 records are gone,5
+2022-10-01,hold,emptied,objects.csv,locationid,26,noise,a work that left the wall has no public location,26 cells lost their value,1
+2022-10-01,ask,rows-gone,objects_terms.csv,,13,confirm,records removed or rewritten,13 records are gone,6
+2022-10-01,ask,rows-gone,objects_dimensions.csv,,7,confirm,records removed or rewritten,7 records are gone,7
+2022-10-01,ask,rows-gone,constituents.csv,,3,confirm,records removed or rewritten,3 records are gone,8
+2022-10-01,ask,rows-gone,constituents_altnames.csv,,3,noise,"they went with records of constituents.csv, which another line asks about",3 records are gone,8
+2022-10-01,ask,rows-gone,objects.csv,,2,confirm,records removed or rewritten,2 records are gone,9
+2022-11-01,ask,file-new,alternative_identifiers.csv,,210646,confirm,a real change,alternative_identifiers.csv is new in this release,4
+2022-11-01,hold,file-gone,objects_altnums.csv,,65091,loss,no longer published,objects_altnums.csv is missing from this release,0
+2022-11-01,hold,emptied,objects.csv,locationid,108,noise,a work that left the wall has no public location,108 cells lost their value,1
+2022-11-01,ask,rows-gone,objects_text_entries.csv,,96,confirm,records removed or rewritten,96 records are gone,5
+2022-11-01,ask,rows-gone,objects_constituents.csv,,40,confirm,records removed or rewritten,40 records are gone,6
+2022-11-01,hold,rows-gone,locations.csv,,24,confirm,the file lists only the rooms that are open to the public now,24 records are gone,2
+2022-11-01,hold,rows-gone,preferred_locations_tms_locations.csv,,24,noise,"they went with records of locations.csv, which another line asks about",24 records are gone,3
+2022-11-01,ask,emptied,published_images.csv,maxpixels,15,confirm,a pixel limit was lifted,15 cells lost their value,8
+2022-11-01,ask,rows-gone,published_images.csv,,15,confirm,records removed or rewritten,15 records are gone,7
+2022-11-01,ask,rows-gone,objects_terms.csv,,11,noise,"they went with records of objects.csv, which another line asks about",11 records are gone,9
+2022-11-01,ask,rows-gone,objects_dimensions.csv,,9,confirm,records removed or rewritten,9 records are gone,10
+2022-11-01,ask,rows-gone,constituents_altnames.csv,,7,noise,"they went with records of constituents.csv, which another line asks about",7 records are gone,11
+2022-11-01,ask,rows-gone,constituents.csv,,4,confirm,records removed or rewritten,4 records are gone,11
+2022-11-01,ask,rows-gone,objects.csv,,3,confirm,records removed or rewritten,3 records are gone,9
+2022-12-01,hold,rows-gone,published_images.csv,,9894,loss,records removed,"9,894 records are gone",0
+2022-12-01,ask,edits,objects.csv,title,152,confirm,a real change,152 edits that no rule explains,7
+2022-12-01,hold,emptied,objects.csv,locationid,64,noise,a work that left the wall has no public location,64 cells lost their value,1
+2022-12-01,hold,rows-gone,locations.csv,,60,confirm,the file lists only the rooms that are open to the public now,60 records are gone,2
+2022-12-01,hold,rows-gone,preferred_locations_tms_locations.csv,,60,noise,"they went with records of locations.csv, which another line asks about",60 records are gone,3
+2022-12-01,ask,rows-gone,objects_constituents.csv,,55,confirm,records removed or rewritten,55 records are gone,8
+2022-12-01,ask,rows-gone,objects_text_entries.csv,,42,confirm,records removed or rewritten,42 records are gone,9
+2022-12-01,ask,rows-gone,objects_terms.csv,,32,noise,"they went with records of objects.csv, which another line asks about",32 records are gone,10
+2022-12-01,ask,emptied,objects.csv,series,16,confirm,a real change,16 cells lost their value,11
+2022-12-01,ask,rows-gone,objects_dimensions.csv,,8,noise,"they went with records of objects.csv, which another line asks about",8 records are gone,10
+2022-12-01,ask,rows-gone,object_associations.csv,,4,noise,"they went with records of objects.csv, which another line asks about",4 records are gone,12
+2022-12-01,ask,rows-gone,objects.csv,,4,confirm,records removed or rewritten,4 records are gone,10
+2022-12-01,hold,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,3,noise,the dictionary names two columns together as the identifier,3 values of “tmslocationid” are used by more than one record,5
+2022-12-01,hold,keys-repeated,alternative_identifiers.csv,identifier,3,confirm,one outside identifier for two records,3 values of “identifier” are used by more than one record,4
+2022-12-01,hold,keys-repeated,objects_text_entries.csv,objectid + text,1,confirm,the same record stands in the file twice,1 value of “objectid and text” is used by more than one record,6
+2022-12-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,13
+2022-12-01,ask,rows-gone,constituents_altnames.csv,,1,noise,"they went with records of constituents.csv, which another line asks about",1 record is gone,13
+2023-01-01,hold,rows-gone,published_images.csv,,12507,loss,records removed,"12,507 records are gone",0
+2023-01-01,ask,rows-gone,objects_text_entries.csv,,138,confirm,records removed or rewritten,138 records are gone,1
+2023-01-01,ask,rows-gone,objects_constituents.csv,,84,confirm,records removed or rewritten,84 records are gone,2
+2023-01-01,ask,rows-gone,objects_terms.csv,,57,noise,"they went with records of objects.csv, which another line asks about",57 records are gone,3
+2023-01-01,ask,rows-gone,objects_dimensions.csv,,18,noise,"they went with records of objects.csv, which another line asks about",18 records are gone,4
+2023-01-01,ask,rows-gone,object_associations.csv,,9,noise,"they went with records of objects.csv, which another line asks about",9 records are gone,5
+2023-01-01,ask,rows-gone,objects.csv,,9,confirm,records removed or rewritten,9 records are gone,4
+2023-01-01,ask,emptied,objects.csv,locationid,8,noise,a work that left the wall has no public location,8 cells lost their value,6
+2023-01-01,ask,emptied,published_images.csv,maxpixels,7,confirm,a pixel limit was lifted,7 cells lost their value,7
+2023-01-01,ask,rows-gone,constituents_altnames.csv,,1,confirm,records removed or rewritten,1 record is gone,8
+2023-02-01,hold,rows-gone,published_images.csv,,13121,loss,records removed,"13,121 records are gone",0
+2023-02-01,hold,emptied,objects.csv,locationid,280,noise,a work that left the wall has no public location,280 cells lost their value,1
+2023-02-01,ask,rows-gone,objects_text_entries.csv,,117,confirm,records removed or rewritten,117 records are gone,6
+2023-02-01,hold,rule,objects.csv,displaydate,107,loss,not found in the new record,"Keep what comes before the first “,”",2
+2023-02-01,hold,rows-gone,locations.csv,,91,confirm,the file lists only the rooms that are open to the public now,91 records are gone,3
+2023-02-01,hold,rows-gone,preferred_locations_tms_locations.csv,,91,noise,"they went with records of locations.csv, which another line asks about",91 records are gone,4
+2023-02-01,ask,rows-gone,objects_constituents.csv,,53,confirm,records removed or rewritten,53 records are gone,7
+2023-02-01,ask,rows-gone,object_associations.csv,,12,confirm,records removed or rewritten,12 records are gone,8
+2023-02-01,ask,rows-gone,objects_terms.csv,,12,noise,"they went with records of objects.csv, which another line asks about",12 records are gone,9
+2023-02-01,ask,rows-gone,objects_dimensions.csv,,6,noise,"they went with records of objects.csv, which another line asks about",6 records are gone,9
+2023-02-01,ask,rows-gone,constituents.csv,,2,confirm,records removed or rewritten,2 records are gone,10
+2023-02-01,ask,rows-gone,constituents_altnames.csv,,2,noise,"they went with records of constituents.csv, which another line asks about",2 records are gone,10
+2023-02-01,ask,rows-gone,objects.csv,,2,confirm,records removed or rewritten,2 records are gone,9
+2023-02-01,hold,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,1,noise,the dictionary names two columns together as the identifier,1 value of “tmslocationid” is used by more than one record,5
+2023-02-01,ask,rows-gone,objects_historical_data.csv,,1,confirm,records removed or rewritten,1 record is gone,11
+2023-03-01,hold,rows-gone,published_images.csv,,10008,loss,records removed,"10,008 records are gone",0
+2023-03-01,hold,emptied,objects.csv,locationid,146,noise,a work that left the wall has no public location,146 cells lost their value,1
+2023-03-01,ask,rows-gone,objects_constituents.csv,,129,confirm,records removed or rewritten,129 records are gone,5
+2023-03-01,hold,rows-gone,locations.csv,,84,confirm,the file lists only the rooms that are open to the public now,84 records are gone,2
+2023-03-01,hold,rows-gone,preferred_locations_tms_locations.csv,,68,noise,"they went with records of locations.csv, which another line asks about",68 records are gone,3
+2023-03-01,ask,rows-gone,objects_terms.csv,,10,noise,"they went with records of objects.csv, which another line asks about",10 records are gone,6
+2023-03-01,ask,rows-gone,objects_text_entries.csv,,6,confirm,records removed or rewritten,6 records are gone,7
+2023-03-01,ask,rows-gone,objects.csv,,5,confirm,records removed or rewritten,5 records are gone,6
+2023-03-01,ask,rows-gone,constituents_altnames.csv,,3,confirm,records removed or rewritten,3 records are gone,8
+2023-03-01,ask,rows-gone,objects_dimensions.csv,,3,confirm,records removed or rewritten,3 records are gone,9
+2023-03-01,hold,keys-repeated,objects_historical_data.csv,objectid + forwardtext,1,noise,"the rows differ in another column, so these two are not an identifier",1 value of “objectid and forwardtext” is used by more than one record,4
+2023-03-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,10
+2023-03-01,ask,rows-gone,objects_historical_data.csv,,1,confirm,records removed or rewritten,1 record is gone,11
+2023-04-01,ask,edits,objects.csv,lastdetectedmodification,6276,noise,only the date of the last edit,"6,276 edits that no rule explains",4
+2023-04-01,hold,rows-gone,published_images.csv,,3046,loss,records removed,"3,046 records are gone",0
+2023-04-01,ask,rows-gone,objects_constituents.csv,,100,confirm,records removed or rewritten,100 records are gone,5
+2023-04-01,hold,emptied,objects.csv,locationid,82,noise,a work that left the wall has no public location,82 cells lost their value,1
+2023-04-01,hold,emptied,published_images.csv,maxpixels,69,confirm,a pixel limit was lifted,69 cells lost their value,2
+2023-04-01,ask,rows-gone,objects_terms.csv,,40,noise,"they went with records of objects.csv, which another line asks about",40 records are gone,6
+2023-04-01,ask,rows-gone,objects_dimensions.csv,,24,noise,"they went with records of objects.csv, which another line asks about",24 records are gone,7
+2023-04-01,ask,rows-gone,alternative_identifiers.csv,,12,confirm,records removed or rewritten,12 records are gone,8
+2023-04-01,ask,rows-gone,object_associations.csv,,11,noise,"they went with records of objects.csv, which another line asks about",11 records are gone,9
+2023-04-01,ask,rows-gone,objects.csv,,11,confirm,records removed or rewritten,11 records are gone,6
+2023-04-01,ask,rows-gone,locations.csv,,6,confirm,the file lists only the rooms that are open to the public now,6 records are gone,10
+2023-04-01,ask,rows-gone,preferred_locations_tms_locations.csv,,6,noise,"they went with records of locations.csv, which another line asks about",6 records are gone,11
+2023-04-01,ask,rows-gone,objects_text_entries.csv,,2,confirm,records removed or rewritten,2 records are gone,12
+2023-04-01,hold,links-broken,constituents_text_entries.csv,constituentid,1,loss,they lead nowhere now,1 link points to a record that is not there,3
+2023-05-01,ask,rows-gone,published_images.csv,,950,confirm,records removed or rewritten,950 records are gone,2
+2023-05-01,ask,rows-gone,alternative_identifiers.csv,,857,confirm,records removed or rewritten,857 records are gone,3
+2023-05-01,ask,edits,objects.csv,displaydate,207,confirm,a real change,207 edits that no rule explains,4
+2023-05-01,ask,rows-gone,objects_terms.csv,,112,confirm,records removed or rewritten,112 records are gone,5
+2023-05-01,ask,rows-gone,objects_constituents.csv,,87,confirm,records removed or rewritten,87 records are gone,6
+2023-05-01,hold,emptied,objects.csv,locationid,22,noise,a work that left the wall has no public location,22 cells lost their value,0
+2023-05-01,hold,keys-repeated,alternative_identifiers.csv,identifier,9,noise,the same number in two different schemes,9 values of “identifier” are used by more than one record,1
+2023-05-01,ask,rows-gone,objects_dimensions.csv,,8,confirm,records removed or rewritten,8 records are gone,7
+2023-05-01,ask,rows-gone,objects_text_entries.csv,,7,confirm,records removed or rewritten,7 records are gone,8
+2023-05-01,ask,rows-gone,locations.csv,,6,confirm,the file lists only the rooms that are open to the public now,6 records are gone,9
+2023-05-01,ask,rows-gone,preferred_locations_tms_locations.csv,,6,noise,"they went with records of locations.csv, which another line asks about",6 records are gone,10
+2023-05-01,ask,rows-gone,constituents_altnames.csv,,3,noise,"they went with records of constituents.csv, which another line asks about",3 records are gone,11
+2023-05-01,ask,rows-gone,constituents.csv,,2,confirm,records removed or rewritten,2 records are gone,11
+2023-06-01,ask,edits,objects.csv,lastdetectedmodification,116830,noise,only the date of the last edit,"116,830 edits that no rule explains",3
+2023-06-01,ask,rows-gone,published_images.csv,,539,confirm,records removed or rewritten,539 records are gone,4
+2023-06-01,ask,rows-gone,objects_text_entries.csv,,169,confirm,records removed or rewritten,169 records are gone,5
+2023-06-01,ask,rows-gone,objects_constituents.csv,,163,confirm,records removed or rewritten,163 records are gone,6
+2023-06-01,hold,emptied,published_images.csv,maxpixels,139,confirm,a pixel limit was lifted,139 cells lost their value,0
+2023-06-01,ask,rows-gone,object_associations.csv,,27,confirm,records removed or rewritten,27 records are gone,7
+2023-06-01,ask,rows-gone,objects_dimensions.csv,,25,noise,"they went with records of objects.csv, which another line asks about",25 records are gone,8
+2023-06-01,ask,rows-gone,objects_terms.csv,,24,noise,"they went with records of objects.csv, which another line asks about",24 records are gone,9
+2023-06-01,ask,emptied,objects.csv,parentid,15,confirm,a real change,15 cells lost their value,11
+2023-06-01,ask,emptied,objects.csv,locationid,15,noise,a work that left the wall has no public location,15 cells lost their value,10
+2023-06-01,ask,rows-gone,objects.csv,,12,confirm,records removed or rewritten,12 records are gone,9
+2023-06-01,ask,rows-gone,constituents_altnames.csv,,7,confirm,records removed or rewritten,7 records are gone,12
+2023-06-01,ask,rows-gone,constituents.csv,,5,confirm,records removed or rewritten,5 records are gone,13
+2023-06-01,hold,columns-gone,constituents.csv,uuid,1,loss,no longer published,“uuid” is no longer in the file,1
+2023-06-01,hold,columns-gone,objects.csv,uuid,1,loss,no longer published,“uuid” is no longer in the file,2
+2023-07-01,hold,emptied,objects.csv,locationid,94,noise,a work that left the wall has no public location,94 cells lost their value,0
+2023-07-01,ask,rows-gone,objects_constituents.csv,,57,confirm,records removed or rewritten,57 records are gone,5
+2023-07-01,hold,rows-gone,locations.csv,,46,confirm,the file lists only the rooms that are open to the public now,46 records are gone,1
+2023-07-01,hold,rows-gone,preferred_locations_tms_locations.csv,,46,noise,"they went with records of locations.csv, which another line asks about",46 records are gone,2
+2023-07-01,ask,rows-gone,published_images.csv,,39,confirm,records removed or rewritten,39 records are gone,6
+2023-07-01,ask,rows-gone,objects_text_entries.csv,,19,confirm,records removed or rewritten,19 records are gone,7
+2023-07-01,ask,emptied,published_images.csv,maxpixels,15,confirm,a pixel limit was lifted,15 cells lost their value,8
+2023-07-01,ask,emptied,objects.csv,portfolio + series,14,confirm,a real change,14 cells lost their value,9
+2023-07-01,ask,rows-gone,objects_terms.csv,,6,confirm,records removed or rewritten,6 records are gone,10
+2023-07-01,ask,rows-gone,objects_dimensions.csv,,5,confirm,records removed or rewritten,5 records are gone,11
+2023-07-01,ask,rows-gone,alternative_identifiers.csv,,3,confirm,records removed or rewritten,3 records are gone,12
+2023-07-01,hold,keys-repeated,alternative_identifiers.csv,identifier,2,confirm,one outside identifier for two records,2 values of “identifier” are used by more than one record,3
+2023-07-01,hold,keys-repeated,objects_text_entries.csv,objectid + text,1,noise,"the rows differ in another column, so these two are not an identifier",1 value of “objectid and text” is used by more than one record,4
+2023-07-01,ask,rows-gone,object_associations.csv,,1,noise,"they went with records of objects.csv, which another line asks about",1 record is gone,13
+2023-07-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,12
+2023-07-01,ask,rows-gone,objects_historical_data.csv,,1,confirm,records removed or rewritten,1 record is gone,14
+2023-08-01,hold,emptied,objects.csv,locationid,368,noise,a work that left the wall has no public location,368 cells lost their value,0
+2023-08-01,ask,edits,objects.csv,displaydate,324,confirm,a real change,324 edits that no rule explains,4
+2023-08-01,ask,edits,objects.csv,beginyear,288,noise,the same records are on the line about displaydate,288 edits that no rule explains,5
+2023-08-01,ask,edits,objects.csv,endyear,284,noise,the same records are on the line about displaydate,284 edits that no rule explains,6
+2023-08-01,ask,edits,objects.csv,visualbrowsertimespan,268,noise,the same records are on the line about displaydate,268 edits that no rule explains,7
+2023-08-01,ask,rule,objects.csv,dimensions,206,confirm,a real change,"Turn “e:” into “e/sheet:”, then turn “overall” into “image/sheet”",8
+2023-08-01,ask,rows-gone,objects_constituents.csv,,201,confirm,records removed or rewritten,201 records are gone,9
+2023-08-01,ask,edits,objects.csv,dimensions,183,confirm,a real change,183 edits that no rule explains,10
+2023-08-01,hold,rows-gone,locations.csv,,129,confirm,the file lists only the rooms that are open to the public now,129 records are gone,1
+2023-08-01,hold,rows-gone,preferred_locations_tms_locations.csv,,129,noise,"they went with records of locations.csv, which another line asks about",129 records are gone,2
+2023-08-01,ask,rows-gone,object_associations.csv,,34,confirm,records removed or rewritten,34 records are gone,11
+2023-08-01,ask,rows-gone,objects_dimensions.csv,,18,confirm,records removed or rewritten,18 records are gone,12
+2023-08-01,ask,emptied,objects.csv,series,14,confirm,a real change,14 cells lost their value,13
+2023-08-01,ask,rows-gone,published_images.csv,,10,confirm,records removed or rewritten,10 records are gone,14
+2023-08-01,ask,rows-gone,objects_terms.csv,,9,confirm,records removed or rewritten,9 records are gone,15
+2023-08-01,ask,rows-gone,objects_text_entries.csv,,4,confirm,records removed or rewritten,4 records are gone,16
+2023-08-01,ask,rows-gone,alternative_identifiers.csv,,3,confirm,records removed or rewritten,3 records are gone,17
+2023-08-01,ask,rows-gone,objects.csv,,2,confirm,records removed or rewritten,2 records are gone,18
+2023-08-01,hold,keys-repeated,alternative_identifiers.csv,identifier,1,confirm,one outside identifier for two records,1 value of “identifier” is used by more than one record,3
+2023-09-01,ask,edits,objects.csv,endyear,185,confirm,a real change,185 edits that no rule explains,5
+2023-09-01,ask,edits,objects.csv,beginyear,185,noise,the same records are on the line about endyear,185 edits that no rule explains,4
+2023-09-01,ask,edits,objects.csv,displaydate,184,noise,the same records are on the line about endyear,184 edits that no rule explains,6
+2023-09-01,ask,edits,objects.csv,visualbrowsertimespan,183,noise,the same records are on the line about endyear,183 edits that no rule explains,7
+2023-09-01,ask,rows-gone,objects_constituents.csv,,166,confirm,records removed or rewritten,166 records are gone,8
+2023-09-01,ask,rows-gone,objects_text_entries.csv,,129,confirm,records removed or rewritten,129 records are gone,9
+2023-09-01,hold,emptied,objects.csv,locationid,103,noise,a work that left the wall has no public location,103 cells lost their value,0
+2023-09-01,hold,rows-gone,locations.csv,,74,confirm,the file lists only the rooms that are open to the public now,74 records are gone,1
+2023-09-01,hold,rows-gone,preferred_locations_tms_locations.csv,,74,noise,"they went with records of locations.csv, which another line asks about",74 records are gone,2
+2023-09-01,ask,rows-gone,published_images.csv,,36,confirm,records removed or rewritten,36 records are gone,10
+2023-09-01,ask,edits,constituents.csv,displaydate,33,confirm,a real change,33 edits that no rule explains,11
+2023-09-01,ask,rows-gone,objects_dimensions.csv,,8,confirm,records removed or rewritten,8 records are gone,12
+2023-09-01,ask,rows-gone,objects_terms.csv,,4,noise,"they went with records of objects.csv, which another line asks about",4 records are gone,13
+2023-09-01,hold,keys-repeated,alternative_identifiers.csv,identifier,1,confirm,one outside identifier for two records,1 value of “identifier” is used by more than one record,3
+2023-09-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,14
+2023-09-01,ask,rows-gone,constituents_altnames.csv,,1,noise,"they went with records of constituents.csv, which another line asks about",1 record is gone,14
+2023-09-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,13
+2023-10-01,ask,edits,published_images.csv,height + width,489,confirm,a real change,489 edits that no rule explains,3
+2023-10-01,hold,emptied,objects.csv,locationid,53,noise,a work that left the wall has no public location,53 cells lost their value,0
+2023-10-01,ask,rows-gone,objects_constituents.csv,,36,confirm,records removed or rewritten,36 records are gone,4
+2023-10-01,hold,rows-gone,locations.csv,,27,confirm,the file lists only the rooms that are open to the public now,27 records are gone,1
+2023-10-01,hold,rows-gone,preferred_locations_tms_locations.csv,,27,noise,"they went with records of locations.csv, which another line asks about",27 records are gone,2
+2023-10-01,ask,rows-gone,published_images.csv,,19,confirm,records removed or rewritten,19 records are gone,5
+2023-10-01,ask,rows-gone,objects_text_entries.csv,,18,confirm,records removed or rewritten,18 records are gone,6
+2023-10-01,ask,emptied,published_images.csv,maxpixels,10,confirm,a pixel limit was lifted,10 cells lost their value,7
+2023-10-01,ask,rows-gone,alternative_identifiers.csv,,3,confirm,records removed or rewritten,3 records are gone,8
+2023-10-01,ask,rows-gone,constituents_altnames.csv,,3,noise,"they went with records of constituents.csv, which another line asks about",3 records are gone,9
+2023-10-01,ask,rows-gone,constituents.csv,,2,confirm,records removed or rewritten,2 records are gone,9
+2023-10-01,ask,rows-gone,objects_dimensions.csv,,2,noise,"they went with records of objects.csv, which another line asks about",2 records are gone,10
+2023-10-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,8
+2023-10-01,ask,rows-gone,objects_terms.csv,,1,noise,"they went with records of objects.csv, which another line asks about",1 record is gone,10
+2023-11-01,ask,rows-gone,objects_constituents.csv,,356,confirm,records removed or rewritten,356 records are gone,0
+2023-11-01,ask,rows-gone,objects_terms.csv,,103,noise,"they went with records of objects.csv, which another line asks about",103 records are gone,1
+2023-11-01,ask,rows-gone,published_images.csv,,85,confirm,records removed or rewritten,85 records are gone,2
+2023-11-01,ask,rows-gone,objects_text_entries.csv,,66,confirm,records removed or rewritten,66 records are gone,3
+2023-11-01,ask,rows-gone,objects_dimensions.csv,,62,confirm,records removed or rewritten,62 records are gone,4
+2023-11-01,ask,rows-gone,alternative_identifiers.csv,,36,confirm,records removed or rewritten,36 records are gone,5
+2023-11-01,ask,rows-gone,objects.csv,,34,confirm,records removed or rewritten,34 records are gone,5
+2023-11-01,ask,emptied,published_images.csv,maxpixels,10,confirm,a pixel limit was lifted,10 cells lost their value,6
+2023-11-01,ask,emptied,objects.csv,locationid,5,noise,a work that left the wall has no public location,5 cells lost their value,8
+2023-11-01,ask,rows-gone,constituents_altnames.csv,,5,confirm,records removed or rewritten,5 records are gone,7
+2023-11-01,ask,rows-gone,constituents.csv,,3,confirm,records removed or rewritten,3 records are gone,9
+2023-11-01,ask,rows-gone,objects_historical_data.csv,,1,confirm,records removed or rewritten,1 record is gone,10
+2023-12-01,ask,rows-gone,objects_constituents.csv,,243,confirm,records removed or rewritten,243 records are gone,2
+2023-12-01,ask,edits,objects.csv,title,182,confirm,a real change,182 edits that no rule explains,3
+2023-12-01,ask,rows-gone,published_images.csv,,123,confirm,records removed or rewritten,123 records are gone,4
+2023-12-01,hold,emptied,published_images.csv,maxpixels,101,confirm,a pixel limit was lifted,101 cells lost their value,0
+2023-12-01,ask,rows-gone,objects_text_entries.csv,,35,confirm,records removed or rewritten,35 records are gone,5
+2023-12-01,hold,keys-repeated,alternative_identifiers.csv,identifier,19,confirm,one outside identifier for two records,19 values of “identifier” are used by more than one record,1
+2023-12-01,ask,emptied,objects.csv,locationid,15,noise,a work that left the wall has no public location,15 cells lost their value,6
+2023-12-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,7
+2023-12-01,ask,rows-gone,constituents_altnames.csv,,1,noise,"they went with records of constituents.csv, which another line asks about",1 record is gone,7
+2023-12-01,ask,rows-gone,objects_dimensions.csv,,1,confirm,records removed or rewritten,1 record is gone,8
+2024-01-01,ask,rule,objects.csv,title,275,confirm,a real change,"Put “Title from caption on object: “” at the start, then put “”” at the end",0
+2024-01-01,ask,rows-gone,objects_constituents.csv,,70,confirm,records removed or rewritten,70 records are gone,1
+2024-01-01,ask,rows-gone,objects_text_entries.csv,,68,confirm,records removed or rewritten,68 records are gone,2
+2024-01-01,ask,rows-gone,objects_dimensions.csv,,48,confirm,records removed or rewritten,48 records are gone,3
+2024-01-01,ask,rows-gone,published_images.csv,,17,confirm,records removed or rewritten,17 records are gone,4
+2024-01-01,ask,emptied,objects.csv,locationid,6,noise,a work that left the wall has no public location,6 cells lost their value,5
+2024-01-01,ask,rows-gone,objects_terms.csv,,2,confirm,records removed or rewritten,2 records are gone,6
+2024-01-01,ask,rows-gone,constituents_altnames.csv,,1,confirm,records removed or rewritten,1 record is gone,7
+2024-01-01,ask,rows-gone,media_items.csv,,1,confirm,records removed or rewritten,1 record is gone,8
+2024-01-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,9
+2024-02-01,ask,edits,objects.csv,endyear,501,confirm,a real change,501 edits that no rule explains,7
+2024-02-01,ask,edits,objects.csv,beginyear,501,noise,the same records are on the line about endyear,501 edits that no rule explains,6
+2024-02-01,ask,edits,objects.csv,visualbrowsertimespan,486,noise,the same records are on the line about endyear,486 edits that no rule explains,8
+2024-02-01,ask,edits,objects.csv,displaydate,442,noise,the same records are on the line about endyear,442 edits that no rule explains,9
+2024-02-01,ask,rows-gone,objects_constituents.csv,,141,confirm,records removed or rewritten,141 records are gone,10
+2024-02-01,ask,rows-gone,objects_text_entries.csv,,90,confirm,records removed or rewritten,90 records are gone,11
+2024-02-01,ask,edits,constituents.csv,displaydate,43,confirm,a real change,43 edits that no rule explains,12
+2024-02-01,ask,rows-gone,published_images.csv,,28,confirm,records removed or rewritten,28 records are gone,13
+2024-02-01,hold,emptied,objects.csv,locationid,22,noise,a work that left the wall has no public location,22 cells lost their value,0
+2024-02-01,hold,rows-gone,locations.csv,,18,confirm,the file lists only the rooms that are open to the public now,18 records are gone,1
+2024-02-01,hold,rows-gone,preferred_locations_tms_locations.csv,,18,noise,"they went with records of locations.csv, which another line asks about",18 records are gone,2
+2024-02-01,ask,rows-gone,objects_dimensions.csv,,12,confirm,records removed or rewritten,12 records are gone,14
+2024-02-01,ask,emptied,published_images.csv,maxpixels,8,confirm,a pixel limit was lifted,8 cells lost their value,15
+2024-02-01,ask,rows-gone,constituents_altnames.csv,,6,noise,"they went with records of constituents.csv, which another line asks about",6 records are gone,16
+2024-02-01,ask,rows-gone,alternative_identifiers.csv,,5,confirm,records removed or rewritten,5 records are gone,17
+2024-02-01,ask,rows-gone,objects.csv,,4,confirm,records removed or rewritten,4 records are gone,17
+2024-02-01,ask,rows-gone,objects_terms.csv,,4,noise,"they went with records of objects.csv, which another line asks about",4 records are gone,18
+2024-02-01,ask,rows-gone,constituents.csv,,3,confirm,records removed or rewritten,3 records are gone,16
+2024-02-01,hold,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,1,noise,the dictionary names two columns together as the identifier,1 value of “tmslocationid” is used by more than one record,5
+2024-02-01,hold,keys-repeated,objects_historical_data.csv,objectid + forwardtext,1,noise,"the rows differ in another column, so these two are not an identifier",1 value of “objectid and forwardtext” is used by more than one record,4
+2024-02-01,hold,keys-repeated,alternative_identifiers.csv,identifier,1,noise,the same number in two different schemes,1 value of “identifier” is used by more than one record,3
+2024-02-01,ask,rows-gone,media_items.csv,,1,confirm,records removed or rewritten,1 record is gone,19
+2024-05-23,ask,edits,objects.csv,lastdetectedmodification,11073,noise,only the date of the last edit,"11,073 edits that no rule explains",13
+2024-05-23,ask,rows-gone,objects_constituents.csv,,1629,confirm,records removed or rewritten,"1,629 records are gone",14
+2024-05-23,ask,edits,objects.csv,medium,1156,confirm,a real change,"1,156 edits that no rule explains",15
+2024-05-23,ask,edits,objects.csv,inscription + title + accessionnum,1054,confirm,a real change,"1,054 edits that no rule explains",16
+2024-05-23,ask,rows-gone,objects_terms.csv,,1047,noise,"they went with records of objects.csv, which another line asks about","1,047 records are gone",17
+2024-05-23,ask,rows-gone,objects_text_entries.csv,,734,confirm,records removed or rewritten,734 records are gone,18
+2024-05-23,hold,emptied,published_images.csv,maxpixels,471,confirm,a pixel limit was lifted,471 cells lost their value,0
+2024-05-23,hold,emptied,objects.csv,locationid,407,noise,a work that left the wall has no public location,407 cells lost their value,1
+2024-05-23,ask,edits,objects.csv,beginyear,289,confirm,a real change,289 edits that no rule explains,19
+2024-05-23,ask,edits,objects.csv,provenancetext,268,confirm,a real change,268 edits that no rule explains,20
+2024-05-23,ask,edits,objects.csv,endyear,259,noise,the same records are on the line about beginyear,259 edits that no rule explains,21
+2024-05-23,ask,rows-gone,objects_dimensions.csv,,209,noise,"they went with records of objects.csv, which another line asks about",209 records are gone,22
+2024-05-23,ask,edits,published_images.csv,sequence,201,confirm,a real change,201 edits that no rule explains,23
+2024-05-23,ask,edits,objects.csv,locationid,169,confirm,a real change,169 edits that no rule explains,24
+2024-05-23,ask,edits,objects.csv,attributioninverted,163,confirm,a real change,163 edits that no rule explains,25
+2024-05-23,ask,edits,objects.csv,attribution,161,noise,the same records are on the line about attributioninverted,161 edits that no rule explains,26
+2024-05-23,ask,edits,constituents.csv,displaydate,139,confirm,a real change,139 edits that no rule explains,27
+2024-05-23,ask,rows-gone,published_images.csv,,137,confirm,records removed or rewritten,137 records are gone,28
+2024-05-23,ask,rows-gone,objects.csv,,124,confirm,records removed or rewritten,124 records are gone,29
+2024-05-23,ask,rows-gone,object_associations.csv,,122,noise,"they went with records of objects.csv, which another line asks about",122 records are gone,30
+2024-05-23,hold,rule,published_images.csv,depictstmsobjectid,100,confirm,the images were given to another object,"Drop the last 2 characters, then put “19355” at the end, then drop the first 3 characters",2
+2024-05-23,hold,rule,published_images.csv,depictstmsobjectid,100,confirm,the images were given to another object,"Drop the last 2 characters, then drop the last 3 characters, then put “19354” at the end",3
+2024-05-23,hold,rows-gone,locations.csv,,87,confirm,the file lists only the rooms that are open to the public now,87 records are gone,4
+2024-05-23,hold,rows-gone,preferred_locations_tms_locations.csv,,87,noise,"they went with records of locations.csv, which another line asks about",87 records are gone,5
+2024-05-23,ask,edits,constituents.csv,beginyear,66,noise,the same records are on the line about displaydate,66 edits that no rule explains,31
+2024-05-23,ask,edits,constituents.csv,endyear,63,noise,the same records are on the line about displaydate,63 edits that no rule explains,32
+2024-05-23,ask,edits,constituents.csv,visualbrowsertimespan,60,noise,the same records are on the line about displaydate,60 edits that no rule explains,33
+2024-05-23,hold,rule,objects.csv,displaydate,25,loss,not found in the new record,Keep only the digits,6
+2024-05-23,ask,rows-gone,alternative_identifiers.csv,,21,confirm,records removed or rewritten,21 records are gone,34
+2024-05-23,ask,rows-gone,constituents_altnames.csv,,21,noise,"they went with records of constituents.csv, which another line asks about",21 records are gone,35
+2024-05-23,ask,rows-gone,constituents.csv,,19,confirm,records removed or rewritten,19 records are gone,36
+2024-05-23,hold,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,7,noise,the dictionary names two columns together as the identifier,7 values of “tmslocationid” are used by more than one record,7
+2024-05-23,ask,emptied,objects.csv,inscription,7,confirm,a real change,7 cells lost their value,37
+2024-05-23,hold,keys-repeated,alternative_identifiers.csv,identifier,3,confirm,one outside identifier for two records,3 values of “identifier” are used by more than one record,8
+2024-05-23,hold,keys-repeated,objects_historical_data.csv,objectid + forwardtext,2,noise,"the rows differ in another column, so these two are not an identifier",2 values of “objectid and forwardtext” are used by more than one record,9
+2024-05-23,hold,links-broken,locations.csv,room,1,loss,they lead nowhere now,1 link points to a record that is not there,12
+2024-05-23,hold,keys-repeated,objects_text_entries.csv,objectid + text,1,noise,"the rows differ in another column, so these two are not an identifier",1 value of “objectid and text” is used by more than one record,10
+2024-05-23,hold,keys-repeated,preferred_locations.csv,locationkey,1,loss,the dictionary calls it the primary key,1 value of “locationkey” is used by more than one record,11
+2024-05-23,ask,rows-gone,objects_historical_data.csv,,1,confirm,records removed or rewritten,1 record is gone,38
+2024-06-01,hold,emptied,objects.csv,locationid,364,noise,a work that left the wall has no public location,364 cells lost their value,0
+2024-06-01,ask,rows-gone,objects_constituents.csv,,81,confirm,records removed or rewritten,81 records are gone,3
+2024-06-01,ask,rows-gone,objects_text_entries.csv,,69,confirm,records removed or rewritten,69 records are gone,4
+2024-06-01,hold,rows-gone,locations.csv,,29,confirm,the file lists only the rooms that are open to the public now,29 records are gone,1
+2024-06-01,hold,rows-gone,preferred_locations_tms_locations.csv,,29,noise,"they went with records of locations.csv, which another line asks about",29 records are gone,2
+2024-06-01,ask,rows-gone,published_images.csv,,3,confirm,records removed or rewritten,3 records are gone,5
+2024-07-06,ask,rule,objects.csv,markings,279,confirm,a real change,"Turn “. ""National Gallery of Art"" verso, black stamped ink” into “, (Lugt 1760b). ""National Gallery of Art"" verso, black stamped ink, (Lugt 1932d)”",1
+2024-07-06,ask,edits,objects.csv,title,226,confirm,a real change,226 edits that no rule explains,2
+2024-07-06,ask,edits,objects.csv,accessionnum,208,confirm,a real change,208 edits that no rule explains,3
+2024-07-06,ask,edits,objects.csv,portfolio,163,confirm,a real change,163 edits that no rule explains,4
+2024-07-06,ask,rows-gone,objects_constituents.csv,,125,confirm,records removed or rewritten,125 records are gone,5
+2024-07-06,ask,rows-gone,objects_text_entries.csv,,97,confirm,records removed or rewritten,97 records are gone,6
+2024-07-06,hold,emptied,objects.csv,locationid,64,noise,a work that left the wall has no public location,64 cells lost their value,0
+2024-07-06,ask,edits,constituents.csv,displaydate,38,confirm,a real change,38 edits that no rule explains,7
+2024-07-06,ask,rows-gone,published_images.csv,,11,confirm,records removed or rewritten,11 records are gone,8
+2024-07-06,ask,emptied,published_images.csv,maxpixels,9,confirm,a pixel limit was lifted,9 cells lost their value,9
+2024-07-06,ask,rows-gone,locations.csv,,6,confirm,the file lists only the rooms that are open to the public now,6 records are gone,10
+2024-07-06,ask,rows-gone,preferred_locations_tms_locations.csv,,6,noise,"they went with records of locations.csv, which another line asks about",6 records are gone,11
+2024-07-06,ask,rows-gone,constituents_altnames.csv,,3,confirm,records removed or rewritten,3 records are gone,12
+2024-07-06,ask,rows-gone,constituents.csv,,2,confirm,records removed or rewritten,2 records are gone,13
+2024-07-06,ask,rows-gone,objects_terms.csv,,2,confirm,records removed or rewritten,2 records are gone,14
+2024-07-06,ask,rows-gone,objects_historical_data.csv,,1,confirm,records removed or rewritten,1 record is gone,15
+2025-03-07,ask,edits,objects.csv,lastdetectedmodification,39262,noise,only the date of the last edit,"39,262 edits that no rule explains",11
+2025-03-07,ask,relocated,objects.csv,portfolio,26377,confirm,a real change,"26,377 values left this column but still stand in the same record",12
+2025-03-07,hold,emptied,objects.csv,portfolio,11452,loss,not found in the new record,"11,452 cells lost their value",0
+2025-03-07,ask,edits,objects.csv,medium,4486,confirm,a real change,"4,486 edits that no rule explains",13
+2025-03-07,ask,edits,objects.csv,title,2858,confirm,a real change,"2,858 edits that no rule explains",14
+2025-03-07,ask,edits,objects.csv,accessionnum + dimensions + inscription,1946,confirm,a real change,"1,946 edits that no rule explains",15
+2025-03-07,ask,rows-gone,objects_dimensions.csv,,1555,confirm,records removed or rewritten,"1,555 records are gone",16
+2025-03-07,ask,edits,objects.csv,displaydate,1465,confirm,a real change,"1,465 edits that no rule explains",17
+2025-03-07,ask,rows-gone,objects_text_entries.csv,,1440,confirm,records removed or rewritten,"1,440 records are gone",18
+2025-03-07,ask,rows-gone,objects_constituents.csv,,1383,confirm,records removed or rewritten,"1,383 records are gone",19
+2025-03-07,ask,edits,objects.csv,beginyear,1332,confirm,a real change,"1,332 edits that no rule explains",20
+2025-03-07,ask,edits,objects.csv,provenancetext,811,confirm,a real change,811 edits that no rule explains,21
+2025-03-07,ask,edits,objects.csv,endyear,797,noise,the same records are on the line about beginyear,797 edits that no rule explains,22
+2025-03-07,ask,edits,objects_dimensions.csv,element,716,confirm,a real change,716 edits that no rule explains,23
+2025-03-07,hold,emptied,published_images.csv,maxpixels,715,confirm,a pixel limit was lifted,715 cells lost their value,1
+2025-03-07,ask,rows-gone,published_images.csv,,700,confirm,records removed or rewritten,700 records are gone,24
+2025-03-07,ask,edits,objects_dimensions.csv,dimension,623,confirm,a real change,623 edits that no rule explains,25
+2025-03-07,ask,edits,objects.csv,visualbrowserclassification,517,confirm,a real change,517 edits that no rule explains,27
+2025-03-07,ask,edits,objects.csv,classification,517,noise,the same records are on the line about visualbrowserclassification,517 edits that no rule explains,26
+2025-03-07,hold,emptied,objects.csv,subclassification,451,loss,not found in the new record,451 cells lost their value,2
+2025-03-07,ask,edits,constituents.csv,displaydate + preferreddisplayname + forwarddisplayname,367,confirm,a real change,367 edits that no rule explains,28
+2025-03-07,ask,edits,published_images.csv,width + height,346,confirm,a real change,346 edits that no rule explains,29
+2025-03-07,ask,edits,objects.csv,visualbrowsertimespan,308,noise,the same records are on the line about beginyear,308 edits that no rule explains,30
+2025-03-07,ask,edits,objects.csv,attributioninverted,246,confirm,a real change,246 edits that no rule explains,31
+2025-03-07,ask,edits,objects.csv,attribution,230,noise,the same records are on the line about attributioninverted,230 edits that no rule explains,32
+2025-03-07,ask,edits,constituents.csv,beginyear,212,noise,the same records are on the line about displaydate and preferreddisplayname and forwarddisplayname,212 edits that no rule explains,33
+2025-03-07,ask,rows-gone,objects_terms.csv,,204,confirm,records removed or rewritten,204 records are gone,34
+2025-03-07,ask,edits,constituents.csv,visualbrowsertimespan,196,noise,the same records are on the line about displaydate and preferreddisplayname and forwarddisplayname,196 edits that no rule explains,35
+2025-03-07,ask,edits,constituents.csv,endyear,177,noise,the same records are on the line about displaydate and preferreddisplayname and forwarddisplayname,177 edits that no rule explains,36
+2025-03-07,ask,edits,objects.csv,portfolio,161,confirm,a real change,161 edits that no rule explains,37
+2025-03-07,hold,links-broken,published_images.csv,depictstmsobjectid,133,loss,they lead nowhere now,133 links point to a record that is not there,3
+2025-03-07,hold,emptied,objects.csv,locationid,117,noise,a work that left the wall has no public location,117 cells lost their value,4
+2025-03-07,hold,rule,objects.csv,portfolio,99,loss,not found in the new record,"Keep what comes before the first “,”",5
+2025-03-07,hold,rows-gone,locations.csv,,71,confirm,the file lists only the rooms that are open to the public now,71 records are gone,6
+2025-03-07,ask,edits,constituents_altnames.csv,displayname,58,confirm,a real change,58 edits that no rule explains,38
+2025-03-07,ask,rows-gone,objects.csv,,56,confirm,records removed or rewritten,56 records are gone,39
+2025-03-07,ask,rows-gone,alternative_identifiers.csv,,41,confirm,records removed or rewritten,41 records are gone,40
+2025-03-07,ask,edits,constituents.csv,nationality,40,confirm,a real change,40 edits that no rule explains,41
+2025-03-07,hold,rows-gone,preferred_locations_tms_locations.csv,,24,noise,"they went with records of locations.csv, which another line asks about",24 records are gone,7
+2025-03-07,ask,rows-gone,object_associations.csv,,21,confirm,records removed or rewritten,21 records are gone,42
+2025-03-07,ask,rows-gone,constituents_altnames.csv,,19,noise,"they went with records of constituents.csv, which another line asks about",19 records are gone,43
+2025-03-07,ask,rows-gone,constituents.csv,,16,confirm,records removed or rewritten,16 records are gone,43
+2025-03-07,ask,emptied,objects.csv,parentid,11,confirm,a real change,11 cells lost their value,44
+2025-03-07,hold,keys-repeated,alternative_identifiers.csv,identifier,9,confirm,one outside identifier for two records,9 values of “identifier” are used by more than one record,8
+2025-03-07,hold,keys-repeated,objects_text_entries.csv,objectid + text,8,noise,"the rows differ in another column, so these two are not an identifier",8 values of “objectid and text” are used by more than one record,9
+2025-03-07,hold,keys-repeated,objects_historical_data.csv,objectid + forwardtext,1,noise,"the rows differ in another column, so these two are not an identifier",1 value of “objectid and forwardtext” is used by more than one record,10
+2025-03-07,ask,rows-gone,media_items.csv,,1,confirm,records removed or rewritten,1 record is gone,45
+2025-03-07,ask,rows-gone,objects_historical_data.csv,,1,confirm,records removed or rewritten,1 record is gone,46
+2025-04-01,ask,edits,objects.csv,lastdetectedmodification,9612,noise,only the date of the last edit,"9,612 edits that no rule explains",5
+2025-04-01,ask,edits,objects.csv,visualbrowserclassification,6615,confirm,a real change,"6,615 edits that no rule explains",7
+2025-04-01,ask,edits,objects.csv,classification,6615,noise,the same records are on the line about visualbrowserclassification,"6,615 edits that no rule explains",6
+2025-04-01,ask,edits,published_images.csv,maxpixels,2694,confirm,a real change,"2,694 edits that no rule explains",8
+2025-04-01,hold,links-broken,published_images.csv,depictstmsobjectid,835,loss,they lead nowhere now,835 links point to a record that is not there,0
+2025-04-01,hold,emptied,published_images.csv,maxpixels,487,confirm,a pixel limit was lifted,487 cells lost their value,1
+2025-04-01,ask,rows-gone,objects_terms.csv,,206,confirm,records removed or rewritten,206 records are gone,9
+2025-04-01,ask,edits,objects.csv,dimensions,178,confirm,a real change,178 edits that no rule explains,10
+2025-04-01,ask,rows-gone,objects_constituents.csv,,53,confirm,records removed or rewritten,53 records are gone,11
+2025-04-01,ask,rows-gone,published_images.csv,,45,confirm,records removed or rewritten,45 records are gone,12
+2025-04-01,hold,emptied,objects.csv,locationid,33,noise,a work that left the wall has no public location,33 cells lost their value,2
+2025-04-01,hold,rows-gone,locations.csv,,23,confirm,the file lists only the rooms that are open to the public now,23 records are gone,3
+2025-04-01,hold,rows-gone,preferred_locations_tms_locations.csv,,23,noise,"they went with records of locations.csv, which another line asks about",23 records are gone,4
+2025-04-01,ask,rows-gone,objects_text_entries.csv,,17,confirm,records removed or rewritten,17 records are gone,13
+2025-04-01,ask,emptied,objects.csv,subclassification,12,confirm,a real change,12 cells lost their value,14
+2025-04-01,ask,rows-gone,objects_dimensions.csv,,11,confirm,records removed or rewritten,11 records are gone,15
+2025-04-01,ask,rows-gone,object_associations.csv,,1,confirm,records removed or rewritten,1 record is gone,16
+2025-04-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,17
+2025-05-01,ask,edits,published_images.csv,maxpixels,33114,confirm,a real change,"33,114 edits that no rule explains",6
+2025-05-01,ask,edits,objects.csv,medium,712,confirm,a real change,712 edits that no rule explains,7
+2025-05-01,hold,links-broken,published_images.csv,depictstmsobjectid,521,loss,they lead nowhere now,521 links point to a record that is not there,0
+2025-05-01,ask,edits,objects.csv,beginyear,295,confirm,a real change,295 edits that no rule explains,8
+2025-05-01,ask,edits,objects_dimensions.csv,element,230,confirm,a real change,230 edits that no rule explains,9
+2025-05-01,hold,emptied,objects.csv,locationid,209,noise,a work that left the wall has no public location,209 cells lost their value,1
+2025-05-01,ask,rows-gone,objects_text_entries.csv,,111,confirm,records removed or rewritten,111 records are gone,10
+2025-05-01,hold,emptied,published_images.csv,maxpixels,64,confirm,a pixel limit was lifted,64 cells lost their value,2
+2025-05-01,hold,rows-gone,locations.csv,,54,confirm,the file lists only the rooms that are open to the public now,54 records are gone,3
+2025-05-01,hold,rows-gone,preferred_locations_tms_locations.csv,,35,noise,"they went with records of locations.csv, which another line asks about",35 records are gone,4
+2025-05-01,ask,rows-gone,objects_terms.csv,,34,confirm,records removed or rewritten,34 records are gone,11
+2025-05-01,ask,rows-gone,objects_dimensions.csv,,22,confirm,records removed or rewritten,22 records are gone,12
+2025-05-01,ask,rows-gone,objects_constituents.csv,,19,confirm,records removed or rewritten,19 records are gone,13
+2025-05-01,ask,rows-gone,published_images.csv,,17,confirm,records removed or rewritten,17 records are gone,14
+2025-05-01,hold,keys-repeated,alternative_identifiers.csv,identifier,1,confirm,one outside identifier for two records,1 value of “identifier” is used by more than one record,5
+2025-06-01,ask,edits,published_images.csv,maxpixels,12916,confirm,a real change,"12,916 edits that no rule explains",2
+2025-06-01,ask,rows-gone,objects_text_entries.csv,,67,confirm,records removed or rewritten,67 records are gone,3
+2025-06-01,ask,rows-gone,objects_constituents.csv,,51,confirm,records removed or rewritten,51 records are gone,4
+2025-06-01,hold,links-broken,published_images.csv,depictstmsobjectid,29,loss,they lead nowhere now,29 links point to a record that is not there,0
+2025-06-01,ask,rows-gone,objects_terms.csv,,25,confirm,records removed or rewritten,25 records are gone,5
+2025-06-01,ask,emptied,published_images.csv,maxpixels,16,confirm,a pixel limit was lifted,16 cells lost their value,6
+2025-06-01,ask,rows-gone,published_images.csv,,13,confirm,records removed or rewritten,13 records are gone,7
+2025-06-01,ask,emptied,objects.csv,locationid,7,noise,a work that left the wall has no public location,7 cells lost their value,8
+2025-06-01,hold,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,6,noise,the dictionary names two columns together as the identifier,6 values of “tmslocationid” are used by more than one record,1
+2025-06-01,ask,rows-gone,alternative_identifiers.csv,,3,confirm,records removed or rewritten,3 records are gone,9
+2025-06-01,ask,rows-gone,constituents_altnames.csv,,2,confirm,records removed or rewritten,2 records are gone,10
+2025-06-01,ask,rows-gone,objects_dimensions.csv,,2,noise,"they went with records of objects.csv, which another line asks about",2 records are gone,11
+2025-06-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,12
+2025-06-01,ask,rows-gone,object_associations.csv,,1,confirm,records removed or rewritten,1 record is gone,13
+2025-06-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,9
+2025-07-01,hold,rows-gone,published_images.csv,,80066,loss,records removed,"80,066 records are gone",0
+2025-07-01,ask,rows-gone,objects_text_entries.csv,,221,confirm,records removed or rewritten,221 records are gone,4
+2025-07-01,ask,edits,objects.csv,visualbrowserclassification,166,confirm,a real change,166 edits that no rule explains,6
+2025-07-01,ask,edits,objects.csv,classification,166,noise,the same records are on the line about visualbrowserclassification,166 edits that no rule explains,5
+2025-07-01,ask,rows-gone,objects_constituents.csv,,52,confirm,records removed or rewritten,52 records are gone,7
+2025-07-01,hold,links-broken,published_images.csv,depictstmsobjectid,43,loss,they lead nowhere now,43 links point to a record that is not there,1
+2025-07-01,hold,rule,objects.csv,medium,36,loss,not found in the new record,Keep what comes before the first space,2
+2025-07-01,hold,emptied,objects.csv,locationid,33,noise,a work that left the wall has no public location,33 cells lost their value,3
+2025-07-01,ask,rows-gone,objects_terms.csv,,14,noise,"they went with records of objects.csv, which another line asks about",14 records are gone,8
+2025-07-01,ask,rows-gone,objects_dimensions.csv,,10,noise,"they went with records of objects.csv, which another line asks about",10 records are gone,8
+2025-07-01,ask,rows-gone,constituents_text_entries.csv,,9,noise,"they went with records of constituents.csv, which another line asks about",9 records are gone,9
+2025-07-01,ask,rows-gone,objects.csv,,5,confirm,records removed or rewritten,5 records are gone,8
+2025-07-01,ask,rows-gone,constituents.csv,,4,confirm,records removed or rewritten,4 records are gone,9
+2025-07-01,ask,rows-gone,constituents_altnames.csv,,4,noise,"they went with records of constituents.csv, which another line asks about",4 records are gone,9
+2025-07-01,ask,rows-gone,object_associations.csv,,4,noise,"they went with records of objects.csv, which another line asks about",4 records are gone,10
+2025-07-01,ask,rows-gone,alternative_identifiers.csv,,2,confirm,records removed or rewritten,2 records are gone,11
+2025-08-01,ask,edits,objects.csv,lastdetectedmodification,10731,noise,only the date of the last edit,"10,731 edits that no rule explains",2
+2025-08-01,hold,links-broken,published_images.csv,depictstmsobjectid,605,loss,they lead nowhere now,605 links point to a record that is not there,0
+2025-08-01,ask,edits,objects.csv,visualbrowserclassification,288,confirm,a real change,288 edits that no rule explains,4
+2025-08-01,ask,edits,objects.csv,classification,288,noise,the same records are on the line about visualbrowserclassification,288 edits that no rule explains,3
+2025-08-01,ask,relocated,objects.csv,subclassification,285,noise,the old value still stands in the same record,285 values left this column but still stand in the same record,5
+2025-08-01,ask,rows-gone,objects_text_entries.csv,,139,confirm,records removed or rewritten,139 records are gone,6
+2025-08-01,ask,rows-gone,objects_constituents.csv,,42,confirm,records removed or rewritten,42 records are gone,7
+2025-08-01,hold,emptied,objects.csv,locationid,31,noise,a work that left the wall has no public location,31 cells lost their value,1
+2025-08-01,ask,rows-gone,published_images.csv,,26,confirm,records removed or rewritten,26 records are gone,8
+2025-08-01,ask,rows-gone,object_associations.csv,,21,confirm,records removed or rewritten,21 records are gone,9
+2025-08-01,ask,rows-gone,objects_terms.csv,,15,confirm,records removed or rewritten,15 records are gone,10
+2025-08-01,ask,emptied,published_images.csv,maxpixels,10,confirm,a pixel limit was lifted,10 cells lost their value,13
+2025-08-01,ask,rows-gone,locations.csv,,10,confirm,the file lists only the rooms that are open to the public now,10 records are gone,11
+2025-08-01,ask,rows-gone,preferred_locations_tms_locations.csv,,10,noise,"they went with records of locations.csv, which another line asks about",10 records are gone,12
+2025-08-01,ask,rows-gone,objects_dimensions.csv,,3,noise,"they went with records of objects.csv, which another line asks about",3 records are gone,14
+2025-08-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,15
+2025-08-01,ask,rows-gone,constituents_altnames.csv,,1,noise,"they went with records of constituents.csv, which another line asks about",1 record is gone,15
+2025-08-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,14
+2025-09-01,ask,rows-gone,objects_text_entries.csv,,213,confirm,records removed or rewritten,213 records are gone,5
+2025-09-01,hold,emptied,objects.csv,locationid,210,noise,a work that left the wall has no public location,210 cells lost their value,0
+2025-09-01,hold,emptied,published_images.csv,maxpixels,191,confirm,a pixel limit was lifted,191 cells lost their value,1
+2025-09-01,ask,rows-gone,objects_constituents.csv,,172,confirm,records removed or rewritten,172 records are gone,6
+2025-09-01,ask,rows-gone,published_images.csv,,118,confirm,records removed or rewritten,118 records are gone,7
+2025-09-01,ask,rows-gone,object_associations.csv,,49,confirm,records removed or rewritten,49 records are gone,8
+2025-09-01,hold,links-broken,published_images.csv,depictstmsobjectid,43,loss,they lead nowhere now,43 links point to a record that is not there,2
+2025-09-01,hold,rows-gone,locations.csv,,24,confirm,the file lists only the rooms that are open to the public now,24 records are gone,3
+2025-09-01,hold,rows-gone,preferred_locations_tms_locations.csv,,22,noise,"they went with records of locations.csv, which another line asks about",22 records are gone,4
+2025-09-01,ask,rows-gone,objects_terms.csv,,12,noise,"they went with records of objects.csv, which another line asks about",12 records are gone,9
+2025-09-01,ask,rows-gone,objects_dimensions.csv,,4,noise,"they went with records of objects.csv, which another line asks about",4 records are gone,10
+2025-09-01,ask,rows-gone,constituents.csv,,2,confirm,records removed or rewritten,2 records are gone,11
+2025-09-01,ask,rows-gone,constituents_altnames.csv,,2,noise,"they went with records of constituents.csv, which another line asks about",2 records are gone,11
+2025-09-01,ask,rows-gone,objects.csv,,2,confirm,records removed or rewritten,2 records are gone,10
+2025-09-01,ask,rows-gone,objects_historical_data.csv,,2,confirm,records removed or rewritten,2 records are gone,12
+2025-09-01,ask,rows-gone,alternative_identifiers.csv,,1,confirm,records removed or rewritten,1 record is gone,13
+2025-10-01,ask,rows-gone,objects_text_entries.csv,,565,confirm,records removed or rewritten,565 records are gone,6
+2025-10-01,ask,rows-gone,objects_constituents.csv,,199,confirm,records removed or rewritten,199 records are gone,7
+2025-10-01,hold,links-broken,published_images.csv,depictstmsobjectid,141,loss,they lead nowhere now,141 links point to a record that is not there,0
+2025-10-01,hold,emptied,objects.csv,locationid,56,noise,a work that left the wall has no public location,56 cells lost their value,1
+2025-10-01,ask,rows-gone,objects_terms.csv,,15,noise,"they went with records of objects.csv, which another line asks about",15 records are gone,8
+2025-10-01,ask,emptied,published_images.csv,maxpixels,11,confirm,a pixel limit was lifted,11 cells lost their value,9
+2025-10-01,ask,rows-gone,alternative_identifiers.csv,,10,confirm,records removed or rewritten,10 records are gone,10
+2025-10-01,ask,rows-gone,objects_dimensions.csv,,10,confirm,records removed or rewritten,10 records are gone,11
+2025-10-01,ask,rows-gone,constituents_altnames.csv,,6,confirm,records removed or rewritten,6 records are gone,12
+2025-10-01,ask,rows-gone,objects.csv,,6,confirm,records removed or rewritten,6 records are gone,10
+2025-10-01,ask,rows-gone,published_images.csv,,6,confirm,records removed or rewritten,6 records are gone,13
+2025-10-01,ask,rows-gone,object_associations.csv,,5,noise,"they went with records of objects.csv, which another line asks about",5 records are gone,14
+2025-10-01,ask,rows-gone,constituents.csv,,3,confirm,records removed or rewritten,3 records are gone,15
+2025-10-01,hold,keys-repeated,objects_historical_data.csv,objectid + forwardtext,2,noise,"the rows differ in another column, so these two are not an identifier",2 values of “objectid and forwardtext” are used by more than one record,2
+2025-10-01,hold,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,1,noise,the dictionary names two columns together as the identifier,1 value of “tmslocationid” is used by more than one record,5
+2025-10-01,hold,keys-repeated,alternative_identifiers.csv,identifier,1,confirm,one outside identifier for two records,1 value of “identifier” is used by more than one record,3
+2025-10-01,hold,keys-repeated,object_associations.csv,childobjectid,1,noise,one work can belong to two others,1 value of “childobjectid” is used by more than one record,4
+2025-10-01,ask,rows-gone,constituents_text_entries.csv,,1,noise,"they went with records of constituents.csv, which another line asks about",1 record is gone,15
+2025-11-01,hold,emptied,objects.csv,locationid,34,noise,a work that left the wall has no public location,34 cells lost their value,0
+2025-11-01,hold,rows-gone,locations.csv,,32,confirm,the file lists only the rooms that are open to the public now,32 records are gone,1
+2025-11-01,hold,rows-gone,preferred_locations_tms_locations.csv,,29,noise,"they went with records of locations.csv, which another line asks about",29 records are gone,2
+2025-11-01,hold,links-broken,published_images.csv,depictstmsobjectid,16,loss,they lead nowhere now,16 links point to a record that is not there,3
+2025-11-01,ask,rows-gone,published_images.csv,,8,confirm,records removed or rewritten,8 records are gone,4
+2025-11-01,ask,rows-gone,objects_dimensions.csv,,4,confirm,records removed or rewritten,4 records are gone,5
+2025-11-01,ask,rows-gone,objects_text_entries.csv,,2,confirm,records removed or rewritten,2 records are gone,6
+2025-12-01,ask,edits,objects.csv,dimensions,628,confirm,a real change,628 edits that no rule explains,3
+2025-12-01,ask,rows-gone,objects_dimensions.csv,,540,confirm,records removed or rewritten,540 records are gone,4
+2025-12-01,hold,emptied,objects.csv,locationid,424,noise,a work that left the wall has no public location,424 cells lost their value,0
+2025-12-01,ask,rows-gone,published_images.csv,,89,confirm,records removed or rewritten,89 records are gone,5
+2025-12-01,ask,rows-gone,objects_constituents.csv,,77,confirm,records removed or rewritten,77 records are gone,6
+2025-12-01,hold,links-broken,published_images.csv,depictstmsobjectid,34,loss,they lead nowhere now,34 links point to a record that is not there,1
+2025-12-01,hold,rows-gone,locations.csv,,31,confirm,the file lists only the rooms that are open to the public now,31 records are gone,2
+2025-12-01,ask,rows-gone,objects_text_entries.csv,,8,confirm,records removed or rewritten,8 records are gone,7
+2026-01-01,hold,links-broken,published_images.csv,depictstmsobjectid,2230,loss,they lead nowhere now,"2,230 links point to a record that is not there",0
+2026-01-01,ask,edits,published_images.csv,created + width + height,662,confirm,a real change,662 edits that no rule explains,3
+2026-01-01,ask,rows-gone,objects_constituents.csv,,84,confirm,records removed or rewritten,84 records are gone,4
+2026-01-01,hold,emptied,published_images.csv,maxpixels,28,confirm,a pixel limit was lifted,28 cells lost their value,1
+2026-01-01,ask,rows-gone,objects_text_entries.csv,,22,confirm,records removed or rewritten,22 records are gone,5
+2026-01-01,hold,emptied,objects.csv,locationid,21,noise,a work that left the wall has no public location,21 cells lost their value,2
+2026-01-01,ask,rows-gone,published_images.csv,,21,confirm,records removed or rewritten,21 records are gone,6
+2026-01-01,ask,rows-gone,objects_terms.csv,,6,noise,"they went with records of objects.csv, which another line asks about",6 records are gone,7
+2026-01-01,ask,rows-gone,objects_dimensions.csv,,2,noise,"they went with records of objects.csv, which another line asks about",2 records are gone,7
+2026-01-01,ask,rows-gone,alternative_identifiers.csv,,1,confirm,records removed or rewritten,1 record is gone,8
+2026-01-01,ask,rows-gone,locations.csv,,1,confirm,the file lists only the rooms that are open to the public now,1 record is gone,9
+2026-01-01,ask,rows-gone,object_associations.csv,,1,noise,"they went with records of objects.csv, which another line asks about",1 record is gone,10
+2026-01-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,8
+2026-02-01,ask,edits,published_images.csv,created + width + height,3006,confirm,a real change,"3,006 edits that no rule explains",3
+2026-02-01,hold,emptied,objects.csv,locationid,297,noise,a work that left the wall has no public location,297 cells lost their value,0
+2026-02-01,hold,rows-gone,locations.csv,,34,confirm,the file lists only the rooms that are open to the public now,34 records are gone,1
+2026-02-01,ask,rows-gone,objects_constituents.csv,,18,confirm,records removed or rewritten,18 records are gone,4
+2026-02-01,ask,rows-gone,objects_text_entries.csv,,11,confirm,records removed or rewritten,11 records are gone,5
+2026-02-01,ask,rows-gone,published_images.csv,,6,confirm,records removed or rewritten,6 records are gone,6
+2026-02-01,ask,rows-gone,alternative_identifiers.csv,,2,confirm,records removed or rewritten,2 records are gone,7
+2026-02-01,hold,keys-repeated,alternative_identifiers.csv,identifier,1,noise,the same number in two different schemes,1 value of “identifier” is used by more than one record,2
+2026-02-01,ask,rows-gone,objects_dimensions.csv,,1,confirm,records removed or rewritten,1 record is gone,8
+2026-03-01,ask,edits,published_images.csv,assistivetext + created,480,confirm,a real change,480 edits that no rule explains,2
+2026-03-01,hold,emptied,objects.csv,locationid,57,noise,a work that left the wall has no public location,57 cells lost their value,0
+2026-03-01,hold,emptied,published_images.csv,maxpixels,35,confirm,a pixel limit was lifted,35 cells lost their value,1
+2026-03-01,ask,rows-gone,objects_text_entries.csv,,34,confirm,records removed or rewritten,34 records are gone,3
+2026-03-01,ask,rows-gone,published_images.csv,,17,confirm,records removed or rewritten,17 records are gone,4
+2026-03-01,ask,rows-gone,objects_constituents.csv,,16,confirm,records removed or rewritten,16 records are gone,5
+2026-03-01,ask,rows-gone,objects_terms.csv,,6,noise,"they went with records of objects.csv, which another line asks about",6 records are gone,6
+2026-03-01,ask,rows-gone,objects_dimensions.csv,,2,noise,"they went with records of objects.csv, which another line asks about",2 records are gone,6
+2026-03-01,ask,rows-gone,alternative_identifiers.csv,,1,confirm,records removed or rewritten,1 record is gone,7
+2026-03-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,7
+2026-04-17,ask,edits,objects.csv,creditline,338,confirm,a real change,338 edits that no rule explains,3
+2026-04-17,ask,rows-gone,objects_text_entries.csv,,164,confirm,records removed or rewritten,164 records are gone,4
+2026-04-17,ask,rows-gone,objects_constituents.csv,,139,confirm,records removed or rewritten,139 records are gone,5
+2026-04-17,ask,rows-gone,objects_terms.csv,,117,confirm,records removed or rewritten,117 records are gone,6
+2026-04-17,ask,edits,constituents.csv,visualbrowsernationality,107,confirm,a real change,107 edits that no rule explains,7
+2026-04-17,hold,links-broken,published_images.csv,depictstmsobjectid,89,loss,they lead nowhere now,89 links point to a record that is not there,0
+2026-04-17,ask,rows-gone,published_images.csv,,58,confirm,records removed or rewritten,58 records are gone,8
+2026-04-17,hold,rows-gone,preferred_locations_tms_locations.csv,,42,loss,records removed,42 records are gone,1
+2026-04-17,ask,rows-gone,objects_dimensions.csv,,29,noise,"they went with records of objects.csv, which another line asks about",29 records are gone,9
+2026-04-17,ask,rows-gone,objects.csv,,14,confirm,records removed or rewritten,14 records are gone,9
+2026-04-17,ask,emptied,objects.csv,locationid,12,noise,a work that left the wall has no public location,12 cells lost their value,10
+2026-04-17,ask,emptied,objects.csv,subclassification,11,confirm,a real change,11 cells lost their value,11
+2026-04-17,ask,rows-gone,constituents.csv,,2,confirm,records removed or rewritten,2 records are gone,12
+2026-04-17,ask,rows-gone,constituents_altnames.csv,,2,noise,"they went with records of constituents.csv, which another line asks about",2 records are gone,12
+2026-04-17,ask,rows-gone,objects_historical_data.csv,,2,confirm,records removed or rewritten,2 records are gone,13
+2026-04-17,hold,keys-repeated,alternative_identifiers.csv,identifier,1,confirm,one outside identifier for two records,1 value of “identifier” is used by more than one record,2
+2026-05-01,hold,rows-gone,published_images.csv,,2403,loss,records removed,"2,403 records are gone",0
+2026-05-01,ask,rows-gone,objects_constituents.csv,,67,confirm,records removed or rewritten,67 records are gone,2
+2026-05-01,ask,emptied,objects.csv,locationid,19,noise,a work that left the wall has no public location,19 cells lost their value,3
+2026-05-01,hold,keys-repeated,object_associations.csv,childobjectid,15,noise,one work can belong to two others,15 values of “childobjectid” are used by more than one record,1
+2026-05-01,ask,rows-gone,objects_text_entries.csv,,8,confirm,records removed or rewritten,8 records are gone,4
+2026-05-01,ask,rows-gone,constituents_altnames.csv,,1,confirm,records removed or rewritten,1 record is gone,5
+2026-06-01,ask,rule,objects.csv,medium,1089,confirm,a real change,Turn “print” into “silver print”,0
+2026-06-01,ask,edits,objects_terms.csv,term,1040,confirm,a real change,"1,040 edits that no rule explains",1
+2026-06-01,ask,edits,objects.csv,classification,315,confirm,a real change,315 edits that no rule explains,2
+2026-06-01,ask,edits,objects.csv,visualbrowserclassification,314,noise,the same records are on the line about classification,314 edits that no rule explains,3
+2026-06-01,ask,rows-gone,objects_constituents.csv,,75,confirm,records removed or rewritten,75 records are gone,4
+2026-06-01,ask,rows-gone,objects_terms.csv,,44,noise,"they went with records of objects.csv, which another line asks about",44 records are gone,5
+2026-06-01,ask,rows-gone,objects_dimensions.csv,,24,noise,"they went with records of objects.csv, which another line asks about",24 records are gone,6
+2026-06-01,ask,rows-gone,published_images.csv,,21,noise,"they went with records of objects.csv, which another line asks about",21 records are gone,5
+2026-06-01,ask,rows-gone,objects_text_entries.csv,,17,confirm,records removed or rewritten,17 records are gone,7
+2026-06-01,ask,emptied,objects.csv,locationid,12,noise,a work that left the wall has no public location,12 cells lost their value,8
+2026-06-01,ask,rows-gone,alternative_identifiers.csv,,11,noise,"they went with records of objects.csv and constituents.csv, which another line asks about",11 records are gone,9
+2026-06-01,ask,rows-gone,objects.csv,,11,confirm,records removed or rewritten,11 records are gone,9
+2026-06-01,ask,rows-gone,constituents_altnames.csv,,3,confirm,records removed or rewritten,3 records are gone,10
+2026-07-01,hold,file-gone,media_relationships.csv,,2983,loss,no longer published,media_relationships.csv is missing from this release,0
+2026-07-01,hold,file-gone,media_items.csv,,2685,loss,no longer published,media_items.csv is missing from this release,1
+2026-07-01,hold,rows-gone,published_images.csv,,1353,loss,records removed,"1,353 records are gone",2
+2026-07-01,ask,rows-gone,objects_constituents.csv,,696,confirm,records removed or rewritten,696 records are gone,5
+2026-07-01,ask,rows-gone,objects_terms.csv,,533,noise,"they went with records of objects.csv, which another line asks about",533 records are gone,6
+2026-07-01,hold,emptied,published_images.csv,maxpixels,255,confirm,a pixel limit was lifted,255 cells lost their value,3
+2026-07-01,ask,rows-gone,objects_dimensions.csv,,236,noise,"they went with records of objects.csv, which another line asks about",236 records are gone,7
+2026-07-01,ask,rows-gone,alternative_identifiers.csv,,122,noise,"they went with records of objects.csv and constituents.csv, which another line asks about",122 records are gone,8
+2026-07-01,ask,rows-gone,objects.csv,,119,confirm,records removed or rewritten,119 records are gone,8
+2026-07-01,hold,emptied,objects.csv,locationid,50,noise,a work that left the wall has no public location,50 cells lost their value,4
+2026-07-01,ask,rows-gone,objects_text_entries.csv,,8,confirm,records removed or rewritten,8 records are gone,9
+2026-07-01,ask,rows-gone,constituents.csv,,4,confirm,records removed or rewritten,4 records are gone,10
+2026-07-01,ask,rows-gone,constituents_altnames.csv,,4,noise,"they went with records of constituents.csv, which another line asks about",4 records are gone,10
+2026-07-01,ask,rows-gone,object_associations.csv,,4,noise,"they went with records of objects.csv, which another line asks about",4 records are gone,11
+2026-08-01,ask,edits,objects.csv,creditline,5101,confirm,a real change,"5,101 edits that no rule explains",2
+2026-08-01,ask,rows-gone,objects_constituents.csv,,106,confirm,records removed or rewritten,106 records are gone,3
+2026-08-01,ask,rows-gone,objects_text_entries.csv,,40,confirm,records removed or rewritten,40 records are gone,4
+2026-08-01,hold,emptied,objects.csv,locationid,31,noise,a work that left the wall has no public location,31 cells lost their value,0
+2026-08-01,ask,emptied,published_images.csv,maxpixels,18,confirm,a pixel limit was lifted,18 cells lost their value,5
+2026-08-01,ask,rule,constituents.csv,nationality,3,confirm,a real change,"Keep what comes before the first “,”",6
+2026-08-01,hold,keys-repeated,alternative_identifiers.csv,identifier,2,confirm,one outside identifier for two records,2 values of “identifier” are used by more than one record,1
+2026-08-01,ask,rows-gone,objects_dimensions.csv,,2,noise,"they went with records of objects.csv, which another line asks about",2 records are gone,7
+2026-08-01,ask,rows-gone,alternative_identifiers.csv,,1,noise,"they went with records of objects.csv and constituents.csv, which another line asks about",1 record is gone,8
+2026-08-01,ask,rows-gone,objects.csv,,1,confirm,records removed or rewritten,1 record is gone,8
+2026-08-01,ask,rows-gone,published_images.csv,,1,confirm,records removed or rewritten,1 record is gone,9
+2026-09-01,ask,rows-gone,objects_constituents.csv,,508,confirm,records removed or rewritten,508 records are gone,2
+2026-09-01,ask,edits,objects.csv,beginyear,490,confirm,a real change,490 edits that no rule explains,3
+2026-09-01,hold,rule,objects.csv,displaydate,425,loss,not found in the new record,Keep what comes after the last space,0
+2026-09-01,ask,rule,objects.csv,displaydate,207,confirm,a real change,Remove “started ”,4
+2026-09-01,hold,emptied,objects.csv,locationid,44,noise,a work that left the wall has no public location,44 cells lost their value,1
+2026-09-01,ask,emptied,published_images.csv,maxpixels,6,confirm,a pixel limit was lifted,6 cells lost their value,5
+2026-09-01,ask,rows-gone,objects_text_entries.csv,,4,confirm,records removed or rewritten,4 records are gone,6
+2026-10-01,ask,edits,objects.csv,lastdetectedmodification,12400,noise,only the date of the last edit,"12,400 edits that no rule explains",6
+2026-10-01,ask,edits,published_images.csv,openaccess,444,confirm,a real change,444 edits that no rule explains,7
+2026-10-01,hold,emptied,published_images.csv,maxpixels,439,confirm,a pixel limit was lifted,439 cells lost their value,0
+2026-10-01,hold,emptied,objects.csv,locationid,331,noise,a work that left the wall has no public location,331 cells lost their value,1
+2026-10-01,ask,edits,objects.csv,medium,174,confirm,a real change,174 edits that no rule explains,8
+2026-10-01,hold,rows-gone,locations.csv,,42,confirm,the file lists only the rooms that are open to the public now,42 records are gone,2
+2026-10-01,ask,rows-gone,objects_text_entries.csv,,38,confirm,records removed or rewritten,38 records are gone,9
+2026-10-01,hold,rows-gone,preferred_locations_tms_locations.csv,,22,noise,"they went with records of locations.csv, which another line asks about",22 records are gone,3
+2026-10-01,hold,keys-repeated,object_associations.csv,childobjectid,21,noise,one work can belong to two others,21 values of “childobjectid” are used by more than one record,4
+2026-10-01,ask,rows-gone,objects_constituents.csv,,6,confirm,records removed or rewritten,6 records are gone,10
+2026-10-01,hold,keys-repeated,alternative_identifiers.csv,identifier,3,confirm,one outside identifier for two records,3 values of “identifier” are used by more than one record,5
+2026-10-01,ask,rows-gone,constituents_altnames.csv,,2,noise,"they went with records of constituents.csv, which another line asks about",2 records are gone,11
+2026-10-01,ask,rows-gone,published_images.csv,,2,confirm,records removed or rewritten,2 records are gone,12
+2026-10-01,ask,rows-gone,alternative_identifiers.csv,,1,noise,"they went with records of objects.csv and constituents.csv, which another line asks about",1 record is gone,13
+2026-10-01,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,11
+2026-11-03,ask,edits,objects.csv,title + accessionnum,367,confirm,a real change,367 edits that no rule explains,1
+2026-11-03,ask,rows-gone,objects_constituents.csv,,201,confirm,records removed or rewritten,201 records are gone,2
+2026-11-03,ask,rows-gone,objects_text_entries.csv,,67,confirm,records removed or rewritten,67 records are gone,3
+2026-11-03,ask,rows-gone,objects_terms.csv,,57,noise,"they went with records of objects.csv, which another line asks about",57 records are gone,4
+2026-11-03,ask,rows-gone,objects_dimensions.csv,,54,noise,"they went with records of objects.csv, which another line asks about",54 records are gone,4
+2026-11-03,hold,emptied,objects.csv,locationid,28,noise,a work that left the wall has no public location,28 cells lost their value,0
+2026-11-03,ask,rows-gone,objects.csv,,28,confirm,records removed or rewritten,28 records are gone,4
+2026-11-03,ask,rows-gone,alternative_identifiers.csv,,19,noise,"they went with records of objects.csv and constituents.csv, which another line asks about",19 records are gone,5
+2026-11-03,ask,rows-gone,object_associations.csv,,17,noise,"they went with records of objects.csv, which another line asks about",17 records are gone,6
+2026-11-03,ask,rows-gone,published_images.csv,,15,confirm,records removed or rewritten,15 records are gone,7
+2026-11-03,ask,rows-gone,constituents.csv,,1,confirm,records removed or rewritten,1 record is gone,8
+2026-11-03,ask,rows-gone,constituents_altnames.csv,,1,noise,"they went with records of constituents.csv, which another line asks about",1 record is gone,8
+2026-12-01,ask,edits,objects_dimensions.csv,element,625,confirm,a real change,625 edits that no rule explains,4
+2026-12-01,ask,edits,objects_dimensions.csv,dimension,414,noise,the same records are on the line about element,414 edits that no rule explains,5
+2026-12-01,ask,edits,objects.csv,medium,404,confirm,a real change,404 edits that no rule explains,6
+2026-12-01,ask,edits,objects.csv,dimensions,320,noise,the same records are on the line about medium,320 edits that no rule explains,7
+2026-12-01,ask,edits,objects.csv,title,265,noise,the same records are on the line about medium,265 edits that no rule explains,8
+2026-12-01,ask,edits,objects.csv,visualbrowserclassification,187,noise,the same records are on the line about medium,187 edits that no rule explains,10
+2026-12-01,ask,edits,objects.csv,classification,187,noise,the same records are on the line about medium,187 edits that no rule explains,9
+2026-12-01,ask,rows-gone,objects_dimensions.csv,,137,confirm,records removed or rewritten,137 records are gone,11
+2026-12-01,hold,emptied,objects.csv,locationid,50,noise,a work that left the wall has no public location,50 cells lost their value,0
+2026-12-01,ask,rows-gone,objects_constituents.csv,,40,confirm,records removed or rewritten,40 records are gone,12
+2026-12-01,ask,rows-gone,objects_terms.csv,,22,noise,"they went with records of objects.csv, which another line asks about",22 records are gone,13
+2026-12-01,ask,counter,published_images.csv,modified,17,noise,only the date of the last edit,“modified” went backwards in 17 records,14
+2026-12-01,ask,rows-gone,alternative_identifiers.csv,,4,noise,"they went with records of objects.csv and constituents.csv, which another line asks about",4 records are gone,15
+2026-12-01,ask,rows-gone,object_associations.csv,,4,noise,"they went with records of objects.csv, which another line asks about",4 records are gone,16
+2026-12-01,ask,rows-gone,objects.csv,,4,confirm,records removed or rewritten,4 records are gone,15
+2026-12-01,ask,rows-gone,published_images.csv,,4,noise,"they went with records of objects.csv, which another line asks about",4 records are gone,17
+2026-12-01,ask,rows-gone,objects_text_entries.csv,,3,confirm,records removed or rewritten,3 records are gone,18
+2026-12-01,hold,links-broken,locations.csv,room,2,loss,they lead nowhere now,2 links point to a record that is not there,2
+2026-12-01,hold,keys-repeated,alternative_identifiers.csv,identifier,2,confirm,one outside identifier for two records,2 values of “identifier” are used by more than one record,1
+2026-12-01,hold,keys-repeated,preferred_locations_tms_locations.csv,tmslocationid,1,noise,the dictionary names two columns together as the identifier,1 value of “tmslocationid” is used by more than one record,3
+2026-12-01,ask,rows-gone,constituents_altnames.csv,,1,confirm,records removed or rewritten,1 record is gone,19

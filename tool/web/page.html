@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keep the Fix</title>
+<meta name="description" content="Compares the release of a dataset you published last with the one you are about to publish, and says what to keep, what to hold and what only you can decide.">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M7 21C10 24 13 28 15 33C19 22 25 13 34 6' fill='none' stroke='%231b4da0' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+/*STYLE*/
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="pencil" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="1.8" result="line"/><feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.15" result="gaps"/><feComposite in="line" in2="gaps" operator="in"/></filter></svg>
+<header class="top"><a class="name" href="#2026-04-07">Keep the Fix</a><nav><a href="#yours">Check your own files</a><a href="https://github.com/Kapersky1337/keep-the-fix">Source code</a></nav></header>
+<main>
+  <h1>The Whitney Museum has published its collection <span id="total"></span> times. <em><span id="holds"></span> of those releases lost something.</em></h1>
+  <p class="intro">Keep the Fix compares each release with the one before it and writes a note for the person who has to approve it: what to keep, what to hold, and what only someone who knows the records can decide. Pick a release. Your browser fetches the museum’s own files and checks them again while you read.</p>
+  <div id="strip" role="slider" tabindex="0" aria-label="Release" aria-valuemin="1" aria-valuemax="366"><svg id="pin" viewBox="0 0 16 24" aria-hidden="true"><path d="M8 22C7.6 16 8.4 9 8 3M3.5 8.5C5 6.500 6.500 5 8 3C9.500 5 11 6.500 12.500 8"/></svg></div>
+  <div id="years" aria-hidden="true"></div>
+  <p id="legend"></p>
+  <section id="note">
+    <div class="head"><h2 id="date"></h2><div class="step"><button type="button" id="previous">Previous one with a mark</button><button type="button" id="next">Next</button></div></div>
+    <p id="lead"></p>
+    <p id="status" role="status"></p>
+    <div id="lines"></div>
+    <div id="finish" hidden><div><p id="count"></p><label><span>Decided by</span><input type="text" id="who" autocomplete="name" placeholder="Your name"></label><button type="button" id="write">Write the release</button></div><p id="written" role="status"></p></div>
+  </section>
+  <section id="yours">
+    <h2>Check two releases of your own</h2>
+    <p>Choose the CSV files you published last and the ones you are about to publish. They are read in this browser and sent nowhere.</p>
+    <div class="files">
+      <label id="before"><input type="file" accept=".csv,.tsv" multiple><strong>The last release</strong><span class="chosen">Choose files or drop them here</span></label>
+      <label id="after"><input type="file" accept=".csv,.tsv" multiple><strong>The new release</strong><span class="chosen">Choose files or drop them here</span></label>
+    </div>
+  </section>
+  <footer><p>Collection data: Whitney Museum of American Art, open access, CC0. The museum was not involved in this page. The files show what changed and cannot say why.</p><p>Made by Zeel Patel for the NeuraViz AI Challenge 2026–27.</p></footer>
+</main>
+<script type="application/json" id="history">/*HISTORY*/</script>
+<script type="text/plain" id="worker">/*WORKER*/</script>
+<script>/*PAGE*/</script>
+</body>
+</html>

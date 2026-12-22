@@ -1,0 +1,10 @@
+release,kind,file,columns,lost,back,when
+2025-01-07,rule,Artworks.csv,Date,92,0,
+2025-03-04,emptied,Artworks.csv,ArtistBio,659,0,
+2025-03-04,emptied,Artworks.csv,OnView,137,2,2026-04-07: 1; 2026-10-06: 1
+2025-07-01,emptied,Artworks.csv,URL,123,0,
+2026-05-05,rule,Artworks.csv,Date,93,0,
+2026-06-02,rule,Artworks.csv,Date,103,0,
+2026-07-07,rule,Artworks.csv,Date,197,0,
+2026-08-04,emptied,Artworks.csv,Depth (cm),40,0,
+2026-08-04,rule,Artworks.csv,Date,36,0,

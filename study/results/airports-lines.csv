@@ -1,0 +1,653 @@
+release,verdict,kind,file,columns,count,label,reason,line on the note
+2022-01-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name,820,noise,a normal month for these columns,820 edits that no rule explains
+2022-01-01,hold,numbers,airports.csv,latitude_deg,110,noise,the same value to one part in a million,110 numbers lost decimals
+2022-01-01,hold,numbers,airports.csv,longitude_deg,107,noise,the same value to one part in a million,107 numbers lost decimals
+2022-01-01,hold,emptied,airports.csv,gps_code,58,noise,the old value still stands in the same record,58 cells lost their value
+2022-01-01,hold,emptied,airports.csv,local_code,37,noise,a normal month for local_code,37 cells lost their value
+2022-01-01,ask,edits,airport-frequencies.csv,airport_ident,31,noise,it follows airports.csv,31 edits that no rule explains
+2022-01-01,ask,rows-gone,airports.csv,,9,confirm,records removed,9 records are gone
+2022-01-01,ask,emptied,airports.csv,iata_code,8,noise,the old value still stands in the same record,8 cells lost their value
+2022-01-01,ask,emptied,runways.csv,he_ident,6,noise,a normal month for he_ident,6 cells lost their value
+2022-01-01,ask,rows-gone,airport-frequencies.csv,,5,confirm,records removed,5 records are gone
+2022-01-01,ask,rows-gone,runways.csv,,3,confirm,records removed,3 records are gone
+2022-01-01,ask,rows-gone,navaids.csv,,2,confirm,records removed,2 records are gone
+2022-01-01,ask,rows-gone,regions.csv,,1,confirm,records removed,1 record is gone
+2022-02-01,ask,edits,airports.csv,latitude_deg + longitude_deg + name,1186,noise,a normal month for these columns,"1,186 edits that no rule explains"
+2022-02-01,hold,numbers,airports.csv,longitude_deg,128,noise,the same value to one part in a million,128 numbers lost decimals
+2022-02-01,hold,numbers,airports.csv,latitude_deg,126,noise,the same value to one part in a million,126 numbers lost decimals
+2022-02-01,hold,rows-gone,regions.csv,,61,loss,records removed,61 records are gone
+2022-02-01,hold,emptied,airports.csv,gps_code,28,noise,the old value still stands in the same record,28 cells lost their value
+2022-02-01,hold,emptied,airports.csv,local_code,22,noise,the old value still stands in the same record,22 cells lost their value
+2022-02-01,ask,emptied,airports.csv,iata_code,6,noise,a normal month for iata_code,6 cells lost their value
+2022-02-01,ask,rows-gone,airports.csv,,3,confirm,records removed,3 records are gone
+2022-02-01,ask,rows-gone,runways.csv,,1,confirm,records removed,1 record is gone
+2022-03-01,ask,edits,runways.csv,le_latitude_deg + le_longitude_deg + he_latitude_deg + he_longitude_deg,59073,noise,the same value to one part in a million,"59,073 edits that no rule explains"
+2022-03-01,ask,edits,airports.csv,latitude_deg + longitude_deg + name,736,noise,a normal month for these columns,736 edits that no rule explains
+2022-03-01,hold,numbers,airports.csv,longitude_deg,110,noise,the same value to one part in a million,110 numbers lost decimals
+2022-03-01,hold,numbers,airports.csv,latitude_deg,106,noise,the same value to one part in a million,106 numbers lost decimals
+2022-03-01,ask,edits,airport-frequencies.csv,description + frequency_mhz,86,confirm,a real change,86 edits that no rule explains
+2022-03-01,hold,emptied,airports.csv,gps_code,47,noise,the old value still stands in the same record,47 cells lost their value
+2022-03-01,hold,emptied,airports.csv,local_code,39,noise,a normal month for local_code,39 cells lost their value
+2022-03-01,ask,rows-gone,airports.csv,,6,confirm,records removed,6 records are gone
+2022-03-01,ask,rows-gone,airport-frequencies.csv,,3,confirm,records removed,3 records are gone
+2022-03-01,ask,rows-gone,regions.csv,,1,confirm,records removed,1 record is gone
+2022-04-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name + municipality,977,noise,a normal month for these columns,977 edits that no rule explains
+2022-04-01,hold,numbers,airports.csv,latitude_deg,215,noise,the same value to one part in a million,215 numbers lost decimals
+2022-04-01,hold,numbers,airports.csv,longitude_deg,206,noise,the same value to one part in a million,206 numbers lost decimals
+2022-04-01,ask,edits,airports.csv,iso_region,198,confirm,a real change,198 edits that no rule explains
+2022-04-01,ask,edits,regions.csv,wikipedia_link,81,confirm,a real change,81 edits that no rule explains
+2022-04-01,ask,edits,airports.csv,continent,76,confirm,a real change,76 edits that no rule explains
+2022-04-01,hold,emptied,airports.csv,gps_code,62,noise,the old value still stands in the same record,62 cells lost their value
+2022-04-01,hold,emptied,airports.csv,local_code,39,noise,the old value still stands in the same record,39 cells lost their value
+2022-04-01,ask,rows-gone,regions.csv,,16,confirm,records removed,16 records are gone
+2022-04-01,ask,emptied,airports.csv,iata_code,7,noise,the old value still stands in the same record,7 cells lost their value
+2022-04-01,ask,rows-gone,airports.csv,,2,confirm,records removed,2 records are gone
+2022-04-01,ask,rows-gone,airport-frequencies.csv,,1,confirm,records removed,1 record is gone
+2022-04-01,ask,rows-gone,runways.csv,,1,confirm,records removed,1 record is gone
+2022-05-01,ask,edits,airports.csv,longitude_deg + latitude_deg,263,noise,a normal month for these columns,263 edits that no rule explains
+2022-05-01,ask,edits,regions.csv,name + wikipedia_link,232,confirm,a real change,232 edits that no rule explains
+2022-05-01,ask,edits,airports.csv,iso_region,82,confirm,a real change,82 edits that no rule explains
+2022-05-01,ask,rule,regions.csv,wikipedia_link,73,noise,the old value still stands in the same record,Put “_province” at the end
+2022-05-01,hold,emptied,airports.csv,gps_code,47,noise,a normal month for gps_code,47 cells lost their value
+2022-05-01,ask,rule,regions.csv,wikipedia_link,31,noise,the old value still stands in the same record,Put “_Province” at the end
+2022-05-01,hold,rule,airports.csv,latitude_deg,22,noise,the same value to one part in a million,Keep only the first 9 characters
+2022-05-01,hold,emptied,airports.csv,local_code,20,noise,the old value still stands in the same record,20 cells lost their value
+2022-05-01,ask,rows-gone,regions.csv,,8,confirm,records removed,8 records are gone
+2022-05-01,ask,rows-gone,runways.csv,,3,confirm,records removed,3 records are gone
+2022-05-01,ask,rows-gone,airports.csv,,1,confirm,records removed,1 record is gone
+2022-06-01,ask,edits,airports.csv,longitude_deg + latitude_deg,259,noise,a normal month for these columns,259 edits that no rule explains
+2022-06-01,ask,edits,regions.csv,name + wikipedia_link,85,confirm,a real change,85 edits that no rule explains
+2022-06-01,hold,emptied,airports.csv,gps_code,37,noise,the old value still stands in the same record,37 cells lost their value
+2022-06-01,hold,rule,airports.csv,latitude_deg,19,noise,the same value to one part in a million,Keep only the first 9 characters
+2022-06-01,ask,emptied,airports.csv,local_code,13,noise,the old value still stands in the same record,13 cells lost their value
+2022-06-01,ask,rows-gone,regions.csv,,11,confirm,records removed,11 records are gone
+2022-06-01,ask,rows-gone,airports.csv,,3,confirm,records removed,3 records are gone
+2022-06-01,ask,rows-gone,airport-frequencies.csv,,1,confirm,records removed,1 record is gone
+2022-06-01,ask,rows-gone,runways.csv,,1,noise,"they went with their airports, which another line asks about",1 record is gone
+2022-07-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name,439,noise,a normal month for these columns,439 edits that no rule explains
+2022-07-01,hold,numbers,airports.csv,latitude_deg,174,noise,the same value to one part in a million,174 numbers lost decimals
+2022-07-01,hold,numbers,airports.csv,longitude_deg,172,noise,the same value to one part in a million,172 numbers lost decimals
+2022-07-01,ask,edits,airports.csv,type,143,noise,a normal month for type,143 edits that no rule explains
+2022-07-01,hold,emptied,airports.csv,gps_code,40,noise,the old value still stands in the same record,40 cells lost their value
+2022-07-01,hold,emptied,airports.csv,local_code,28,noise,the old value still stands in the same record,28 cells lost their value
+2022-07-01,hold,rule,runways.csv,he_longitude_deg,16,noise,the same value to one part in a million,Keep only the first 10 characters
+2022-07-01,hold,rule,runways.csv,le_latitude_deg,12,noise,the same value to one part in a million,Keep only the first 9 characters
+2022-07-01,ask,rows-gone,regions.csv,,12,confirm,records removed,12 records are gone
+2022-07-01,ask,emptied,airports.csv,iata_code,5,noise,a normal month for iata_code,5 cells lost their value
+2022-08-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name,489,noise,a normal month for these columns,489 edits that no rule explains
+2022-08-01,hold,numbers,airports.csv,latitude_deg,115,noise,the same value to one part in a million,115 numbers lost decimals
+2022-08-01,hold,numbers,airports.csv,longitude_deg,109,noise,the same value to one part in a million,109 numbers lost decimals
+2022-08-01,hold,emptied,airports.csv,gps_code,86,noise,the old value still stands in the same record,86 cells lost their value
+2022-08-01,hold,emptied,airports.csv,local_code,35,noise,the old value still stands in the same record,35 cells lost their value
+2022-08-01,ask,emptied,airports.csv,iata_code,5,noise,a normal month for iata_code,5 cells lost their value
+2022-09-01,ask,file-new,airport-comments.csv,,15170,confirm,a real change,airport-comments.csv is new in this release
+2022-09-01,ask,edits,airports.csv,longitude_deg + latitude_deg + municipality + name,1135,confirm,a real change,"1,135 edits that no rule explains"
+2022-09-01,hold,numbers,airports.csv,latitude_deg,161,noise,the same value to one part in a million,161 numbers lost decimals
+2022-09-01,hold,numbers,airports.csv,longitude_deg,156,noise,the same value to one part in a million,156 numbers lost decimals
+2022-09-01,ask,edits,airports.csv,type,94,noise,a normal month for type,94 edits that no rule explains
+2022-09-01,hold,emptied,airports.csv,gps_code,56,noise,the old value still stands in the same record,56 cells lost their value
+2022-09-01,hold,emptied,airports.csv,local_code,45,noise,the old value still stands in the same record,45 cells lost their value
+2022-09-01,ask,emptied,airports.csv,iata_code,11,noise,a normal month for iata_code,11 cells lost their value
+2022-09-01,ask,emptied,airports.csv,keywords,9,noise,a normal month for keywords,9 cells lost their value
+2022-09-01,ask,rows-gone,airports.csv,,1,confirm,records removed,1 record is gone
+2022-10-01,ask,edits,airports.csv,latitude_deg + longitude_deg + name + municipality,1128,confirm,a real change,"1,128 edits that no rule explains"
+2022-10-01,hold,rows-gone,airport-comments.csv,,278,loss,records removed,278 records are gone
+2022-10-01,ask,edits,airports.csv,iso_region,205,confirm,a real change,205 edits that no rule explains
+2022-10-01,hold,numbers,airports.csv,longitude_deg,152,noise,the same value to one part in a million,152 numbers lost decimals
+2022-10-01,hold,numbers,airports.csv,latitude_deg,147,noise,the same value to one part in a million,147 numbers lost decimals
+2022-10-01,hold,rule,airports.csv,municipality,53,loss,not found anywhere in the new record,"Keep what comes before the first “,”, then keep what comes before the first “-”"
+2022-10-01,hold,emptied,airports.csv,gps_code,44,noise,the old value still stands in the same record,44 cells lost their value
+2022-10-01,hold,rows-gone,regions.csv,,43,loss,records removed,43 records are gone
+2022-10-01,hold,emptied,airports.csv,local_code,24,noise,the old value still stands in the same record,24 cells lost their value
+2022-10-01,ask,emptied,airports.csv,iata_code,14,noise,a normal month for iata_code,14 cells lost their value
+2022-10-01,ask,rows-gone,airports.csv,,1,confirm,records removed,1 record is gone
+2022-10-01,ask,rows-gone,runways.csv,,1,confirm,records removed,1 record is gone
+2022-11-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name,955,noise,a normal month for these columns,955 edits that no rule explains
+2022-11-01,ask,edits,airports.csv,iso_region,578,confirm,a real change,578 edits that no rule explains
+2022-11-01,ask,edits,regions.csv,name + wikipedia_link + keywords,434,confirm,a real change,434 edits that no rule explains
+2022-11-01,hold,numbers,airports.csv,latitude_deg,153,noise,the same value to one part in a million,153 numbers lost decimals
+2022-11-01,hold,numbers,airports.csv,longitude_deg,147,noise,the same value to one part in a million,147 numbers lost decimals
+2022-11-01,ask,edits,airports.csv,municipality,138,noise,a normal month for municipality,138 edits that no rule explains
+2022-11-01,ask,edits,airports.csv,type,97,noise,a normal month for type,97 edits that no rule explains
+2022-11-01,hold,emptied,airports.csv,gps_code,84,noise,the old value still stands in the same record,84 cells lost their value
+2022-11-01,hold,emptied,airports.csv,iata_code,74,loss,not found anywhere in the new record,74 cells lost their value
+2022-11-01,hold,rows-gone,regions.csv,,58,loss,records removed,58 records are gone
+2022-11-01,hold,emptied,airports.csv,local_code,53,noise,the old value still stands in the same record,53 cells lost their value
+2022-11-01,hold,rule,airports.csv,municipality,41,loss,not found anywhere in the new record,Keep what comes before the first “-”
+2022-11-01,ask,rows-gone,airports.csv,,15,confirm,records removed,15 records are gone
+2022-11-01,ask,rows-gone,runways.csv,,5,confirm,records removed,5 records are gone
+2022-11-01,ask,rows-gone,navaids.csv,,1,confirm,records removed,1 record is gone
+2022-12-01,hold,emptied,airports.csv,gps_code,2142,noise,the old value still stands in the same record,"2,142 cells lost their value"
+2022-12-01,ask,edits,airports.csv,keywords + longitude_deg + latitude_deg + name,1841,confirm,a real change,"1,841 edits that no rule explains"
+2022-12-01,hold,emptied,airports.csv,local_code,998,noise,the old value still stands in the same record,998 cells lost their value
+2022-12-01,hold,numbers,airports.csv,longitude_deg,933,noise,the same value to one part in a million,933 numbers lost decimals
+2022-12-01,hold,numbers,airports.csv,latitude_deg,927,noise,the same value to one part in a million,927 numbers lost decimals
+2022-12-01,hold,emptied,airports.csv,iata_code,301,noise,the old value still stands in the same record,301 cells lost their value
+2022-12-01,ask,edits,airports.csv,municipality,258,confirm,a real change,258 edits that no rule explains
+2022-12-01,ask,edits,airports.csv,iso_region,210,confirm,a real change,210 edits that no rule explains
+2022-12-01,ask,edits,airports.csv,type,153,noise,a normal month for type,153 edits that no rule explains
+2022-12-01,hold,rule,airports.csv,municipality,97,loss,not found anywhere in the new record,"Keep what comes before the first “,”"
+2022-12-01,ask,rows-gone,airports.csv,,27,confirm,records removed,27 records are gone
+2022-12-01,ask,rows-gone,runways.csv,,14,confirm,records removed,14 records are gone
+2022-12-01,ask,rows-gone,airport-comments.csv,,11,confirm,records removed,11 records are gone
+2022-12-01,ask,rows-gone,airport-frequencies.csv,,6,noise,"they went with their airports, which another line asks about",6 records are gone
+2023-01-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name + municipality,1241,noise,a normal month for these columns,"1,241 edits that no rule explains"
+2023-01-01,ask,edits,airports.csv,iso_region,258,confirm,a real change,258 edits that no rule explains
+2023-01-01,hold,numbers,airports.csv,latitude_deg,159,noise,the same value to one part in a million,159 numbers lost decimals
+2023-01-01,hold,numbers,airports.csv,longitude_deg,154,noise,the same value to one part in a million,154 numbers lost decimals
+2023-01-01,ask,edits,airports.csv,type,119,noise,a normal month for type,119 edits that no rule explains
+2023-01-01,hold,emptied,airports.csv,gps_code,109,noise,the old value still stands in the same record,109 cells lost their value
+2023-01-01,hold,emptied,airports.csv,local_code,49,noise,the old value still stands in the same record,49 cells lost their value
+2023-01-01,ask,emptied,airports.csv,keywords,11,noise,a normal month for keywords,11 cells lost their value
+2023-01-01,ask,emptied,airports.csv,iata_code,6,noise,a normal month for iata_code,6 cells lost their value
+2023-01-01,ask,rows-gone,airports.csv,,2,confirm,records removed,2 records are gone
+2023-01-01,ask,rows-gone,runways.csv,,1,noise,"they went with their airports, which another line asks about",1 record is gone
+2023-02-01,ask,edits,airports.csv,longitude_deg + latitude_deg,200,noise,a normal month for these columns,200 edits that no rule explains
+2023-02-01,hold,emptied,airports.csv,gps_code,48,noise,the old value still stands in the same record,48 cells lost their value
+2023-02-01,hold,emptied,airports.csv,local_code,27,noise,the old value still stands in the same record,27 cells lost their value
+2023-02-01,ask,rows-gone,airport-frequencies.csv,,1,confirm,records removed,1 record is gone
+2023-03-01,ask,edits,airports.csv,longitude_deg,84,noise,a normal month for longitude_deg,84 edits that no rule explains
+2023-03-01,hold,emptied,airports.csv,gps_code,35,noise,the old value still stands in the same record,35 cells lost their value
+2023-03-01,ask,rows-gone,airport-comments.csv,,33,confirm,records removed,33 records are gone
+2023-03-01,hold,emptied,airports.csv,local_code,24,noise,the old value still stands in the same record,24 cells lost their value
+2023-03-01,hold,rule,airports.csv,latitude_deg,20,noise,the same value to one part in a million,Keep only the first 9 characters
+2023-03-01,ask,emptied,airport-comments.csv,memberNickname,10,confirm,a real change,10 cells lost their value
+2023-03-01,ask,emptied,runways.csv,length_ft,9,noise,a normal month for length_ft,9 cells lost their value
+2023-03-01,ask,emptied,runways.csv,le_longitude_deg,9,noise,a normal month for le_longitude_deg,9 cells lost their value
+2023-03-01,ask,emptied,runways.csv,le_latitude_deg,9,noise,a normal month for le_latitude_deg,9 cells lost their value
+2023-03-01,ask,emptied,runways.csv,he_longitude_deg,9,noise,a normal month for he_longitude_deg,9 cells lost their value
+2023-03-01,ask,emptied,runways.csv,he_latitude_deg,9,noise,a normal month for he_latitude_deg,9 cells lost their value
+2023-03-01,ask,emptied,runways.csv,width_ft,8,noise,a normal month for width_ft,8 cells lost their value
+2023-03-01,ask,emptied,runways.csv,surface,8,noise,a normal month for surface,8 cells lost their value
+2023-03-01,ask,emptied,runways.csv,le_heading_degT,8,noise,a normal month for le_heading_degT,8 cells lost their value
+2023-03-01,ask,emptied,runways.csv,le_elevation_ft,8,noise,a normal month for le_elevation_ft,8 cells lost their value
+2023-03-01,ask,emptied,runways.csv,he_heading_degT,8,noise,a normal month for he_heading_degT,8 cells lost their value
+2023-03-01,ask,emptied,runways.csv,he_elevation_ft,8,noise,a normal month for he_elevation_ft,8 cells lost their value
+2023-03-01,ask,emptied,runways.csv,le_displaced_threshold_ft,5,noise,a normal month for le_displaced_threshold_ft,5 cells lost their value
+2023-03-01,ask,emptied,airports.csv,iata_code,5,noise,a normal month for iata_code,5 cells lost their value
+2023-03-01,ask,rows-gone,airport-frequencies.csv,,3,confirm,records removed,3 records are gone
+2023-03-01,ask,rows-gone,airports.csv,,1,confirm,records removed,1 record is gone
+2023-04-01,hold,numbers,airports.csv,longitude_deg,169,noise,the same value to one part in a million,169 numbers lost decimals
+2023-04-01,hold,numbers,airports.csv,latitude_deg,167,noise,the same value to one part in a million,167 numbers lost decimals
+2023-04-01,ask,edits,airports.csv,type,92,noise,a normal month for type,92 edits that no rule explains
+2023-04-01,ask,edits,airports.csv,continent,82,confirm,a real change,82 edits that no rule explains
+2023-04-01,hold,emptied,airports.csv,gps_code,39,noise,the old value still stands in the same record,39 cells lost their value
+2023-04-01,hold,emptied,airports.csv,local_code,22,noise,the old value still stands in the same record,22 cells lost their value
+2023-04-01,ask,emptied,airports.csv,elevation_ft,11,noise,a normal month for elevation_ft,11 cells lost their value
+2023-04-01,ask,emptied,airports.csv,keywords,9,noise,a normal month for keywords,9 cells lost their value
+2023-04-01,ask,emptied,runways.csv,le_longitude_deg,8,noise,a normal month for le_longitude_deg,8 cells lost their value
+2023-04-01,ask,emptied,runways.csv,le_latitude_deg,8,noise,a normal month for le_latitude_deg,8 cells lost their value
+2023-04-01,ask,emptied,runways.csv,he_longitude_deg,8,noise,a normal month for he_longitude_deg,8 cells lost their value
+2023-04-01,ask,emptied,runways.csv,he_latitude_deg,8,noise,a normal month for he_latitude_deg,8 cells lost their value
+2023-04-01,ask,emptied,runways.csv,le_elevation_ft,7,noise,a normal month for le_elevation_ft,7 cells lost their value
+2023-04-01,ask,emptied,runways.csv,he_elevation_ft,7,noise,a normal month for he_elevation_ft,7 cells lost their value
+2023-04-01,ask,emptied,runways.csv,width_ft,6,noise,a normal month for width_ft,6 cells lost their value
+2023-04-01,ask,emptied,runways.csv,surface,6,noise,a normal month for surface,6 cells lost their value
+2023-04-01,ask,emptied,runways.csv,length_ft,6,noise,a normal month for length_ft,6 cells lost their value
+2023-04-01,ask,emptied,runways.csv,le_heading_degT,6,noise,a normal month for le_heading_degT,6 cells lost their value
+2023-04-01,ask,emptied,runways.csv,he_heading_degT,6,noise,a normal month for he_heading_degT,6 cells lost their value
+2023-04-01,ask,emptied,airports.csv,municipality,5,noise,a normal month for municipality,5 cells lost their value
+2023-04-01,ask,rows-gone,airports.csv,,3,confirm,records removed,3 records are gone
+2023-04-01,ask,rows-gone,airport-frequencies.csv,,2,confirm,records removed,2 records are gone
+2023-04-01,ask,rows-gone,airport-comments.csv,,1,confirm,records removed,1 record is gone
+2023-04-01,ask,rows-gone,regions.csv,,1,confirm,records removed,1 record is gone
+2023-05-01,hold,numbers,airports.csv,latitude_deg,110,noise,the same value to one part in a million,110 numbers lost decimals
+2023-05-01,hold,numbers,airports.csv,longitude_deg,107,noise,the same value to one part in a million,107 numbers lost decimals
+2023-05-01,ask,edits,airports.csv,continent,87,confirm,a real change,87 edits that no rule explains
+2023-05-01,hold,emptied,airports.csv,gps_code,67,noise,the old value still stands in the same record,67 cells lost their value
+2023-05-01,ask,emptied,airports.csv,iata_code,18,noise,a normal month for iata_code,18 cells lost their value
+2023-05-01,ask,emptied,airports.csv,local_code,11,noise,the old value still stands in the same record,11 cells lost their value
+2023-05-01,ask,rows-gone,airport-comments.csv,,8,confirm,records removed,8 records are gone
+2023-06-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name + municipality,641,noise,a normal month for these columns,641 edits that no rule explains
+2023-06-01,hold,numbers,airports.csv,latitude_deg,156,noise,the same value to one part in a million,156 numbers lost decimals
+2023-06-01,hold,numbers,airports.csv,longitude_deg,150,noise,the same value to one part in a million,150 numbers lost decimals
+2023-06-01,ask,edits,airports.csv,type,80,noise,a normal month for type,80 edits that no rule explains
+2023-06-01,hold,emptied,airports.csv,gps_code,73,noise,the old value still stands in the same record,73 cells lost their value
+2023-06-01,hold,emptied,airports.csv,local_code,62,noise,the old value still stands in the same record,62 cells lost their value
+2023-06-01,hold,emptied,airports.csv,keywords,34,noise,a normal month for keywords,34 cells lost their value
+2023-06-01,ask,rows-gone,navaids.csv,,1,confirm,records removed,1 record is gone
+2023-07-01,ask,edits,airports.csv,longitude_deg + latitude_deg,173,noise,a normal month for these columns,173 edits that no rule explains
+2023-07-01,hold,emptied,airports.csv,gps_code,30,noise,the old value still stands in the same record,30 cells lost their value
+2023-07-01,hold,emptied,airports.csv,local_code,22,noise,the old value still stands in the same record,22 cells lost their value
+2023-07-01,hold,rule,airports.csv,latitude_deg,16,noise,the same value to one part in a million,Keep only the first 9 characters
+2023-07-01,ask,emptied,airports.csv,keywords,7,noise,a normal month for keywords,7 cells lost their value
+2023-07-01,ask,rows-gone,airport-frequencies.csv,,1,confirm,records removed,1 record is gone
+2023-08-01,ask,edits,airports.csv,longitude_deg + latitude_deg,248,noise,a normal month for these columns,248 edits that no rule explains
+2023-08-01,hold,emptied,airports.csv,gps_code,43,noise,the old value still stands in the same record,43 cells lost their value
+2023-08-01,hold,emptied,airports.csv,local_code,37,noise,the old value still stands in the same record,37 cells lost their value
+2023-08-01,ask,first-seen,airport-frequencies.csv,description,23,confirm,a real change,“°” appears in this column for the first time
+2023-08-01,hold,rule,airports.csv,latitude_deg,14,noise,the same value to one part in a million,Keep only the first 9 characters
+2023-08-01,ask,rows-gone,airport-frequencies.csv,,3,confirm,records removed,3 records are gone
+2023-09-01,ask,edits,airports.csv,longitude_deg + latitude_deg,414,noise,a normal month for these columns,414 edits that no rule explains
+2023-09-01,hold,numbers,airports.csv,latitude_deg,78,noise,the same value to one part in a million,78 numbers lost decimals
+2023-09-01,hold,emptied,airports.csv,gps_code,56,noise,the old value still stands in the same record,56 cells lost their value
+2023-09-01,hold,emptied,airports.csv,local_code,49,noise,the old value still stands in the same record,49 cells lost their value
+2023-09-01,hold,rule,airports.csv,longitude_deg,20,noise,the same value to one part in a million,Keep only the first 10 characters
+2023-09-01,ask,emptied,airports.csv,keywords,9,noise,a normal month for keywords,9 cells lost their value
+2023-09-01,ask,rows-gone,airport-frequencies.csv,,3,confirm,records removed,3 records are gone
+2023-09-01,ask,rows-gone,airports.csv,,2,confirm,records removed,2 records are gone
+2023-10-01,ask,edits,airports.csv,longitude_deg + latitude_deg,190,noise,a normal month for these columns,190 edits that no rule explains
+2023-10-01,hold,emptied,airports.csv,local_code,30,noise,a normal month for local_code,30 cells lost their value
+2023-10-01,hold,emptied,airports.csv,gps_code,27,noise,the old value still stands in the same record,27 cells lost their value
+2023-10-01,hold,rule,airports.csv,latitude_deg,21,noise,the same value to one part in a million,Keep only the first 9 characters
+2023-11-01,ask,edits,airports.csv,name + longitude_deg + latitude_deg,643,noise,a normal month for these columns,643 edits that no rule explains
+2023-11-01,hold,numbers,airports.csv,longitude_deg,88,noise,the same value to one part in a million,88 numbers lost decimals
+2023-11-01,hold,numbers,airports.csv,latitude_deg,86,noise,the same value to one part in a million,86 numbers lost decimals
+2023-11-01,hold,emptied,airports.csv,gps_code,43,noise,the old value still stands in the same record,43 cells lost their value
+2023-11-01,hold,emptied,airports.csv,local_code,39,noise,the old value still stands in the same record,39 cells lost their value
+2023-11-01,ask,emptied,airports.csv,keywords,9,noise,a normal month for keywords,9 cells lost their value
+2023-11-01,ask,rows-gone,airport-frequencies.csv,,7,confirm,records removed,7 records are gone
+2023-12-01,ask,edits,airports.csv,name + latitude_deg + longitude_deg + municipality + keywords,2953,confirm,a real change,"2,953 edits that no rule explains"
+2023-12-01,ask,edits,runways.csv,he_latitude_deg + le_latitude_deg + he_longitude_deg + le_longitude_deg,192,noise,a normal month for these columns,192 edits that no rule explains
+2023-12-01,hold,numbers,airports.csv,longitude_deg,143,noise,the same value to one part in a million,143 numbers lost decimals
+2023-12-01,hold,numbers,airports.csv,latitude_deg,139,noise,the same value to one part in a million,139 numbers lost decimals
+2023-12-01,hold,emptied,airports.csv,gps_code,35,noise,the old value still stands in the same record,35 cells lost their value
+2023-12-01,hold,rule,airports.csv,keywords,34,noise,the old value still stands in the same record,"Keep what comes before the first “,”"
+2023-12-01,hold,emptied,airports.csv,local_code,33,noise,the old value still stands in the same record,33 cells lost their value
+2023-12-01,ask,emptied,airports.csv,iata_code,5,noise,a normal month for iata_code,5 cells lost their value
+2023-12-01,ask,emptied,airports.csv,elevation_ft,5,noise,a normal month for elevation_ft,5 cells lost their value
+2024-01-01,ask,edits,airports.csv,name + longitude_deg + latitude_deg + municipality + keywords,1195,confirm,a real change,"1,195 edits that no rule explains"
+2024-01-01,ask,rule,airports.csv,name,151,confirm,a real change,Turn “port” into “field”
+2024-01-01,hold,numbers,airports.csv,latitude_deg,137,noise,the same value to one part in a million,137 numbers lost decimals
+2024-01-01,hold,numbers,airports.csv,longitude_deg,135,noise,the same value to one part in a million,135 numbers lost decimals
+2024-01-01,ask,rule,regions.csv,name,34,noise,the old value still stands in the same record,Put “ Municipality” at the end
+2024-01-01,hold,emptied,airports.csv,local_code,27,noise,a normal month for local_code,27 cells lost their value
+2024-01-01,hold,emptied,airports.csv,gps_code,22,noise,the old value still stands in the same record,22 cells lost their value
+2024-01-01,ask,rows-gone,airport-comments.csv,,5,confirm,records removed,5 records are gone
+2024-01-01,ask,rows-gone,regions.csv,,2,confirm,records removed,2 records are gone
+2024-01-01,ask,rows-gone,airport-frequencies.csv,,1,confirm,records removed,1 record is gone
+2024-02-01,ask,rule,airports.csv,name,210,confirm,a real change,Turn “rport” into “rfield”
+2024-02-01,hold,numbers,airports.csv,latitude_deg,115,noise,the same value to one part in a million,115 numbers lost decimals
+2024-02-01,hold,numbers,airports.csv,longitude_deg,113,noise,the same value to one part in a million,113 numbers lost decimals
+2024-02-01,hold,emptied,airports.csv,gps_code,35,noise,the old value still stands in the same record,35 cells lost their value
+2024-02-01,hold,emptied,airports.csv,local_code,29,noise,a normal month for local_code,29 cells lost their value
+2024-02-01,ask,emptied,airports.csv,keywords,10,noise,a normal month for keywords,10 cells lost their value
+2024-02-01,ask,rows-gone,airport-frequencies.csv,,3,confirm,records removed,3 records are gone
+2024-03-01,ask,edits,airports.csv,longitude_deg + latitude_deg,208,noise,a normal month for these columns,208 edits that no rule explains
+2024-03-01,ask,rule,airports.csv,name,106,confirm,a real change,Turn “Airport” into “Airfield”
+2024-03-01,hold,emptied,airports.csv,gps_code,31,noise,the old value still stands in the same record,31 cells lost their value
+2024-03-01,hold,emptied,airports.csv,local_code,30,noise,the old value still stands in the same record,30 cells lost their value
+2024-03-01,hold,rule,airports.csv,latitude_deg,17,noise,the same value to one part in a million,Keep only the first 9 characters
+2024-04-01,ask,edits,airports.csv,longitude_deg + latitude_deg,247,noise,a normal month for these columns,247 edits that no rule explains
+2024-04-01,hold,emptied,airports.csv,gps_code,27,noise,the old value still stands in the same record,27 cells lost their value
+2024-04-01,ask,emptied,airports.csv,local_code,14,noise,a normal month for local_code,14 cells lost their value
+2024-05-01,ask,edits,airports.csv,longitude_deg + latitude_deg + elevation_ft + name + gps_code,1129,confirm,a real change,"1,129 edits that no rule explains"
+2024-05-01,hold,numbers,airports.csv,latitude_deg,481,noise,the same value to one part in a million,481 numbers lost decimals
+2024-05-01,hold,numbers,airports.csv,longitude_deg,472,noise,the same value to one part in a million,472 numbers lost decimals
+2024-05-01,ask,edits,airports.csv,scheduled_service,441,confirm,a real change,441 edits that no rule explains
+2024-05-01,ask,edits,airports.csv,type,223,confirm,a real change,223 edits that no rule explains
+2024-05-01,ask,edits,runways.csv,le_ident,116,confirm,a real change,116 edits that no rule explains
+2024-05-01,ask,edits,runways.csv,he_ident,105,noise,the same records are on the line about le_ident,105 edits that no rule explains
+2024-05-01,ask,edits,airports.csv,continent,102,confirm,a real change,102 edits that no rule explains
+2024-05-01,hold,numbers,runways.csv,le_latitude_deg,82,noise,the same value to one part in a million,82 numbers lost decimals
+2024-05-01,hold,numbers,runways.csv,he_longitude_deg,82,noise,the same value to one part in a million,82 numbers lost decimals
+2024-05-01,hold,numbers,runways.csv,he_latitude_deg,82,noise,the same value to one part in a million,82 numbers lost decimals
+2024-05-01,hold,numbers,runways.csv,le_longitude_deg,81,noise,the same value to one part in a million,81 numbers lost decimals
+2024-05-01,ask,edits,runways.csv,length_ft,61,confirm,a real change,61 edits that no rule explains
+2024-05-01,hold,emptied,airports.csv,gps_code,37,noise,the old value still stands in the same record,37 cells lost their value
+2024-05-01,hold,emptied,airports.csv,elevation_ft,25,noise,a normal month for elevation_ft,25 cells lost their value
+2024-05-01,hold,emptied,airports.csv,local_code,23,noise,the old value still stands in the same record,23 cells lost their value
+2024-05-01,ask,emptied,airports.csv,iata_code,16,noise,a normal month for iata_code,16 cells lost their value
+2024-05-01,ask,emptied,airports.csv,keywords,12,noise,a normal month for keywords,12 cells lost their value
+2024-05-01,ask,rows-gone,airport-comments.csv,,1,confirm,records removed,1 record is gone
+2024-05-01,ask,rows-gone,airports.csv,,1,confirm,records removed,1 record is gone
+2024-05-01,ask,rows-gone,runways.csv,,1,noise,"they went with their airports, which another line asks about",1 record is gone
+2024-06-01,hold,numbers,airports.csv,latitude_deg,2123,noise,the same value to one part in a million,"2,123 numbers lost decimals"
+2024-06-01,hold,numbers,airports.csv,longitude_deg,2106,noise,the same value to one part in a million,"2,106 numbers lost decimals"
+2024-06-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name + elevation_ft,532,noise,a normal month for these columns,532 edits that no rule explains
+2024-06-01,hold,emptied,airports.csv,local_code,45,noise,a normal month for local_code,45 cells lost their value
+2024-06-01,hold,emptied,airports.csv,gps_code,29,noise,the old value still stands in the same record,29 cells lost their value
+2024-06-01,ask,emptied,airports.csv,home_link,11,noise,a normal month for home_link,11 cells lost their value
+2024-06-01,ask,emptied,airports.csv,iata_code,5,noise,a normal month for iata_code,5 cells lost their value
+2024-07-01,ask,edits,airports.csv,name + longitude_deg + latitude_deg + municipality + keywords,2010,confirm,a real change,"2,010 edits that no rule explains"
+2024-07-01,hold,numbers,airports.csv,latitude_deg,237,noise,the same value to one part in a million,237 numbers lost decimals
+2024-07-01,hold,numbers,airports.csv,longitude_deg,229,noise,the same value to one part in a million,229 numbers lost decimals
+2024-07-01,hold,rule,airports.csv,name,116,noise,the old value still stands in the same record,"Keep what comes after the last space, then put “ Airfield” at the end"
+2024-07-01,ask,edits,airports.csv,iso_region,105,confirm,a real change,105 edits that no rule explains
+2024-07-01,hold,emptied,airports.csv,local_code,32,noise,a normal month for local_code,32 cells lost their value
+2024-07-01,hold,emptied,airports.csv,gps_code,24,noise,a normal month for gps_code,24 cells lost their value
+2024-07-01,hold,rule,airports.csv,keywords,18,noise,the old value still stands in the same record,"Keep what comes before the first “,”"
+2024-07-01,ask,emptied,airport-comments.csv,memberNickname,17,confirm,a real change,17 cells lost their value
+2024-07-01,ask,rows-gone,airport-comments.csv,,2,confirm,records removed,2 records are gone
+2024-07-01,ask,rows-gone,airport-frequencies.csv,,1,confirm,records removed,1 record is gone
+2024-08-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name + municipality + keywords,1811,confirm,a real change,"1,811 edits that no rule explains"
+2024-08-01,hold,numbers,airports.csv,latitude_deg,184,noise,the same value to one part in a million,184 numbers lost decimals
+2024-08-01,hold,numbers,airports.csv,longitude_deg,182,noise,the same value to one part in a million,182 numbers lost decimals
+2024-08-01,ask,edits,airports.csv,type,136,noise,a normal month for type,136 edits that no rule explains
+2024-08-01,hold,emptied,airports.csv,local_code,107,noise,a normal month for local_code,107 cells lost their value
+2024-08-01,hold,emptied,airports.csv,gps_code,103,noise,the old value still stands in the same record,103 cells lost their value
+2024-08-01,ask,rows-gone,airports.csv,,61,confirm,records removed,61 records are gone
+2024-08-01,hold,rule,airports.csv,gps_code,49,noise,the old value still stands in the same record,Drop the first character
+2024-08-01,ask,emptied,airport-comments.csv,memberNickname,11,confirm,a real change,11 cells lost their value
+2024-08-01,ask,rows-gone,airport-comments.csv,,10,confirm,records removed,10 records are gone
+2024-08-01,ask,rows-gone,airport-frequencies.csv,,9,confirm,records removed,9 records are gone
+2024-08-01,ask,rows-gone,runways.csv,,9,noise,"they went with their airports, which another line asks about",9 records are gone
+2024-08-01,ask,emptied,airports.csv,keywords,6,noise,a normal month for keywords,6 cells lost their value
+2024-09-01,ask,edits,airports.csv,longitude_deg + latitude_deg + municipality + name,947,confirm,a real change,947 edits that no rule explains
+2024-09-01,ask,edits,airports.csv,iso_region,126,confirm,a real change,126 edits that no rule explains
+2024-09-01,hold,rule,airports.csv,latitude_deg,25,noise,the same value to one part in a million,Keep only the first 9 characters
+2024-09-01,hold,rule,airports.csv,longitude_deg,24,noise,the same value to one part in a million,Keep only the first 9 characters
+2024-09-01,hold,emptied,airports.csv,local_code,21,noise,a normal month for local_code,21 cells lost their value
+2024-09-01,hold,emptied,airports.csv,gps_code,21,noise,the old value still stands in the same record,21 cells lost their value
+2024-10-01,hold,emptied,airports.csv,gps_code,25,noise,the old value still stands in the same record,25 cells lost their value
+2024-10-01,ask,emptied,airports.csv,local_code,15,noise,the old value still stands in the same record,15 cells lost their value
+2024-10-01,ask,rows-gone,airport-frequencies.csv,,2,confirm,records removed,2 records are gone
+2024-11-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name + municipality + keywords,1534,confirm,a real change,"1,534 edits that no rule explains"
+2024-11-01,ask,edits,airports.csv,iso_region,101,confirm,a real change,101 edits that no rule explains
+2024-11-01,ask,edits,runways.csv,length_ft,58,confirm,a real change,58 edits that no rule explains
+2024-11-01,hold,numbers,runways.csv,le_longitude_deg,55,noise,the same value to one part in a million,55 numbers lost decimals
+2024-11-01,hold,numbers,runways.csv,le_latitude_deg,55,noise,the same value to one part in a million,55 numbers lost decimals
+2024-11-01,hold,numbers,runways.csv,he_longitude_deg,55,noise,the same value to one part in a million,55 numbers lost decimals
+2024-11-01,hold,numbers,runways.csv,he_latitude_deg,55,noise,the same value to one part in a million,55 numbers lost decimals
+2024-11-01,ask,emptied,airports.csv,gps_code,19,noise,the old value still stands in the same record,19 cells lost their value
+2024-11-01,ask,emptied,airports.csv,local_code,15,noise,a normal month for local_code,15 cells lost their value
+2024-11-01,ask,emptied,airports.csv,keywords,9,noise,a normal month for keywords,9 cells lost their value
+2024-11-01,ask,emptied,airports.csv,iata_code,5,noise,a normal month for iata_code,5 cells lost their value
+2024-12-01,ask,edits,airports.csv,latitude_deg + longitude_deg,191,noise,a normal month for these columns,191 edits that no rule explains
+2024-12-01,ask,rows-gone,airports.csv,,39,confirm,records removed,39 records are gone
+2024-12-01,ask,emptied,airports.csv,gps_code,17,noise,the old value still stands in the same record,17 cells lost their value
+2024-12-01,ask,emptied,airports.csv,local_code,14,noise,a normal month for local_code,14 cells lost their value
+2024-12-01,ask,rows-gone,airport-comments.csv,,7,noise,"they went with their airports, which another line asks about",7 records are gone
+2024-12-01,ask,rows-gone,runways.csv,,3,noise,"they went with their airports, which another line asks about",3 records are gone
+2025-01-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name + municipality,687,confirm,a real change,687 edits that no rule explains
+2025-01-01,ask,edits,airport-frequencies.csv,description,161,confirm,a real change,161 edits that no rule explains
+2025-01-01,ask,edits,airport-frequencies.csv,frequency_mhz,99,noise,the same records are on the line about description,99 edits that no rule explains
+2025-01-01,ask,edits,airport-frequencies.csv,type,52,confirm,a real change,52 edits that no rule explains
+2025-01-01,ask,emptied,airports.csv,gps_code,16,noise,the old value still stands in the same record,16 cells lost their value
+2025-01-01,ask,emptied,airports.csv,local_code,10,noise,the old value still stands in the same record,10 cells lost their value
+2025-01-01,ask,rows-gone,airport-frequencies.csv,,7,confirm,records removed,7 records are gone
+2025-01-01,ask,emptied,airports.csv,keywords,5,noise,a normal month for keywords,5 cells lost their value
+2025-02-01,ask,edits,airports.csv,longitude_deg + latitude_deg + municipality + name,1113,confirm,a real change,"1,113 edits that no rule explains"
+2025-02-01,ask,edits,airport-frequencies.csv,description,170,confirm,a real change,170 edits that no rule explains
+2025-02-01,ask,edits,airport-frequencies.csv,frequency_mhz,81,noise,the same records are on the line about description,81 edits that no rule explains
+2025-02-01,ask,edits,airport-frequencies.csv,type,56,confirm,a real change,56 edits that no rule explains
+2025-02-01,hold,numbers,airport-frequencies.csv,frequency_mhz,31,loss,not found anywhere in the new record,31 numbers lost decimals
+2025-02-01,hold,emptied,airports.csv,local_code,28,noise,the old value still stands in the same record,28 cells lost their value
+2025-02-01,hold,emptied,airports.csv,gps_code,28,noise,the old value still stands in the same record,28 cells lost their value
+2025-02-01,hold,rule,airports.csv,latitude_deg,19,noise,the same value to one part in a million,Keep only the first 9 characters
+2025-02-01,ask,rows-gone,airport-frequencies.csv,,8,confirm,records removed,8 records are gone
+2025-03-01,ask,edits,airports.csv,ident + keywords + latitude_deg + longitude_deg + name,7214,confirm,a real change,"7,214 edits that no rule explains"
+2025-03-01,ask,edits,runways.csv,airport_ident,4887,noise,it follows airports.csv,"4,887 edits that no rule explains"
+2025-03-01,ask,edits,airport-comments.csv,airportIdent,1150,noise,it follows airports.csv,"1,150 edits that no rule explains"
+2025-03-01,ask,edits,airport-frequencies.csv,airport_ident,702,noise,it follows airports.csv,702 edits that no rule explains
+2025-03-01,ask,edits,airports.csv,iso_region,265,confirm,a real change,265 edits that no rule explains
+2025-03-01,hold,numbers,airports.csv,latitude_deg,254,noise,the same value to one part in a million,254 numbers lost decimals
+2025-03-01,hold,numbers,airports.csv,longitude_deg,238,noise,the same value to one part in a million,238 numbers lost decimals
+2025-03-01,ask,edits,airports.csv,scheduled_service,196,confirm,a real change,196 edits that no rule explains
+2025-03-01,ask,edits,navaids.csv,associated_airport,184,confirm,a real change,184 edits that no rule explains
+2025-03-01,ask,rows-gone,airport-comments.csv,,139,confirm,records removed,139 records are gone
+2025-03-01,ask,rows-gone,runways.csv,,130,confirm,records removed,130 records are gone
+2025-03-01,ask,rows-gone,airport-frequencies.csv,,87,confirm,records removed,87 records are gone
+2025-03-01,ask,edits,airports.csv,type,85,noise,a normal month for type,85 edits that no rule explains
+2025-03-01,hold,emptied,airports.csv,local_code,71,noise,the old value still stands in the same record,71 cells lost their value
+2025-03-01,hold,emptied,airports.csv,gps_code,65,noise,the old value still stands in the same record,65 cells lost their value
+2025-03-01,hold,rows-gone,regions.csv,,53,loss,records removed,53 records are gone
+2025-03-01,ask,rows-gone,airports.csv,,33,confirm,records removed,33 records are gone
+2025-03-01,ask,emptied,airport-comments.csv,memberNickname,18,confirm,a real change,18 cells lost their value
+2025-03-01,ask,emptied,airports.csv,keywords,12,noise,a normal month for keywords,12 cells lost their value
+2025-03-01,ask,rows-gone,navaids.csv,,10,confirm,records removed,10 records are gone
+2025-03-01,ask,emptied,airports.csv,iata_code,9,noise,a normal month for iata_code,9 cells lost their value
+2025-03-01,ask,rule,runways.csv,le_heading_degT,4,confirm,a real change,Drop the last 2 characters
+2025-03-01,ask,rule,runways.csv,he_heading_degT,4,noise,the same records are on the line about le_heading_degT,Drop the last 2 characters
+2025-04-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name + municipality + keywords,1357,confirm,a real change,"1,357 edits that no rule explains"
+2025-04-01,hold,emptied,airports.csv,local_code,174,noise,the old value still stands in the same record,174 cells lost their value
+2025-04-01,hold,numbers,airports.csv,longitude_deg,116,noise,the same value to one part in a million,116 numbers lost decimals
+2025-04-01,hold,numbers,airports.csv,latitude_deg,116,noise,the same value to one part in a million,116 numbers lost decimals
+2025-04-01,ask,rows-gone,airports.csv,,33,confirm,records removed,33 records are gone
+2025-04-01,hold,emptied,airports.csv,gps_code,27,noise,the old value still stands in the same record,27 cells lost their value
+2025-04-01,hold,rule,airports.csv,keywords,24,loss,not found anywhere in the new record,"Keep what comes before the first “,”"
+2025-04-01,ask,emptied,airports.csv,keywords,6,noise,a normal month for keywords,6 cells lost their value
+2025-04-01,ask,rows-gone,runways.csv,,3,confirm,records removed,3 records are gone
+2025-04-01,ask,rows-gone,regions.csv,,1,confirm,records removed,1 record is gone
+2025-05-01,ask,edits,airports.csv,latitude_deg + longitude_deg,324,noise,a normal month for these columns,324 edits that no rule explains
+2025-05-01,hold,emptied,airports.csv,local_code,156,noise,the old value still stands in the same record,156 cells lost their value
+2025-05-01,hold,emptied,airports.csv,gps_code,66,noise,the old value still stands in the same record,66 cells lost their value
+2025-05-01,ask,rows-gone,airports.csv,,2,confirm,records removed,2 records are gone
+2025-05-01,ask,rows-gone,airport-frequencies.csv,,1,confirm,records removed,1 record is gone
+2025-06-01,ask,edits,airports.csv,latitude_deg + longitude_deg,380,noise,a normal month for these columns,380 edits that no rule explains
+2025-06-01,hold,emptied,airports.csv,local_code,110,noise,the old value still stands in the same record,110 cells lost their value
+2025-06-01,hold,emptied,airports.csv,gps_code,47,noise,the old value still stands in the same record,47 cells lost their value
+2025-06-01,hold,rule,airports.csv,longitude_deg,19,noise,the same value to one part in a million,Keep only the first 10 characters
+2025-06-01,ask,emptied,airports.csv,iata_code,8,noise,a normal month for iata_code,8 cells lost their value
+2025-06-01,ask,emptied,airports.csv,keywords,6,noise,a normal month for keywords,6 cells lost their value
+2025-07-01,ask,edits,airports.csv,longitude_deg + latitude_deg,239,noise,a normal month for these columns,239 edits that no rule explains
+2025-07-01,hold,numbers,airports.csv,longitude_deg,125,noise,the same value to one part in a million,125 numbers lost decimals
+2025-07-01,hold,numbers,airports.csv,latitude_deg,124,noise,the same value to one part in a million,124 numbers lost decimals
+2025-07-01,hold,emptied,airports.csv,local_code,73,noise,the old value still stands in the same record,73 cells lost their value
+2025-07-01,hold,emptied,airports.csv,iata_code,32,loss,not found anywhere in the new record,32 cells lost their value
+2025-07-01,hold,emptied,airports.csv,gps_code,31,noise,the old value still stands in the same record,31 cells lost their value
+2025-07-01,ask,rows-gone,runways.csv,,4,noise,"they went with their airports, which another line asks about",4 records are gone
+2025-07-01,ask,rows-gone,airport-frequencies.csv,,2,confirm,records removed,2 records are gone
+2025-07-01,ask,rows-gone,airports.csv,,2,confirm,records removed,2 records are gone
+2025-08-01,ask,edits,airports.csv,latitude_deg + longitude_deg,312,noise,a normal month for these columns,312 edits that no rule explains
+2025-08-01,hold,numbers,runways.csv,le_longitude_deg,130,noise,the same value to one part in a million,130 numbers lost decimals
+2025-08-01,hold,numbers,runways.csv,le_latitude_deg,130,noise,the same value to one part in a million,130 numbers lost decimals
+2025-08-01,hold,numbers,runways.csv,he_longitude_deg,130,noise,the same value to one part in a million,130 numbers lost decimals
+2025-08-01,hold,numbers,runways.csv,he_latitude_deg,130,noise,the same value to one part in a million,130 numbers lost decimals
+2025-08-01,ask,edits,runways.csv,length_ft,121,confirm,a real change,121 edits that no rule explains
+2025-08-01,hold,emptied,airports.csv,local_code,94,noise,the old value still stands in the same record,94 cells lost their value
+2025-08-01,hold,numbers,runways.csv,le_heading_degT,63,loss,not found anywhere in the new record,63 numbers lost decimals
+2025-08-01,hold,numbers,runways.csv,he_heading_degT,61,noise,the same records are on the line about le_heading_degT,61 numbers lost decimals
+2025-08-01,hold,emptied,airports.csv,gps_code,33,noise,the old value still stands in the same record,33 cells lost their value
+2025-08-01,ask,rows-gone,airports.csv,,5,confirm,records removed,5 records are gone
+2025-08-01,ask,rows-gone,runways.csv,,1,noise,"they went with their airports, which another line asks about",1 record is gone
+2025-09-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name,545,noise,a normal month for these columns,545 edits that no rule explains
+2025-09-01,hold,emptied,airports.csv,local_code,90,noise,the old value still stands in the same record,90 cells lost their value
+2025-09-01,hold,rule,airports.csv,municipality,18,loss,not found anywhere in the new record,Keep what comes before the first “/”
+2025-09-01,ask,rows-gone,airports.csv,,13,confirm,records removed,13 records are gone
+2025-09-01,ask,emptied,airports.csv,gps_code,11,noise,the old value still stands in the same record,11 cells lost their value
+2025-09-01,ask,emptied,airports.csv,keywords,7,noise,a normal month for keywords,7 cells lost their value
+2025-09-01,ask,rows-gone,runways.csv,,2,confirm,records removed,2 records are gone
+2025-09-01,ask,rows-gone,airport-comments.csv,,1,noise,"they went with their airports, which another line asks about",1 record is gone
+2025-10-01,ask,edits,airports.csv,latitude_deg + longitude_deg,386,noise,a normal month for these columns,386 edits that no rule explains
+2025-10-01,hold,emptied,airports.csv,local_code,38,noise,the old value still stands in the same record,38 cells lost their value
+2025-10-01,hold,emptied,airports.csv,gps_code,26,noise,the old value still stands in the same record,26 cells lost their value
+2025-10-01,hold,rule,airports.csv,longitude_deg,15,noise,the same value to one part in a million,Keep only the first 10 characters
+2025-10-01,ask,emptied,airports.csv,iata_code,6,noise,the old value still stands in the same record,6 cells lost their value
+2025-10-01,ask,emptied,airports.csv,keywords,5,noise,a normal month for keywords,5 cells lost their value
+2025-10-01,ask,rows-gone,airports.csv,,4,confirm,records removed,4 records are gone
+2025-11-01,ask,edits,airports.csv,longitude_deg + latitude_deg,395,noise,a normal month for these columns,395 edits that no rule explains
+2025-11-01,hold,emptied,airports.csv,local_code,103,noise,the old value still stands in the same record,103 cells lost their value
+2025-11-01,hold,numbers,runways.csv,he_longitude_deg,51,noise,the same value to one part in a million,51 numbers lost decimals
+2025-11-01,hold,numbers,runways.csv,le_longitude_deg,50,noise,the same value to one part in a million,50 numbers lost decimals
+2025-11-01,hold,numbers,runways.csv,le_latitude_deg,50,noise,the same value to one part in a million,50 numbers lost decimals
+2025-11-01,hold,numbers,runways.csv,he_latitude_deg,50,noise,the same value to one part in a million,50 numbers lost decimals
+2025-11-01,hold,emptied,airports.csv,keywords,31,noise,a normal month for keywords,31 cells lost their value
+2025-11-01,hold,rule,airports.csv,latitude_deg,25,noise,the same value to one part in a million,Keep only the first 9 characters
+2025-11-01,ask,emptied,airports.csv,gps_code,19,noise,the old value still stands in the same record,19 cells lost their value
+2025-11-01,ask,emptied,airports.csv,elevation_ft,6,noise,a normal month for elevation_ft,6 cells lost their value
+2025-11-01,ask,rows-gone,airport-frequencies.csv,,2,confirm,records removed,2 records are gone
+2025-11-01,ask,rows-gone,airports.csv,,1,confirm,records removed,1 record is gone
+2025-12-01,ask,edits,airports.csv,latitude_deg + longitude_deg + name,540,noise,a normal month for these columns,540 edits that no rule explains
+2025-12-01,ask,edits,airports.csv,type,105,noise,a normal month for type,105 edits that no rule explains
+2025-12-01,hold,emptied,airports.csv,local_code,105,noise,the old value still stands in the same record,105 cells lost their value
+2025-12-01,hold,emptied,airports.csv,gps_code,83,noise,the old value still stands in the same record,83 cells lost their value
+2025-12-01,hold,rule,airports.csv,longitude_deg,33,noise,the same value to one part in a million,Keep only the first 10 characters
+2025-12-01,hold,rule,airports.csv,latitude_deg,20,noise,the same value to one part in a million,Keep only the first 8 characters
+2025-12-01,ask,rows-gone,airports.csv,,2,confirm,records removed,2 records are gone
+2026-01-01,ask,edits,airports.csv,longitude_deg + latitude_deg,398,noise,a normal month for these columns,398 edits that no rule explains
+2026-01-01,ask,edits,airports.csv,type,107,noise,a normal month for type,107 edits that no rule explains
+2026-01-01,hold,emptied,airports.csv,local_code,44,noise,the old value still stands in the same record,44 cells lost their value
+2026-01-01,hold,emptied,airports.csv,gps_code,43,noise,the old value still stands in the same record,43 cells lost their value
+2026-01-01,hold,rule,airports.csv,latitude_deg,15,noise,the same value to one part in a million,Keep only the first 9 characters
+2026-01-01,ask,emptied,airports.csv,iata_code,7,noise,a normal month for iata_code,7 cells lost their value
+2026-01-01,ask,rows-gone,airport-frequencies.csv,,1,confirm,records removed,1 record is gone
+2026-01-01,ask,rows-gone,airports.csv,,1,confirm,records removed,1 record is gone
+2026-02-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name + keywords + municipality,1745,confirm,a real change,"1,745 edits that no rule explains"
+2026-02-01,ask,edits,airports.csv,type,777,confirm,a real change,777 edits that no rule explains
+2026-02-01,hold,numbers,airports.csv,longitude_deg,133,noise,the same value to one part in a million,133 numbers lost decimals
+2026-02-01,hold,numbers,airports.csv,latitude_deg,131,noise,the same value to one part in a million,131 numbers lost decimals
+2026-02-01,hold,numbers,runways.csv,he_longitude_deg,109,noise,the same value to one part in a million,109 numbers lost decimals
+2026-02-01,hold,numbers,runways.csv,he_latitude_deg,109,noise,the same value to one part in a million,109 numbers lost decimals
+2026-02-01,hold,numbers,runways.csv,le_latitude_deg,108,noise,the same value to one part in a million,108 numbers lost decimals
+2026-02-01,hold,numbers,runways.csv,le_longitude_deg,106,noise,the same value to one part in a million,106 numbers lost decimals
+2026-02-01,ask,edits,airports.csv,continent,99,confirm,a real change,99 edits that no rule explains
+2026-02-01,ask,edits,runways.csv,length_ft,96,confirm,a real change,96 edits that no rule explains
+2026-02-01,ask,rule,airports.csv,name,92,confirm,a real change,Turn “Airport” into “International Airport”
+2026-02-01,ask,edits,runways.csv,surface,63,confirm,a real change,63 edits that no rule explains
+2026-02-01,hold,emptied,airports.csv,local_code,46,noise,the old value still stands in the same record,46 cells lost their value
+2026-02-01,hold,emptied,airports.csv,gps_code,34,noise,the old value still stands in the same record,34 cells lost their value
+2026-02-01,ask,first-seen,airport-comments.csv,body,28,confirm,a real change,“ ” appears in this column for the first time
+2026-02-01,hold,rule,runways.csv,le_heading_degT,23,loss,not found anywhere in the new record,Keep what comes before the first “.”
+2026-02-01,hold,rule,runways.csv,he_heading_degT,23,noise,the same records are on the line about le_heading_degT,Keep what comes before the first “.”
+2026-02-01,ask,emptied,airports.csv,iata_code,10,noise,a normal month for iata_code,10 cells lost their value
+2026-02-01,ask,emptied,airports.csv,icao_code,8,noise,the old value still stands in the same record,8 cells lost their value
+2026-02-01,ask,emptied,runways.csv,he_displaced_threshold_ft,6,noise,a normal month for he_displaced_threshold_ft,6 cells lost their value
+2026-02-01,ask,rows-gone,airports.csv,,5,confirm,records removed,5 records are gone
+2026-02-01,ask,rows-gone,airport-frequencies.csv,,1,confirm,records removed,1 record is gone
+2026-02-01,ask,rows-gone,runways.csv,,1,noise,"they went with their airports, which another line asks about",1 record is gone
+2026-03-01,ask,edits,runways.csv,length_ft,3617,confirm,a real change,"3,617 edits that no rule explains"
+2026-03-01,hold,numbers,runways.csv,he_latitude_deg,3211,noise,the same value to one part in a million,"3,211 numbers lost decimals"
+2026-03-01,hold,numbers,runways.csv,le_latitude_deg,3210,noise,the same value to one part in a million,"3,210 numbers lost decimals"
+2026-03-01,hold,numbers,runways.csv,he_longitude_deg,3205,noise,the same value to one part in a million,"3,205 numbers lost decimals"
+2026-03-01,hold,numbers,runways.csv,le_longitude_deg,3204,noise,the same value to one part in a million,"3,204 numbers lost decimals"
+2026-03-01,ask,edits,runways.csv,width_ft,1083,confirm,a real change,"1,083 edits that no rule explains"
+2026-03-01,hold,emptied,runways.csv,he_displaced_threshold_ft,522,loss,not found anywhere in the new record,522 cells lost their value
+2026-03-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name,515,noise,a normal month for these columns,515 edits that no rule explains
+2026-03-01,ask,edits,runways.csv,le_ident,324,confirm,a real change,324 edits that no rule explains
+2026-03-01,ask,edits,runways.csv,he_ident,299,noise,the same records are on the line about le_ident,299 edits that no rule explains
+2026-03-01,ask,edits,airports.csv,type,266,confirm,a real change,266 edits that no rule explains
+2026-03-01,hold,numbers,runways.csv,le_heading_degT,159,loss,not found anywhere in the new record,159 numbers lost decimals
+2026-03-01,hold,numbers,runways.csv,he_heading_degT,154,noise,the same records are on the line about le_heading_degT,154 numbers lost decimals
+2026-03-01,ask,edits,runways.csv,closed,109,confirm,a real change,109 edits that no rule explains
+2026-03-01,ask,edits,runways.csv,surface,79,confirm,a real change,79 edits that no rule explains
+2026-03-01,ask,edits,runways.csv,lighted,69,confirm,a real change,69 edits that no rule explains
+2026-03-01,hold,emptied,airports.csv,gps_code,26,noise,the old value still stands in the same record,26 cells lost their value
+2026-03-01,ask,emptied,airports.csv,local_code,12,noise,the old value still stands in the same record,12 cells lost their value
+2026-03-01,ask,emptied,airports.csv,icao_code,8,noise,the old value still stands in the same record,8 cells lost their value
+2026-03-01,ask,emptied,runways.csv,he_heading_degT,8,noise,a normal month for he_heading_degT,8 cells lost their value
+2026-03-01,ask,emptied,runways.csv,le_longitude_deg,6,noise,a normal month for le_longitude_deg,6 cells lost their value
+2026-03-01,ask,emptied,runways.csv,le_latitude_deg,6,noise,a normal month for le_latitude_deg,6 cells lost their value
+2026-03-01,ask,emptied,airports.csv,keywords,6,noise,a normal month for keywords,6 cells lost their value
+2026-03-01,ask,emptied,airports.csv,iata_code,6,noise,a normal month for iata_code,6 cells lost their value
+2026-03-01,ask,emptied,runways.csv,he_longitude_deg,6,noise,a normal month for he_longitude_deg,6 cells lost their value
+2026-03-01,ask,emptied,runways.csv,he_latitude_deg,6,noise,a normal month for he_latitude_deg,6 cells lost their value
+2026-03-01,ask,emptied,runways.csv,le_displaced_threshold_ft,5,noise,a normal month for le_displaced_threshold_ft,5 cells lost their value
+2026-03-01,ask,emptied,airports.csv,home_link,5,noise,a normal month for home_link,5 cells lost their value
+2026-03-01,ask,rows-gone,airports.csv,,2,confirm,records removed,2 records are gone
+2026-04-01,ask,edits,airports.csv,longitude_deg + latitude_deg + name,472,noise,a normal month for these columns,472 edits that no rule explains
+2026-04-01,ask,edits,airports.csv,type,100,noise,a normal month for type,100 edits that no rule explains
+2026-04-01,hold,emptied,airports.csv,local_code,32,noise,the old value still stands in the same record,32 cells lost their value
+2026-04-01,ask,emptied,airports.csv,gps_code,19,noise,the old value still stands in the same record,19 cells lost their value
+2026-04-01,ask,emptied,airports.csv,iata_code,5,noise,the old value still stands in the same record,5 cells lost their value
+2026-04-01,ask,rows-gone,airports.csv,,4,confirm,records removed,4 records are gone
+2026-05-01,ask,edits,airports.csv,latitude_deg + longitude_deg + municipality,915,confirm,a real change,915 edits that no rule explains
+2026-05-01,ask,edits,runways.csv,le_latitude_deg + le_longitude_deg + he_latitude_deg + he_longitude_deg + length_ft,839,confirm,a real change,839 edits that no rule explains
+2026-05-01,ask,edits,airports.csv,iso_region,360,confirm,a real change,360 edits that no rule explains
+2026-05-01,ask,edits,airports.csv,name,252,noise,a normal month for name,252 edits that no rule explains
+2026-05-01,ask,edits,airports.csv,type,150,noise,a normal month for type,150 edits that no rule explains
+2026-05-01,ask,edits,runways.csv,surface,78,confirm,a real change,78 edits that no rule explains
+2026-05-01,hold,emptied,airports.csv,local_code,62,noise,the old value still stands in the same record,62 cells lost their value
+2026-05-01,ask,edits,runways.csv,le_ident,58,confirm,a real change,58 edits that no rule explains
+2026-05-01,hold,emptied,airports.csv,gps_code,42,noise,the old value still stands in the same record,42 cells lost their value
+2026-05-01,ask,rows-gone,airports.csv,,27,confirm,records removed,27 records are gone
+2026-05-01,hold,rule,airports.csv,longitude_deg,22,noise,the same value to one part in a million,Keep only the first 9 characters
+2026-05-01,hold,emptied,runways.csv,he_longitude_deg,22,noise,a normal month for he_longitude_deg,22 cells lost their value
+2026-05-01,hold,emptied,runways.csv,he_latitude_deg,22,noise,a normal month for he_latitude_deg,22 cells lost their value
+2026-05-01,hold,emptied,runways.csv,he_heading_degT,22,noise,a normal month for he_heading_degT,22 cells lost their value
+2026-05-01,hold,emptied,runways.csv,le_heading_degT,20,noise,a normal month for le_heading_degT,20 cells lost their value
+2026-05-01,ask,emptied,airports.csv,iata_code,14,noise,a normal month for iata_code,14 cells lost their value
+2026-05-01,ask,emptied,runways.csv,he_ident,12,noise,a normal month for he_ident,12 cells lost their value
+2026-05-01,ask,emptied,runways.csv,le_latitude_deg,11,noise,a normal month for le_latitude_deg,11 cells lost their value
+2026-05-01,ask,emptied,runways.csv,he_elevation_ft,11,noise,a normal month for he_elevation_ft,11 cells lost their value
+2026-05-01,ask,emptied,runways.csv,le_longitude_deg,10,noise,a normal month for le_longitude_deg,10 cells lost their value
+2026-05-01,ask,emptied,runways.csv,le_elevation_ft,10,noise,a normal month for le_elevation_ft,10 cells lost their value
+2026-05-01,ask,emptied,airports.csv,keywords,10,noise,a normal month for keywords,10 cells lost their value
+2026-05-01,ask,emptied,airports.csv,icao_code,9,noise,the old value still stands in the same record,9 cells lost their value
+2026-05-01,ask,emptied,runways.csv,width_ft,6,noise,a normal month for width_ft,6 cells lost their value
+2026-05-01,ask,emptied,runways.csv,he_displaced_threshold_ft,5,noise,a normal month for he_displaced_threshold_ft,5 cells lost their value
+2026-05-01,ask,rows-gone,airport-comments.csv,,4,noise,"they went with their airports, which another line asks about",4 records are gone
+2026-05-01,ask,rows-gone,runways.csv,,2,noise,"they went with their airports, which another line asks about",2 records are gone
+2026-06-01,ask,edits,runways.csv,he_latitude_deg + he_longitude_deg + le_latitude_deg + le_longitude_deg + length_ft,1257,confirm,a real change,"1,257 edits that no rule explains"
+2026-06-01,ask,edits,airports.csv,latitude_deg + longitude_deg + name,333,noise,a normal month for these columns,333 edits that no rule explains
+2026-06-01,hold,emptied,airports.csv,local_code,80,noise,the old value still stands in the same record,80 cells lost their value
+2026-06-01,hold,numbers,runways.csv,he_heading_degT,71,loss,not found anywhere in the new record,71 numbers lost decimals
+2026-06-01,ask,edits,runways.csv,le_ident,70,confirm,a real change,70 edits that no rule explains
+2026-06-01,hold,numbers,runways.csv,le_heading_degT,70,noise,the same records are on the line about he_heading_degT,70 numbers lost decimals
+2026-06-01,ask,edits,runways.csv,he_ident,63,confirm,a real change,63 edits that no rule explains
+2026-06-01,hold,emptied,runways.csv,he_displaced_threshold_ft,24,loss,not found anywhere in the new record,24 cells lost their value
+2026-06-01,hold,emptied,airports.csv,gps_code,22,noise,the old value still stands in the same record,22 cells lost their value
+2026-06-01,hold,emptied,runways.csv,le_displaced_threshold_ft,21,loss,not found anywhere in the new record,21 cells lost their value
+2026-06-01,ask,emptied,runways.csv,he_heading_degT,12,noise,a normal month for he_heading_degT,12 cells lost their value
+2026-06-01,ask,emptied,runways.csv,le_heading_degT,10,noise,a normal month for le_heading_degT,10 cells lost their value
+2026-06-01,ask,emptied,runways.csv,width_ft,8,noise,a normal month for width_ft,8 cells lost their value
+2026-06-01,ask,emptied,runways.csv,surface,8,noise,a normal month for surface,8 cells lost their value
+2026-06-01,ask,emptied,runways.csv,length_ft,8,noise,a normal month for length_ft,8 cells lost their value
+2026-06-01,ask,emptied,runways.csv,le_latitude_deg,8,noise,a normal month for le_latitude_deg,8 cells lost their value
+2026-06-01,ask,emptied,runways.csv,he_longitude_deg,8,noise,a normal month for he_longitude_deg,8 cells lost their value
+2026-06-01,ask,emptied,runways.csv,he_latitude_deg,8,noise,a normal month for he_latitude_deg,8 cells lost their value
+2026-06-01,ask,emptied,runways.csv,le_longitude_deg,7,noise,a normal month for le_longitude_deg,7 cells lost their value
+2026-06-01,ask,emptied,airports.csv,icao_code,5,confirm,a real change,5 cells lost their value
+2026-06-01,ask,rows-gone,airports.csv,,1,confirm,records removed,1 record is gone
+2026-06-01,ask,rows-gone,navaids.csv,,1,confirm,records removed,1 record is gone
+2026-07-01,ask,edits,runways.csv,le_latitude_deg + le_longitude_deg + he_latitude_deg + he_longitude_deg,432,confirm,a real change,432 edits that no rule explains
+2026-07-01,ask,edits,airports.csv,longitude_deg + latitude_deg,367,noise,a normal month for these columns,367 edits that no rule explains
+2026-07-01,hold,emptied,airports.csv,local_code,236,noise,the old value still stands in the same record,236 cells lost their value
+2026-07-01,ask,edits,airports.csv,type,101,noise,a normal month for type,101 edits that no rule explains
+2026-07-01,hold,emptied,airports.csv,gps_code,86,noise,the old value still stands in the same record,86 cells lost their value
+2026-07-01,hold,rule,runways.csv,he_heading_degT,18,loss,not found anywhere in the new record,Keep what comes before the first “.”
+2026-07-01,ask,emptied,airports.csv,keywords,5,noise,a normal month for keywords,5 cells lost their value
+2026-07-01,ask,rows-gone,airports.csv,,1,confirm,records removed,1 record is gone
+2026-08-01,ask,edits,airports.csv,latitude_deg + longitude_deg,228,noise,a normal month for these columns,228 edits that no rule explains
+2026-08-01,hold,emptied,airports.csv,gps_code,36,noise,the old value still stands in the same record,36 cells lost their value
+2026-08-01,hold,emptied,airports.csv,local_code,21,noise,the old value still stands in the same record,21 cells lost their value
+2026-08-01,ask,rows-gone,airports.csv,,9,confirm,records removed,9 records are gone
+2026-08-01,ask,emptied,airports.csv,wikipedia_link,6,noise,a normal month for wikipedia_link,6 cells lost their value
+2026-08-01,ask,emptied,airports.csv,iata_code,5,noise,a normal month for iata_code,5 cells lost their value
+2026-08-01,ask,rows-gone,airport-comments.csv,,1,noise,"they went with their airports, which another line asks about",1 record is gone
+2026-08-01,ask,rows-gone,navaids.csv,,1,confirm,records removed,1 record is gone
+2026-08-01,ask,rows-gone,runways.csv,,1,noise,"they went with their airports, which another line asks about",1 record is gone
+2026-09-01,ask,edits,airports.csv,longitude_deg + latitude_deg,230,noise,a normal month for these columns,230 edits that no rule explains
+2026-09-01,ask,edits,airports.csv,type,118,noise,a normal month for type,118 edits that no rule explains
+2026-09-01,hold,emptied,airports.csv,gps_code,77,noise,the old value still stands in the same record,77 cells lost their value
+2026-09-01,hold,emptied,airports.csv,local_code,70,noise,the old value still stands in the same record,70 cells lost their value
+2026-09-01,hold,rule,airports.csv,latitude_deg,32,noise,the same value to one part in a million,Keep only the first 9 characters
+2026-09-01,hold,rule,airports.csv,longitude_deg,18,noise,the same value to one part in a million,Keep only the first 10 characters
+2026-09-01,ask,emptied,airports.csv,icao_code,10,noise,the old value still stands in the same record,10 cells lost their value
+2026-09-01,ask,emptied,airports.csv,iata_code,5,noise,a normal month for iata_code,5 cells lost their value
+2026-09-01,ask,rows-gone,airports.csv,,5,confirm,records removed,5 records are gone
+2026-09-01,ask,rows-gone,airport-comments.csv,,1,noise,"they went with their airports, which another line asks about",1 record is gone
+2026-09-01,ask,rows-gone,runways.csv,,1,noise,"they went with their airports, which another line asks about",1 record is gone
+2026-10-01,ask,edits,airports.csv,latitude_deg + longitude_deg,208,noise,a normal month for these columns,208 edits that no rule explains
+2026-10-01,ask,edits,airports.csv,iso_region,94,confirm,a real change,94 edits that no rule explains
+2026-10-01,hold,emptied,airports.csv,gps_code,35,noise,the old value still stands in the same record,35 cells lost their value
+2026-10-01,hold,emptied,airports.csv,local_code,28,noise,the old value still stands in the same record,28 cells lost their value
+2026-10-01,ask,emptied,airports.csv,iata_code,8,noise,the old value still stands in the same record,8 cells lost their value
+2026-10-01,ask,rows-gone,airports.csv,,3,confirm,records removed,3 records are gone
+2026-10-01,ask,rows-gone,airport-frequencies.csv,,1,confirm,records removed,1 record is gone
+2026-11-01,ask,edits,airports.csv,latitude_deg + longitude_deg + name,473,noise,a normal month for these columns,473 edits that no rule explains
+2026-11-01,hold,numbers,airports.csv,latitude_deg,125,noise,the same value to one part in a million,125 numbers lost decimals
+2026-11-01,hold,numbers,airports.csv,longitude_deg,123,noise,the same value to one part in a million,123 numbers lost decimals
+2026-11-01,hold,emptied,airports.csv,gps_code,119,noise,the old value still stands in the same record,119 cells lost their value
+2026-11-01,ask,edits,airports.csv,type,117,noise,a normal month for type,117 edits that no rule explains
+2026-11-01,hold,emptied,airports.csv,local_code,67,noise,a normal month for local_code,67 cells lost their value
+2026-11-01,ask,edits,runways.csv,he_longitude_deg,52,noise,the same value to one part in a million,52 edits that no rule explains
+2026-11-01,hold,numbers,runways.csv,le_longitude_deg,50,noise,the same value to one part in a million,50 numbers lost decimals
+2026-11-01,hold,numbers,runways.csv,le_latitude_deg,50,noise,the same value to one part in a million,50 numbers lost decimals
+2026-11-01,hold,numbers,runways.csv,he_latitude_deg,50,noise,the same value to one part in a million,50 numbers lost decimals
+2026-11-01,ask,emptied,airports.csv,icao_code,13,confirm,a real change,13 cells lost their value
+2026-11-01,ask,rows-gone,airports.csv,,4,confirm,records removed,4 records are gone
+2026-11-01,ask,rows-gone,airport-frequencies.csv,,1,confirm,records removed,1 record is gone
+2026-12-01,ask,edits,runways.csv,he_longitude_deg + le_longitude_deg + he_latitude_deg + le_latitude_deg + length_ft + le_displaced_threshold_ft + he_displaced_threshold_ft,12938,confirm,a real change,"12,938 edits that no rule explains"
+2026-12-01,hold,numbers,runways.csv,he_heading_degT,1254,loss,not found anywhere in the new record,"1,254 numbers lost decimals"
+2026-12-01,hold,numbers,runways.csv,le_heading_degT,1230,noise,the same records are on the line about he_heading_degT,"1,230 numbers lost decimals"
+2026-12-01,hold,numbers,runways.csv,he_latitude_deg,1036,noise,the same value to one part in a million,"1,036 numbers lost decimals"
+2026-12-01,hold,numbers,runways.csv,le_latitude_deg,1014,noise,the same value to one part in a million,"1,014 numbers lost decimals"
+2026-12-01,hold,numbers,runways.csv,he_longitude_deg,1012,noise,the same value to one part in a million,"1,012 numbers lost decimals"
+2026-12-01,hold,numbers,runways.csv,le_longitude_deg,980,noise,the same value to one part in a million,980 numbers lost decimals
+2026-12-01,ask,edits,runways.csv,le_ident,507,confirm,a real change,507 edits that no rule explains
+2026-12-01,ask,edits,runways.csv,he_ident,496,noise,the same records are on the line about le_ident,496 edits that no rule explains
+2026-12-01,ask,edits,airports.csv,latitude_deg + longitude_deg,310,noise,a normal month for these columns,310 edits that no rule explains
+2026-12-01,hold,emptied,runways.csv,le_displaced_threshold_ft,136,loss,not found anywhere in the new record,136 cells lost their value
+2026-12-01,hold,emptied,runways.csv,he_displaced_threshold_ft,63,loss,not found anywhere in the new record,63 cells lost their value
+2026-12-01,ask,edits,airport-frequencies.csv,description,51,confirm,a real change,51 edits that no rule explains
+2026-12-01,hold,emptied,airports.csv,gps_code,48,noise,the old value still stands in the same record,48 cells lost their value
+2026-12-01,ask,edits,airport-frequencies.csv,type,42,confirm,a real change,42 edits that no rule explains
+2026-12-01,ask,edits,airport-frequencies.csv,frequency_mhz,35,confirm,a real change,35 edits that no rule explains
+2026-12-01,hold,emptied,airports.csv,local_code,33,noise,the old value still stands in the same record,33 cells lost their value
+2026-12-01,hold,rule,runways.csv,he_ident,29,loss,not found anywhere in the new record,Keep only the digits
+2026-12-01,hold,rule,runways.csv,le_ident,21,noise,the same records are on the line about he_ident,Keep only the digits
+2026-12-01,ask,emptied,runways.csv,he_heading_degT,19,noise,a normal month for he_heading_degT,19 cells lost their value
+2026-12-01,ask,rows-gone,airport-frequencies.csv,,14,confirm,records removed,14 records are gone
+2026-12-01,ask,emptied,airport-frequencies.csv,description,10,confirm,a real change,10 cells lost their value
+2026-12-01,ask,rows-gone,airports.csv,,4,confirm,records removed,4 records are gone

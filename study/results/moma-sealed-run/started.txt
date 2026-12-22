@@ -1,0 +1,31 @@
+started 2026-12-22 17:46:25 UTC
+
+68998508086d0bbe42ebc259a1160d87b0958608658044150699938c371a80a1  PROTOCOL-4.md
+
+frozen files, checked now:
+check.ts: OK
+events.ts: OK
+links.ts: OK
+profile.ts: OK
+release.ts: OK
+rules.ts: OK
+table.ts: OK
+words.ts: OK
+run-history.ts: OK
+run-plant_blind.ts: OK
+run-source.ts: OK
+run-fetch_blind.py: OK
+run-recount_all.py: OK
+
+files that run, checked against the frozen ones:
+tool/src/check.ts same
+tool/src/events.ts same
+tool/src/links.ts same
+tool/src/profile.ts same
+tool/src/release.ts same
+tool/src/rules.ts same
+tool/src/table.ts same
+tool/src/words.ts same
+study/history.ts same
+study/source.ts same
+study/plant_blind.ts same

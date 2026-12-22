@@ -1,0 +1,15 @@
+started 2026-12-22 16:38:55 UTC
+protocol:
+PROTOCOL-3.md: OK
+checker:
+check.ts: OK
+events.ts: OK
+links.ts: OK
+profile.ts: OK
+release.ts: OK
+rules.ts: OK
+table.ts: OK
+words.ts: OK
+runner:
+fabf74fdc00d1a1e35df47494b621a430d8115d1202b632cefa422dccb5dbc9a  history.ts
+fabf74fdc00d1a1e35df47494b621a430d8115d1202b632cefa422dccb5dbc9a  run-history.ts

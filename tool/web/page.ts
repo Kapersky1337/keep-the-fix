@@ -358,11 +358,15 @@ for (const side of ['before', 'after'] as const) {
 }
 
 // ---------------------------------------------------------------- start
-const START = '2026-04-07';
+const START = '2025-12-28';
 $('#holds').textContent = n(flags.filter((f) => f.hold).length);
 $('#total').textContent = n(past.releases.length);
 strip();
 legend();
-const hash = location.hash.slice(1);
-const wanted = past.releases.findIndex((_, i) => i > 0 && address(i) === hash);
-pick(wanted > 0 ? wanted : past.releases.findIndex(([, d]) => d === START));
+const wanted = (): number => past.releases.findIndex((_, i) => i > 0 && address(i) === location.hash.slice(1));
+pick(wanted() > 0 ? wanted() : past.releases.findIndex(([, d]) => d === START));
+// The page's name, the Back button and a pasted address change only the hash.
+addEventListener('hashchange', () => {
+  const i = wanted();
+  if (i > 0 && (own || i !== index)) pick(i);
+});
